@@ -10,20 +10,21 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="CHIFCHAF">
-<link id="chif-manifest-link" rel="manifest" href="manifest.json?v=224">
-<link id="chif-favicon" rel="icon" type="image/png" href="icon-192.png?v=224">
-<link id="chif-apple-icon" rel="apple-touch-icon" href="icon-180.png?v=224">
+<link id="chif-manifest-link" rel="manifest" href="manifest.json?v=225">
+<link id="chif-favicon" rel="icon" type="image/png" href="icon-192.png?v=225">
+<link id="chif-apple-icon" rel="apple-touch-icon" href="icon-180.png?v=225">
 <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://chifchaf-d6fc7-default-rtdb.europe-west1.firebasedatabase.app" crossorigin>
 <link rel="preconnect" href="https://identitytoolkit.googleapis.com" crossorigin>
 <link rel="modulepreload" href="https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js" crossorigin>
 <link rel="modulepreload" href="https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js" crossorigin>
 <link rel="modulepreload" href="https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js" crossorigin>
-<link rel="stylesheet" href="css/app.css?v=224">
-<script src="core/chif-core.js?v=224"></script>
+<link rel="stylesheet" href="css/app.css?v=225">
+<script src="core/chif-core.js?v=225"></script>
+<script src="core/chif-auth.js?v=225"></script>
 </head>
 <body class="chif-booting">
-<div id="chif-boot-splash" aria-hidden="true"><img id="chif-bs-icon" class="chif-bs-icon" src="icon-192.png?v=224" alt=""><div class="chif-bs-logo">CHIFCHAF</div><div class="chif-bs-sub">Party &amp; Social Studio</div><div class="chif-bs-bar"><i></i></div></div>
+<div id="chif-boot-splash" aria-hidden="true"><img id="chif-bs-icon" class="chif-bs-icon" src="icon-192.png?v=225" alt=""><div class="chif-bs-logo">CHIFCHAF</div><div class="chif-bs-sub">Party &amp; Social Studio</div><div class="chif-bs-bar"><i></i></div></div>
 <div id="app"></div>
 <script>
 
@@ -1061,7 +1062,7 @@ window.CHIF_ART=(()=>{
     penPaper:"art-penpaper",scattergories:"art-scattergories",sc:"art-scattergories",hangman:"art-hangman",hm:"art-hangman",warships:"art-warships",ws:"art-warships",dotsboxes:"art-dotsboxes",dbx:"art-dotsboxes",twentyq:"art-twentyq",tq:"art-twentyq",flip7:"art-flip7",f7:"art-flip7",explodingkittens:"art-explodingkittens",ek:"art-explodingkittens",pokemontcg:"art-pokemontcg",pk:"art-pokemontcg",
     tournaments:"art-tournaments",quickGames:"art-quickgames",quickgames:"art-quickgames",stoptimer:"art-stoptimer",wavelength:"art-wavelength",highlow:"art-highlow",hotseat:"art-hotseat",hs:"art-hotseat",spyfall:"art-spyfall",sf:"art-spyfall",detectiveclub:"art-detectiveclub",dc:"art-detectiveclub",guessing:"art-guessing",guessflag:"art-guessflag",guesscountry:"art-guesscountry",guesslang:"art-guesslang",guessplace:"art-guessplace",whoami:"art-whoami",wai:"art-whoami",liarsdice:"art-liarsdice",ld:"art-liarsdice",taboo:"art-taboo",tb:"art-taboo",codenames:"art-codenames",cn:"art-codenames",bombbusters:"art-bombbusters",bb:"art-bombbusters",trapquest:"art-trapquest",trq:"art-trapquest",chiftrapsruns:"art-chiftrapsruns",ctr:"art-chiftrapsruns",monopoly:"art-monopoly",mn:"art-monopoly"
   };
-  const FILES={"art-monopoly":"assets/icons/art-monopoly.svg?v=224","art-chiftrapsruns":"assets/icons/art-chiftrapsruns.svg?v=224","art-trapquest":"assets/icons/art-trapquest.svg?v=224","art-bombbusters":"assets/icons/art-bombbusters.svg?v=224","art-flip7":"assets/icons/art-flip7.svg?v=224","art-liarsdice":"assets/icons/art-liarsdice.svg?v=224","art-taboo":"assets/icons/art-taboo.svg?v=224","art-codenames":"assets/icons/art-codenames.svg?v=224","art-huescues":"assets/icons/art-huescues.webp?v=224","art-uno":"assets/icons/art-uno.webp?v=224","art-wyr":"assets/icons/art-wyr.webp?v=224","art-tod":"assets/icons/art-tod.webp?v=224","art-impostor":"assets/icons/art-impostor.webp?v=224","art-spoon":"assets/icons/art-spoon.webp?v=224","art-rof":"assets/icons/art-rof.webp?v=224","art-nhie":"assets/icons/art-nhie.webp?v=224","art-bingo":"assets/icons/art-bingo.webp?v=224","art-classicbingo":"assets/icons/art-classicbingo.webp?v=224","art-blind20":"assets/icons/art-blind20.webp?v=224","art-idgame":"assets/icons/art-idgame.webp?v=224","art-cheat":"assets/icons/art-cheat.webp?v=224","art-crazy8":"assets/icons/art-crazy8.webp?v=224","art-blackjack":"assets/icons/art-blackjack.webp?v=224","art-gofish":"assets/icons/art-gofish.webp?v=224","art-snakes":"assets/icons/art-snakes.webp?v=224","art-ludo":"assets/icons/art-ludo.webp?v=224","art-chess":"assets/icons/art-chess.webp?v=224","art-draughts":"assets/icons/art-draughts.webp?v=224","art-connect4":"assets/icons/art-connect4.webp?v=224","art-ttt":"assets/icons/art-ttt.webp?v=224","art-cards":"assets/icons/art-cards.webp?v=224","art-boardgames":"assets/icons/art-boardgames.webp?v=224","art-penpaper":"assets/icons/art-penpaper.webp?v=224","art-scattergories":"assets/icons/art-scattergories.webp?v=224","art-hangman":"assets/icons/art-hangman.svg?v=224","art-dotsboxes":"assets/icons/art-dotsboxes.svg?v=224","art-twentyq":"assets/icons/art-twentyq.svg?v=224","art-mafia":"assets/icons/art-mafia.svg?v=224","art-imnotdrunk":"assets/icons/art-imnotdrunk.svg?v=224","art-cah":"assets/icons/art-cah.svg?v=224","art-dixit":"assets/icons/art-dixit.svg?v=224","art-warships":"assets/icons/art-warships.svg?v=224","art-explodingkittens":"assets/icons/art-explodingkittens.svg?v=224","art-pokemontcg":"assets/icons/art-pokemontcg.svg?v=224","art-tournaments":"assets/icons/art-tournaments.webp?v=224","art-quickgames":"assets/icons/art-quickgames.webp?v=224","art-stoptimer":"assets/icons/art-stoptimer.webp?v=224","art-wavelength":"assets/icons/art-wavelength.webp?v=224","art-highlow":"assets/icons/art-highlow.webp?v=224","art-jokinghazard":"assets/icons/art-jokinghazard.svg?v=224","art-drunkopoly":"assets/icons/art-drunkopoly.svg?v=224","art-casino":"assets/icons/art-casino.svg?v=224","art-roulette":"assets/icons/art-roulette.svg?v=224","art-slots":"assets/icons/art-slots.svg?v=224","art-ridethebus":"assets/icons/art-ridethebus.svg?v=224","art-crash":"assets/icons/art-crash.svg?v=224","art-hotseat":"assets/icons/art-hotseat.svg?v=224","art-spyfall":"assets/icons/art-spyfall.svg?v=224","art-detectiveclub":"assets/icons/art-detectiveclub.svg?v=224","art-guesswho":"assets/icons/art-guesswho.svg?v=224","art-guessing":"assets/icons/art-guessing.webp?v=224","art-guessflag":"assets/icons/art-guessflag.webp?v=224","art-guesscountry":"assets/icons/art-guesscountry.webp?v=224","art-guesslang":"assets/icons/art-guesslang.webp?v=224","art-guessplace":"assets/icons/art-guessplace.webp?v=224","art-whoami":"assets/icons/art-whoami.webp?v=224","art-unoflip":"assets/icons/art-unoflip.svg?v=224"};
+  const FILES={"art-monopoly":"assets/icons/art-monopoly.svg?v=225","art-chiftrapsruns":"assets/icons/art-chiftrapsruns.svg?v=225","art-trapquest":"assets/icons/art-trapquest.svg?v=225","art-bombbusters":"assets/icons/art-bombbusters.svg?v=225","art-flip7":"assets/icons/art-flip7.svg?v=225","art-liarsdice":"assets/icons/art-liarsdice.svg?v=225","art-taboo":"assets/icons/art-taboo.svg?v=225","art-codenames":"assets/icons/art-codenames.svg?v=225","art-huescues":"assets/icons/art-huescues.webp?v=225","art-uno":"assets/icons/art-uno.webp?v=225","art-wyr":"assets/icons/art-wyr.webp?v=225","art-tod":"assets/icons/art-tod.webp?v=225","art-impostor":"assets/icons/art-impostor.webp?v=225","art-spoon":"assets/icons/art-spoon.webp?v=225","art-rof":"assets/icons/art-rof.webp?v=225","art-nhie":"assets/icons/art-nhie.webp?v=225","art-bingo":"assets/icons/art-bingo.webp?v=225","art-classicbingo":"assets/icons/art-classicbingo.webp?v=225","art-blind20":"assets/icons/art-blind20.webp?v=225","art-idgame":"assets/icons/art-idgame.webp?v=225","art-cheat":"assets/icons/art-cheat.webp?v=225","art-crazy8":"assets/icons/art-crazy8.webp?v=225","art-blackjack":"assets/icons/art-blackjack.webp?v=225","art-gofish":"assets/icons/art-gofish.webp?v=225","art-snakes":"assets/icons/art-snakes.webp?v=225","art-ludo":"assets/icons/art-ludo.webp?v=225","art-chess":"assets/icons/art-chess.webp?v=225","art-draughts":"assets/icons/art-draughts.webp?v=225","art-connect4":"assets/icons/art-connect4.webp?v=225","art-ttt":"assets/icons/art-ttt.webp?v=225","art-cards":"assets/icons/art-cards.webp?v=225","art-boardgames":"assets/icons/art-boardgames.webp?v=225","art-penpaper":"assets/icons/art-penpaper.webp?v=225","art-scattergories":"assets/icons/art-scattergories.webp?v=225","art-hangman":"assets/icons/art-hangman.svg?v=225","art-dotsboxes":"assets/icons/art-dotsboxes.svg?v=225","art-twentyq":"assets/icons/art-twentyq.svg?v=225","art-mafia":"assets/icons/art-mafia.svg?v=225","art-imnotdrunk":"assets/icons/art-imnotdrunk.svg?v=225","art-cah":"assets/icons/art-cah.svg?v=225","art-dixit":"assets/icons/art-dixit.svg?v=225","art-warships":"assets/icons/art-warships.svg?v=225","art-explodingkittens":"assets/icons/art-explodingkittens.svg?v=225","art-pokemontcg":"assets/icons/art-pokemontcg.svg?v=225","art-tournaments":"assets/icons/art-tournaments.webp?v=225","art-quickgames":"assets/icons/art-quickgames.webp?v=225","art-stoptimer":"assets/icons/art-stoptimer.webp?v=225","art-wavelength":"assets/icons/art-wavelength.webp?v=225","art-highlow":"assets/icons/art-highlow.webp?v=225","art-jokinghazard":"assets/icons/art-jokinghazard.svg?v=225","art-drunkopoly":"assets/icons/art-drunkopoly.svg?v=225","art-casino":"assets/icons/art-casino.svg?v=225","art-roulette":"assets/icons/art-roulette.svg?v=225","art-slots":"assets/icons/art-slots.svg?v=225","art-ridethebus":"assets/icons/art-ridethebus.svg?v=225","art-crash":"assets/icons/art-crash.svg?v=225","art-hotseat":"assets/icons/art-hotseat.svg?v=225","art-spyfall":"assets/icons/art-spyfall.svg?v=225","art-detectiveclub":"assets/icons/art-detectiveclub.svg?v=225","art-guesswho":"assets/icons/art-guesswho.svg?v=225","art-guessing":"assets/icons/art-guessing.webp?v=225","art-guessflag":"assets/icons/art-guessflag.webp?v=225","art-guesscountry":"assets/icons/art-guesscountry.webp?v=225","art-guesslang":"assets/icons/art-guesslang.webp?v=225","art-guessplace":"assets/icons/art-guessplace.webp?v=225","art-whoami":"assets/icons/art-whoami.webp?v=225","art-unoflip":"assets/icons/art-unoflip.svg?v=225"};
   function nameFor(key){return MAP[key]||""}
   function srcFor(key){const n=nameFor(key);return n?(FILES[n]||""):""}
   function isReady(key){const n=nameFor(key);return Boolean(n&&FILES[n])}
@@ -1241,7 +1242,7 @@ home(){
   <div class="game-grid">
   <button class="card game-tile impostor-tile" data-a="setup"><span class="tile-icon">🕵️</span><span class="tile-copy"><b>Impostor</b><small>Pass &amp; Play on 1 phone or Online Multiplayer with secret roles &amp; voting.</small></span><span class="tile-tag">PASS &amp; PLAY · ONLINE</span><span class="tile-arrow">↗</span></button>
   <div class="card soft game-tile placeholder-tile id-placeholder">ID Game</div><div class="card soft game-tile placeholder-tile bingo-placeholder">Bingo</div><div class="card soft game-tile placeholder-tile classic-bingo-placeholder">Classic Bingo</div><div class="card soft game-tile placeholder-tile nhie-placeholder">Never Have I Ever</div><div class="card soft game-tile placeholder-tile b20-placeholder">Blind 20</div><div class="card soft game-tile placeholder-tile rof-offline-placeholder">Ring of Fire</div><div class="card soft game-tile placeholder-tile tod-placeholder">Truth or Dare</div><div class="card soft game-tile placeholder-tile wyr-placeholder">Would You Rather</div><div class="card soft game-tile placeholder-tile sr-placeholder">Spoon Roulette</div><div class="card soft game-tile placeholder-tile cards-placeholder">Cards</div><div class="card soft game-tile placeholder-tile bg-placeholder">Board Games</div><div class="card soft game-tile placeholder-tile pp-placeholder">Pen &amp; Paper</div>
-  </div><p class="home-footer">Made for friends, family, and questionable decisions. · <b style="color:var(--ac)">v224</b></p>`;
+  </div><p class="home-footer">Made for friends, family, and questionable decisions. · <b style="color:var(--ac)">v225</b></p>`;
 },
 setup(){
   const n=S.players.length;S.imp=Math.min(S.imp,mx());
@@ -1360,7 +1361,7 @@ setTimeout(function(){
   d.id="chif-boot-warn";
   d.style.cssText="margin:12px 0;padding:12px 14px;border-radius:16px;background:#45122b;border:1.5px solid #ff5c76;color:#ffe4e6;font-size:13px;line-height:1.4;text-align:center";
   var msg=window.__CHIF_BOOT_ERRS.length?window.__CHIF_BOOT_ERRS[0]:"Still loading online modules (check internet or tap Refresh below).";
-  d.innerHTML="<b>⚠️ CHIFCHAF v224 Boot Notice</b><div style=\"margin:5px 0 8px;opacity:.9;word-break:break-word\">"+msg.replace(/</g,"&lt;")+"</div><button type=\"button\" style=\"padding:8px 14px;border-radius:10px;border:0;background:#ffd54a;color:#211400;font-weight:900;cursor:pointer\" onclick=\"(async()=>{try{if('caches'in window){const ks=await caches.keys();await Promise.all(ks.map(k=>caches.delete(k)))}if(navigator.serviceWorker){const rs=await navigator.serviceWorker.getRegistrations();await Promise.all(rs.map(r=>r.unregister()))}}catch(_){}location.reload()})()\">🔄 Clear Cache &amp; Reload</button>";
+  d.innerHTML="<b>⚠️ CHIFCHAF v225 Boot Notice</b><div style=\"margin:5px 0 8px;opacity:.9;word-break:break-word\">"+msg.replace(/</g,"&lt;")+"</div><button type=\"button\" style=\"padding:8px 14px;border-radius:10px;border:0;background:#ffd54a;color:#211400;font-weight:900;cursor:pointer\" onclick=\"(async()=>{try{if('caches'in window){const ks=await caches.keys();await Promise.all(ks.map(k=>caches.delete(k)))}if(navigator.serviceWorker){const rs=await navigator.serviceWorker.getRegistrations();await Promise.all(rs.map(r=>r.unregister()))}}catch(_){}location.reload()})()\">🔄 Clear Cache &amp; Reload</button>";
   grid.before(d);
 },4500);
 
@@ -1368,9 +1369,9 @@ setTimeout(function(){
 <!-- ID_GAME_FIREBASE_V1 -->
 <script type="module">
 import {initializeApp} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
-import {getAuth,signInAnonymously,onAuthStateChanged} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
+import {getAuth,signInAnonymously,onAuthStateChanged,EmailAuthProvider,GoogleAuthProvider,signInWithEmailAndPassword,createUserWithEmailAndPassword,linkWithCredential,linkWithPopup,signInWithPopup,signOut} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
 import {getDatabase,ref,set,get,update,onValue,remove,onDisconnect,serverTimestamp,increment} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js";
-const BUILD="2026-12-25-chifchat-pkfx-v224";console.log("CHIFCHAF build",BUILD);
+const BUILD="2026-12-25-chifchat-pkfx-v225";console.log("CHIFCHAF build",BUILD);
 const Q=["most likely to be the loudest during sex","most likely to cheat","most vanilla","most likely to be a failure in life","most likely to make you cum","most likely to enjoy anal","most likely to commit","most likely to get pegged/peg someone","most likely to have a sex change","best at head","best kisser","most ripped","biggest arsehole (figuratively)","biggest simp","most likely to OD","most likely to spark a member of the public","most likely to get stood up","smelliest breath","if you could be in someone’s body for 24 hours who would you choose","most likely to get with someone of the same sex","the member of the group nobody would care if they left","biggest slag","most likely to remain single forever","most likely to get a face tattoo","most likely to become famous","most likely to live the longest","most likely to get kicked out a club","most likely to marry a celeb","most likely to have plastic surgery","most likely to join a cult","most likely to date two people at once","most likely to forget the name of someone they hooked up with","most likely to have a threesome","most likely to masturbate at school","most likely to get with someone over the age of 60","most likely to give money to a homeless person and then take it back","most likely to make a sex tape","most likely to murder someone","most likely to become a terrorist","imagine we’re all pornstars - rank us best to worst","most annoying voice","most to least likely to become emotionally dependent on a SO","best to worst music taste","most likely to get with a teacher","best to worst person to introduce to your parents","rank us all by most ballsy to least ballsy","biggest pussy","most likely to be a dealer","most likely to start an OF","most likely to get sectioned","most likely to live on benefits","most likely to turn be an influencer","most likely to die alone with 10 cats","you get to choose one of us to be your sibling, what order you ranking us?","best to worst chef","best to worse dress sense","most likely to murder their SO","best to worst at parenting","most likely to do a hit n run","most likely to become a sugar daddy/sugar mummy","most likely to get preggers/get someone preggers","most likely to have a gay one night stand","poshest to chaviest voice","biggest to smallest glow up","most likely to become a child molester","most likely to join the mafia","most to least molestable","most to least bossy","best to worst hair at this point in time","most likely to get a divorce","most to least like to fuck their boss for a raise","most to least likely to drop out of uni","most to least likely to get a bbl/boob job/penis enlargement","most likely to still be living with their parents when their 30","most likely to kill themselves after a breakup","most likely to be a milf/dilf","most to least likely to be pushed around in a relationship","most to least likely to get hurt by this game","most to least likely to end up in prison","best to worst side profile","best to worst teeth","best looks without makeup/fresh trim","most likely to have a red room in their house when they’re older","cutest to least cutest baby face","who’s punching most to least","best to worse taste in boys/girls","most to least ‘pick me’ energy","best to worst personality","who you want to 69 the most","most likely to self harm for attention","who you want to get with for the shits and giggles","best to worst nudes","who you want to back you in a fight the most","most to least likely to bark at a cat caller/fight back","who would you most want to be your partner in crime","most to least likely to scam an old person","most to least likely to shit themselves","biggest wet wipe","who seeks validation from others the most","most likely to be killed first in a horror film","most likely to get caught having sex in public","most to least likely to suck toes","most likely to own the most sex toys","most to least likely to be late to everything","most likely to be a gambling addict","most likely become celibate","most insecure","most likely to chat shit/gossip","most likely to be sick on themselves","most likely bug out on drugs","Realest to fakest ass","most to least likely to be a people please","most likely to accidentally send a screenshot to the person they’re gossiping about","most likely to get lost despite using maps","best to worst at keeping a secret","most likely to become a terrible flatmate","most likely to win a pub quiz","most likely to forget why they walked into a room","most likely to adopt a pet on impulse","most likely to have the worst sleep schedule","most likely to spend their whole student loan in one weekend","most likely to get caught lying about being on the way","most likely to become the group’s unofficial therapist","most likely to cause a group chat argument","most likely to survive longest without their phone","most likely to befriend a stranger on a night out","most likely to lose their keys before leaving the house","most likely to be the first on the dance floor","most likely to leave the party without saying goodbye","most likely to order the same thing every time","most likely to be caught talking to themselves","most likely to get everyone home safely","most likely to make a simple plan complicated","most likely to take 100 photos and post none","most likely to become a millionaire by accident","most likely to laugh at the wrong moment","most likely to argue with a parking meter","most likely to bring snacks for everyone","most likely to volunteer someone else for karaoke","most likely to be late to their own birthday","most likely to know a weirdly specific fact","most likely to start a new hobby and buy all the gear","most likely to get emotional at a film","most likely to try to fix something and make it worse","most likely to befriend a dog before its owner","most likely to have the most tabs open","most likely to go viral for something embarrassing","most likely to hold a grudge over a board game","most likely to make friends in a queue","most likely to bring a plus one nobody knows","most likely to ask for one bite and eat half","most likely to be the designated playlist DJ","most likely to make a terrible first impression and a great second one","most likely to forget an important date but remember every lyric","most likely to get caught sneaking food into a cinema","most likely to suggest a holiday and be last to book it","most likely to become a local legend","most likely to have a strong opinion about a tiny inconvenience","most likely to be the best person to call at 2am","most likely to send a voice note that should have been a text","most likely to accidentally double-book themselves","most likely to become a regular somewhere after one visit","most likely to leave their drink somewhere and find it later","most likely to overpack for one night away","most likely to ask a question everyone else was afraid to ask","most likely to start a chant","most likely to be the calm one in a crisis","most likely to turn a quick story into a 20-minute story","most likely to discover a song and play it on repeat","most likely to make friends with the bouncer","most likely to have the most chaotic camera roll","most likely to get competitive over a silly game","most likely to make the group laugh when everyone is tired","most likely to be chosen to speak for the group","most likely to lose a game and demand a rematch","best to worst at choosing a takeaway","most likely to forget their own password","most likely to start a group tradition","most likely to have an oddly organised notes app","most likely to befriend the neighbours first","most likely to turn up with the exact thing everyone needs","most likely to book a trip at midnight","most likely to get a song stuck in everyone’s head","most likely to know the best cheap place to eat","most likely to turn a small win into a victory speech","most likely to accidentally match outfits with someone","most likely to become the group’s unofficial photographer","most likely to remember everyone’s coffee order","most likely to turn a five-minute errand into an adventure","most likely to make a spreadsheet for a night out","most likely to be the first to suggest dessert","most likely to bring the wrong charger but the right adapter","most likely to become obsessed with a new TV show","most likely to make the best toast at a celebration"];
 const fb=initializeApp({apiKey:"AIzaSyCr7hBohnmUimEH532LtI-4Y4zh6TT_ueI",authDomain:"chifchaf-d6fc7.firebaseapp.com",databaseURL:"https://chifchaf-d6fc7-default-rtdb.europe-west1.firebasedatabase.app",projectId:"chifchaf-d6fc7",storageBucket:"chifchaf-d6fc7.firebasestorage.app",messagingSenderId:"592566451568",appId:"1:592566451568:web:516a6a2840c7c4e876a3b5"});
 const auth=getAuth(fb),db=getDatabase(fb),app=document.getElementById("app");
@@ -1896,7 +1897,7 @@ function chifRenderOnboardModal(keepBox=true){
       +'</div>'
     +'</div>'
     +(chifObErr?'<div class="idg-error" style="margin:0">'+esc(chifObErr)+'</div>':'')
-    +'<button type="button" class="ob-cta" data-chifob="submit-ex" '+(chifObBusy?'disabled':'')+'>'+(chifObBusy?'Loading your pass…':'Load My Pass →')+'</button>'
+    +'<button type="button" class="ob-cta" data-chifob="submit-ex" '+(chifObBusy?'disabled':'')+'>'+(chifObBusy?'Loading your pass…':'Load My Pass →')+'</button>'+(CHIF.auth?.isGoogleEnabled?.()?'<button type="button" class="chif-google-btn" style="margin-top:8px" data-chifob="google-signin" '+(chifObBusy?'disabled':'')+'>🔵 Continue with Google</button>':'')
     +'<p class="ob-foot-note">Don’t have a tag yet? Tap “✨ I’m New” above — takes 5 seconds!</p>';
 
   const inner='<div class="ob-head-row">'
@@ -1982,6 +1983,11 @@ async function chifObSubmitExisting(){
       chifObBusy=false;chifRenderOnboardModal(true);return;
     }
     const raw=res.snap.val()||{};
+    if(CHIF.auth?.needsAuthForAccount?.(raw)){
+      chifObBusy=false;chifRenderOnboardModal(true);
+      CHIF.auth.openPasswordPrompt(targetId,raw.authMethod||"password",async()=>{await chifObSubmitExisting();});
+      return;
+    }
     const finalName=optName||raw.lastName||savedProfile?.name||targetId;
     const finalPhoto=(raw.photo&&String(raw.photo).length>10)?String(raw.photo):(savedProfile?.photo||chifAvatarDataUrl("n_shades"));
     chifAcctId=targetId;
@@ -2160,6 +2166,24 @@ document.addEventListener("click",async e=>{
     }
     if(a==="submit-new"){await chifObSubmitNew();return}
     if(a==="submit-ex"){await chifObSubmitExisting();return}
+    if(a==="google-signin"){
+      if(chifObBusy)return;
+      chifObBusy=true;chifObErr="";chifRenderOnboardModal(true);
+      try{
+        const gRes=await CHIF.auth.signInWithGoogle();
+        if(gRes.existingId){
+          chifObId=gRes.existingId;chifObBusy=false;
+          await chifObSubmitExisting();
+        }else{
+          chifObTab="new";chifObName=chifObName||gRes.user?.displayName?.slice(0,20)||"";
+          chifObErr="Google signed in! Pick your Friend Tag below and tap Let's Play to finish linking.";
+          chifObBusy=false;chifRenderOnboardModal(true);
+        }
+      }catch(err){
+        chifObErr=CHIF.auth.friendlyErr(err);chifObBusy=false;chifRenderOnboardModal(true);
+      }
+      return;
+    }
   }
 },true);
 
@@ -2718,7 +2742,26 @@ if(a==="mode"){meta.mode=b.dataset.v;if(room)await update(R("meta"),{mode:meta.m
 if(a==="rankTimer"||a==="voteTimer"||a==="roundLimit"){let k=a;meta[k]=+b.dataset.v;if(room)await update(R("meta"),{[k]:meta[k]});render()}
 }catch(x){fail(x.message||"Firebase error. Check Anonymous sign-in and the database rules.")}},true);
 // id-photo change is handled by the unified profile photo picker above
-onAuthStateChanged(auth,u=>{if(u){uid=u.uid;try{CHIF.state.set({uid:u.uid});CHIF.events.emit("auth:ready",{uid:u.uid,user:u});}catch(_){}if(typeof chifAcctInit==="function")chifAcctInit();if(typeof chifStatsInit==="function")chifStatsInit();if(typeof bgEnsureRanksSync==="function")bgEnsureRanksSync();if(window.__chifPendingJoin&&typeof chifProcessPendingJoin==="function"){chifProcessPendingJoin()}else{tryRestoreSession()}}else signInAnonymously(auth).catch(()=>fail("Enable Anonymous sign-in in Firebase Authentication, then reload."))});
+try{
+  if(typeof window.CHIF_INIT_AUTH==="function"){
+    window.CHIF_INIT_AUTH({
+      auth,db,ref,get,set,update,
+      fbAuth:{EmailAuthProvider,GoogleAuthProvider,signInWithEmailAndPassword,createUserWithEmailAndPassword,linkWithCredential,linkWithPopup,signInWithPopup,signOut}
+    });
+  }
+  window.__chifGetGoogleAuthEnabled=()=>Boolean(typeof admCfg!=="undefined"&&admCfg?.authGoogleEnabled);
+  window.__chifGetActiveAcct=()=>({id:chifAcctId||"",ownerUid:chifAcctData?.ownerUid||"",protected:Boolean(chifAcctData?.protected||chifAcctData?.ownerUid),authMethod:chifAcctData?.authMethod||""});
+  window.__chifRefreshAfterAuth=(id)=>{
+    if(id&&chifAcctData&&chifAcctId===id){
+      chifAcctData.protected=true;
+      chifAcctData.ownerUid=CHIF.auth.currentUid();
+      chifSaveLocalAcct();
+    }
+    try{chifRefreshAcctUi();}catch(_){}
+    try{renderHomeProfile();}catch(_){}
+  };
+}catch(e){console.error("CHIF_INIT_AUTH:",e);}
+onAuthStateChanged(auth,u=>{if(u){uid=u.uid;if(CHIF.auth?.isAdmin?.()){admUnlocked=true;}try{CHIF.state.set({uid:u.uid});CHIF.events.emit("auth:ready",{uid:u.uid,user:u});}catch(_){}if(typeof chifAcctInit==="function")chifAcctInit();if(typeof chifStatsInit==="function")chifStatsInit();if(typeof bgEnsureRanksSync==="function")bgEnsureRanksSync();if(window.__chifPendingJoin&&typeof chifProcessPendingJoin==="function"){chifProcessPendingJoin()}else{tryRestoreSession()}}else signInAnonymously(auth).catch(()=>fail("Enable Anonymous sign-in in Firebase Authentication, then reload."))});
 function render(){try{draw()}catch(e){console.error("CHIFCHAF render error",e);try{app.innerHTML='<div class="idg-error">Screen error: '+esc(e.message)+'<br>Take a screenshot and send it over.</div>'}catch(_){}}}
 function draw(){
 if(screen==="home"){if(!app.querySelector("h1"))location.reload();return}
@@ -3093,7 +3136,7 @@ function bBoardHtml(items,marks,n,hue,isReview){
   }).join('');
   return '<div class="b-board-shell" style="--player-hue:'+Number(hue||278)+'">'+lettersHtml+'<div class="'+gridCls+'" style="--n:'+n+';--player-hue:'+Number(hue||278)+'">'+cellsHtml+'</div></div>';
 }
-function bRender(){if(!bScreen)return;if(bScreen==="gate"){bMount('<div class="idg-intro"><b>Host setup</b><p>Enter the host password to manage Bingo categories and phrases. Your library is also protected by your Firebase sign-in.</p></div><div class="sec"><label for="b-pass">Host password</label><input id="b-pass" type="password" autocomplete="current-password" placeholder="Password"><button class="btn" data-b="unlock">Unlock Bingo setup</button><button class="btn ghost" data-b="joinform">Join a room</button></div>');return}
+function bRender(){if(!bScreen)return;if(bScreen==="gate"){bMount('<div class="idg-intro"><b>Host setup</b><p>Enter the host password to manage Bingo categories and phrases. Your library is also protected by your Firebase sign-in.</p></div><div class="sec">+(CHIF.auth?.isAdmin?.()?'<p class="idg-small" style="margin:0 0 8px;color:#86efac">✓ Signed in as Admin — tap below to open Bingo setup.</p>':'<label for="b-email">Admin email</label><input id="b-email" type="email" autocomplete="username" placeholder="your-admin@email.com"><label for="b-pass" style="margin-top:6px;display:block">Admin password</label><input id="b-pass" type="password" autocomplete="current-password" placeholder="Password">')+'<button class="btn" data-b="unlock">Unlock Bingo setup</button><button class="btn ghost" data-b="joinform">Join a room</button></div>');return}
 if(bScreen==="library"){let names=Object.keys(bLib);bMount('<div class="idg-intro"><b>'+(bRoom&&bHost?'Adjust room settings':'Build your Bingo game')+'</b><p>Tick who’s here, add or trim phrases, then pick your grid size. Every player picks themselves in the lobby so they never get squares about themselves.</p></div><div class="sec"><h3>People &amp; categories</h3>'+names.map(n=>'<div class="b-person-row"><label class="b-person"><input type="checkbox" data-bcat="'+bEsc(n)+'" '+(bEnabled[n]?'checked':'')+'><span>'+bEsc(n)+'</span><small>'+(bLib[n]||[]).length+' phrases</small></label>'+(B_NAMES.includes(n)?'':'<button class="chip b-remove-category" data-b="delcat" data-cat="'+bEsc(n)+'" aria-label="Remove '+bEsc(n)+' category">Remove</button>')+'</div>').join('')+'<div class="b-add-row"><input id="b-person-new" maxlength="24" placeholder="Add a person or category"><button class="chip" data-b="addperson">Add</button></div></div><div class="sec"><h3>Bingo phrases</h3><label>Category<select id="b-word-cat">'+names.map(n=>'<option>'+bEsc(n)+'</option>').join('')+'</select></label><div class="b-add-row"><input id="b-word-new" maxlength="80" placeholder="e.g. Ethan hits his vape"><button class="chip" data-b="addword">Add phrase</button></div><div class="b-pack-bar"><small>Want a clean refresh? Reload the latest curated group phrases.</small><button class="chip" data-b="resetpack">✨ Reset to latest pack</button></div>'+names.map(n=>'<details class="b-category" '+(n==="General"?'':'')+'><summary>'+bEsc(n)+' · '+(bLib[n]||[]).length+' phrases</summary>'+((bLib[n]||[]).map((w,i)=>'<div class="b-word"><span>'+bEsc(w)+'</span><button class="chip" data-b="delword" data-cat="'+bEsc(n)+'" data-i="'+i+'">Remove</button></div>').join('')||'<p class="idg-small">No phrases yet.</p>')+'</details>').join('')+'</div><div class="sec"><h3>Card size</h3><div class="chips">'+[3,4,5,6,7].map(n=>'<button class="chip '+(bSize===n?'on':'')+'" data-b="size" data-v="'+n+'">'+n+' × '+n+'</button>').join('')+'</div><p class="idg-small">'+bWords().length+' unique enabled phrases · need '+(bSize*bSize)+' to start.</p><label class="b-person"><input type="checkbox" id="b-sound" '+(bSound?'checked':'')+'><span>Bingo sound</span></label></div>'+(bRoom&&bHost?'':profileFieldHtml())+'<button class="btn" data-b="'+(bRoom&&bHost?'save-settings':'create')+'" '+(bWords().length<bSize*bSize?'disabled':'')+'>'+(bRoom&&bHost?'Save room settings':'Create Bingo room')+'</button>');return}
 if(bScreen==="join"){bMount('<div class="idg-entry-hero"><span>JOIN YOUR GROUP</span><b>One quick check-in</b><p>'+(savedProfile?'Enter the room code to join with your saved player card.':'Add your player card and the room code to join.')+'</p></div>'+profileFieldHtml()+'<div class="sec idg-code-entry"><label class="idg-field">Room code<input id="b-code" maxlength="7" placeholder="7-character code" autocapitalize="characters"></label><button class="btn" data-b="join">Join room</button></div>');return}
 if(bScreen==="lobby"){
@@ -3202,7 +3245,7 @@ function bPlaySound(name){if(!name)return;bLastSoundFile=name;try{if(window.CHIF
 async function bCall(){if(!bRoom||bState.phase!=="playing")return;let claimAt=Date.now(),soundId=bMeta.sound?bChooseSound():null;if(soundId){bLastSoundClaim=claimAt;bPlaySound(soundId)}await update(ref(db,"rooms/"+bRoom+"/bingoState"),{phase:"claim",claimUid:uid,claimAt,soundId})}
 async function bAccept(){let t=Date.now(),soundId=bMeta.sound?"victoryscreech.mp3":null;bLastOutcomeSound=t;if(soundId)bPlaySound(soundId);await update(ref(db,"rooms/"+bRoom+"/bingoState"),{phase:"finished",winnerUid:bState.claimUid,outcomeSoundId:soundId,outcomeSoundAt:t})}
 async function bReject(){let t=Date.now(),soundId=bMeta.sound?"loser.mp3":null;bLastOutcomeSound=t;if(soundId)bPlaySound(soundId);await update(ref(db,"rooms/"+bRoom+"/bingoState"),{phase:"penalty",lastClaimName:bPlayers[bState.claimUid]?.name||"Player",outcomeSoundId:soundId,outcomeSoundAt:t});setTimeout(async()=>{if(bRoom){let s=await get(ref(db,"rooms/"+bRoom+"/bingoState"));if(s.val()?.phase==="penalty")await update(ref(db,"rooms/"+bRoom+"/bingoState"),{phase:"playing",claimUid:null,lastClaimName:null})}},4000)}
-document.addEventListener("click",async e=>{let home=e.target.closest("[data-bhome]");if(home){e.preventDefault();e.stopImmediatePropagation();bScreen="gate";bErr="";bRender();return}let x=e.target.closest("[data-b]");if(!x)return;e.preventDefault();e.stopImmediatePropagation();let a=x.dataset.b;bErr="";try{if(a==="main"||a==="leave"){if(bRoom){if(bHost)await update(ref(db,"rooms/"+bRoom+"/bingoState"),{phase:"closed"});stopPresence();await remove(ref(db,"rooms/"+bRoom+"/players/"+uid))}bMain();return}if(a==="back"){if(bRoom&&bHost&&bScreen==="library"){bScreen="lobby";bRender()}else if(bRoom){bErr="Leave the room to return to Bingo setup.";bRender()}else bMain();return}if(a==="joinform"){photo=null;inlineDraftPhoto="";inlineDraftName="";inlineProfileEdit=false;bScreen="join";bRender();return}if(a==="unlock"){if(document.getElementById("b-pass")?.value!=="Johnny")throw Error("That password is not correct.");if(!uid)throw Error("Firebase is still signing in. Try again in a moment.");photo=null;inlineDraftPhoto="";inlineDraftName="";inlineProfileEdit=false;await bLoadLib();bScreen="library";bRender();return}if(a==="addperson"){let inp=document.getElementById("b-person-new"),n=(inp?.value||"").trim();if(!n)throw Error("Enter a person or category name.");if(bLib[n])throw Error("That category already exists.");bLib[n]=[];bEnabled[n]=true;await set(ref(db,"bingoLibrary/"+uid),bLib);if(inp)inp.value="";bRender();return}if(a==="addword"){let inp=document.getElementById("b-word-new"),w=(inp?.value||"").trim(),cat=document.getElementById("b-word-cat")?.value;if(!w)throw Error("Enter a Bingo phrase.");if(!Array.isArray(bLib[cat]))bLib[cat]=[];if(!bLib[cat].includes(w))bLib[cat].push(w);await set(ref(db,"bingoLibrary/"+uid),bLib);if(inp)inp.value="";bRender();return}if(a==="resetpack"){if(!confirm("Replace starter categories with the latest curated Bingo pack?"))return;const seed=bSeed();for(const n of Object.keys(seed)){bLib[n]=[...seed[n]];bEnabled[n]=true}await set(ref(db,"bingoLibrary/"+uid),bLib);try{localStorage.setItem(B_PACK_KEY,"1")}catch(_){}bRender();return}if(a==="delcat"){let n=x.dataset.cat;if(B_NAMES.includes(n))throw Error("Starter categories stay available; remove custom categories here.");if(!confirm("Remove "+n+" and all its saved phrases?"))return;delete bLib[n];delete bEnabled[n];await set(ref(db,"bingoLibrary/"+uid),bLib);bRender();return}if(a==="delword"){bLib[x.dataset.cat].splice(+x.dataset.i,1);await set(ref(db,"bingoLibrary/"+uid),bLib);bRender();return}if(a==="size"){bSize=+x.dataset.v;bRender();return}if(a==="create"){await bCreate();return}if(a==="joinform"){bScreen="join";bRender();return}if(a==="join"){await bJoin();return}if(a==="roomsize"){if(!bHost)throw Error("Only the host can choose card size.");bMeta.size=+x.dataset.v;await update(ref(db,"rooms/"+bRoom+"/meta"),{size:bMeta.size});await update(ref(db,"rooms/"+bRoom+"/bingoState"),{size:bMeta.size});bRender();return}if(a==="start"||a==="again"){if(!bHost)throw Error("Only the host can start another round.");await bStart();return}if(a==="returnlobby"){await bReturnLobby();bRender();return}if(a==="edit-settings"){if(!bHost)throw Error("Only the host can edit settings.");await bLoadLib();let chosen=new Set(Array.isArray(bMeta.enabled)?bMeta.enabled:[]);Object.keys(bLib).forEach(n=>bEnabled[n]=chosen.has(n));bSize=+bMeta.size||5;bSound=!!bMeta.sound;bScreen="library";bRender();return}if(a==="save-settings"){await bSaveSettings();bRender();return}if(a==="mark"){await bToggle(+x.dataset.i);return}if(a==="call"){await bCall();return}if(a==="soundtest"){bPlaySound(bChooseSound());return}if(a==="accept"){if(bHost)await bAccept();return}if(a==="reject"){if(bHost)await bReject();return}if(a==="close"){if(bHost)await update(ref(db,"rooms/"+bRoom+"/bingoState"),{phase:"closed"});bMain();return}}catch(q){bErr=q.message||"Bingo could not be updated.";bRender()}},true);
+document.addEventListener("click",async e=>{let home=e.target.closest("[data-bhome]");if(home){e.preventDefault();e.stopImmediatePropagation();bScreen="gate";bErr="";bRender();return}let x=e.target.closest("[data-b]");if(!x)return;e.preventDefault();e.stopImmediatePropagation();let a=x.dataset.b;bErr="";try{if(a==="main"||a==="leave"){if(bRoom){if(bHost)await update(ref(db,"rooms/"+bRoom+"/bingoState"),{phase:"closed"});stopPresence();await remove(ref(db,"rooms/"+bRoom+"/players/"+uid))}bMain();return}if(a==="back"){if(bRoom&&bHost&&bScreen==="library"){bScreen="lobby";bRender()}else if(bRoom){bErr="Leave the room to return to Bingo setup.";bRender()}else bMain();return}if(a==="joinform"){photo=null;inlineDraftPhoto="";inlineDraftName="";inlineProfileEdit=false;bScreen="join";bRender();return}if(a==="unlock"){if(!CHIF.auth?.isAdmin?.()){const em=document.getElementById("b-email")?.value||"",pw=document.getElementById("b-pass")?.value||"";try{await CHIF.auth.signInAdmin(em,pw);}catch(e){throw Error(CHIF.auth.friendlyErr(e));}}if(!uid)throw Error("Firebase is still signing in. Try again in a moment.");photo=null;inlineDraftPhoto="";inlineDraftName="";inlineProfileEdit=false;await bLoadLib();bScreen="library";bRender();return}if(a==="addperson"){let inp=document.getElementById("b-person-new"),n=(inp?.value||"").trim();if(!n)throw Error("Enter a person or category name.");if(bLib[n])throw Error("That category already exists.");bLib[n]=[];bEnabled[n]=true;await set(ref(db,"bingoLibrary/"+uid),bLib);if(inp)inp.value="";bRender();return}if(a==="addword"){let inp=document.getElementById("b-word-new"),w=(inp?.value||"").trim(),cat=document.getElementById("b-word-cat")?.value;if(!w)throw Error("Enter a Bingo phrase.");if(!Array.isArray(bLib[cat]))bLib[cat]=[];if(!bLib[cat].includes(w))bLib[cat].push(w);await set(ref(db,"bingoLibrary/"+uid),bLib);if(inp)inp.value="";bRender();return}if(a==="resetpack"){if(!confirm("Replace starter categories with the latest curated Bingo pack?"))return;const seed=bSeed();for(const n of Object.keys(seed)){bLib[n]=[...seed[n]];bEnabled[n]=true}await set(ref(db,"bingoLibrary/"+uid),bLib);try{localStorage.setItem(B_PACK_KEY,"1")}catch(_){}bRender();return}if(a==="delcat"){let n=x.dataset.cat;if(B_NAMES.includes(n))throw Error("Starter categories stay available; remove custom categories here.");if(!confirm("Remove "+n+" and all its saved phrases?"))return;delete bLib[n];delete bEnabled[n];await set(ref(db,"bingoLibrary/"+uid),bLib);bRender();return}if(a==="delword"){bLib[x.dataset.cat].splice(+x.dataset.i,1);await set(ref(db,"bingoLibrary/"+uid),bLib);bRender();return}if(a==="size"){bSize=+x.dataset.v;bRender();return}if(a==="create"){await bCreate();return}if(a==="joinform"){bScreen="join";bRender();return}if(a==="join"){await bJoin();return}if(a==="roomsize"){if(!bHost)throw Error("Only the host can choose card size.");bMeta.size=+x.dataset.v;await update(ref(db,"rooms/"+bRoom+"/meta"),{size:bMeta.size});await update(ref(db,"rooms/"+bRoom+"/bingoState"),{size:bMeta.size});bRender();return}if(a==="start"||a==="again"){if(!bHost)throw Error("Only the host can start another round.");await bStart();return}if(a==="returnlobby"){await bReturnLobby();bRender();return}if(a==="edit-settings"){if(!bHost)throw Error("Only the host can edit settings.");await bLoadLib();let chosen=new Set(Array.isArray(bMeta.enabled)?bMeta.enabled:[]);Object.keys(bLib).forEach(n=>bEnabled[n]=chosen.has(n));bSize=+bMeta.size||5;bSound=!!bMeta.sound;bScreen="library";bRender();return}if(a==="save-settings"){await bSaveSettings();bRender();return}if(a==="mark"){await bToggle(+x.dataset.i);return}if(a==="call"){await bCall();return}if(a==="soundtest"){bPlaySound(bChooseSound());return}if(a==="accept"){if(bHost)await bAccept();return}if(a==="reject"){if(bHost)await bReject();return}if(a==="close"){if(bHost)await update(ref(db,"rooms/"+bRoom+"/bingoState"),{phase:"closed"});bMain();return}}catch(q){bErr=q.message||"Bingo could not be updated.";bRender()}},true);
 document.addEventListener("change",async e=>{if(e.target.id==="b-who-select"){bPickWho(e.target.value).catch(q=>{bErr=q.message||"Could not save your selection.";bRender()});return}if(e.target.dataset.bcat){bEnabled[e.target.dataset.bcat]=e.target.checked;bRender();return}if(e.target.id==="b-sound")bSound=e.target.checked;if(e.target.id==="b-room-sound"&&bRoom&&bHost){bMeta.sound=e.target.checked;update(ref(db,"rooms/"+bRoom+"/meta"),{sound:bMeta.sound}).catch(q=>{bErr=q.message;bRender()})}},true);
 document.addEventListener("keydown",e=>{if(e.key!=="Enter"||bScreen!=="library")return;if(e.target.id==="b-word-new"){e.preventDefault();document.querySelector("[data-b='addword']")?.click()}else if(e.target.id==="b-person-new"){e.preventDefault();document.querySelector("[data-b='addperson']")?.click()}},true);
 // The entry screen offers create and join; setup is password-gated for hosts.
@@ -11466,11 +11509,11 @@ async function bgRecordWin(winnerName,gameKey,photoUrl=""){
   }
 }
 async function bgResetRanks(){
-  const pw=String(document.getElementById("bg-reset-pw")?.value??bgResetPwDraft??"");
-  if(pw!=="Johnny"){
-    bgResetErr="Incorrect password. Only the host with the password can reset ranks.";
-    bgRender();
-    return;
+  if(!CHIF.auth?.isAdmin?.()){
+    const em=String(document.getElementById("bg-reset-email")?.value||"").trim();
+    const pw=String(document.getElementById("bg-reset-pw")?.value??bgResetPwDraft??"");
+    try{await CHIF.auth.signInAdmin(em,pw);}
+    catch(err){bgResetErr=CHIF.auth.friendlyErr(err);bgRender();return;}
   }
   if(!confirm("Reset all Board Games & Chess ELO ranks permanently?"))return;
   bgRanks={};
@@ -11529,7 +11572,7 @@ function bgRankModalHtml(){
     +'<p class="idg-small" style="margin:0 0 10px">'+(isCh?'Chess ELO starts at 1000 and updates after Offline, vs AI, and Online matches. Chess wins also count in All Games!':'Saved permanently across sessions. Every Board Game win (including Chess) adds to your overall rank.')+'</p>'
     +listHtml
     +(hasAny?(bgResetPromptOpen
-      ? '<div class="bg-reset-box"><label for="bg-reset-pw">🔒 Enter host password to reset all ranks</label><input id="bg-reset-pw" type="password" value="'+bgEsc(bgResetPwDraft)+'" placeholder="Host password" autocomplete="off">'+(bgResetErr?'<div class="idg-error" style="margin:8px 0 0;padding:9px;font-size:13px">'+bgEsc(bgResetErr)+'</div>':'')+'<div class="row" style="margin-top:10px"><button class="btn red" style="margin:0;padding:11px;font-size:15px" data-bg="reset-ranks-confirm">Confirm Reset</button><button class="btn ghost" style="margin:0;padding:11px;font-size:15px" data-bg="reset-ranks-cancel">Cancel</button></div></div>'
+      ? '<div class="bg-reset-box">'+(CHIF.auth?.isAdmin?.()?'<p class="idg-small" style="margin:0 0 6px;color:#86efac">✓ Verified Admin — confirm to reset all ranks.</p>':'<label for="bg-reset-email">🔐 Admin sign-in required to reset all ranks</label><input id="bg-reset-email" type="email" placeholder="Admin email" autocomplete="username" style="margin-bottom:6px"><input id="bg-reset-pw" type="password" value="'+bgEsc(bgResetPwDraft)+'" placeholder="Admin password" autocomplete="current-password">')+(bgResetErr?'<div class="idg-error" style="margin:8px 0 0;padding:9px;font-size:13px">'+bgEsc(bgResetErr)+'</div>':'')+'<div class="row" style="margin-top:10px"><button class="btn red" style="margin:0;padding:11px;font-size:15px" data-bg="reset-ranks-confirm">Confirm Reset</button><button class="btn ghost" style="margin:0;padding:11px;font-size:15px" data-bg="reset-ranks-cancel">Cancel</button></div></div>'
       : '<button class="btn red" style="margin-top:14px;padding:13px;font-size:15px" data-bg="reset-ranks-open">🔒 Reset rank board (Host password)</button>'
     ):'')
     +'</div></div>';
@@ -14754,11 +14797,11 @@ document.addEventListener("input",e=>{
 },true);
 
 // ============================================================================
-// ADMIN STUDIO: Top-left Admin button (Password: Johnny)
+// ADMIN STUDIO: Top-left Admin button (Firebase Admin Auth)
 // Live main-menu reorder, tile colors/text/visibility, background & font theme
 // Saves locally & syncs across all phones via Firebase appConfig/ui
 // ============================================================================
-const ADM_KEY="chif_admin_ui_v1",ADM_PASS="Johnny";
+const ADM_KEY="chif_admin_ui_v1";
 const ADM_GAMES=[
   {id:"casino",sel:"[data-casinohome]",name:"Casino",c1:"#065f46",c2:"#04110b",txt:"#ffffff"},
   {id:"tournaments",sel:"[data-trhome]",name:"Tournaments",c1:"#f59e0b",c2:"#31105c",txt:"#ffffff"},
@@ -15217,7 +15260,7 @@ function chifMakeMinimalCcSvg(bg,fg,santa){
   return "data:image/svg+xml;charset=utf-8,"+encodeURIComponent(svg);
 }
 const CHIF_LOGO_PRESETS=[
-  {id:"festive",name:"🎄 Festive CC",src:"icon-192.png?v=224",hiSrc:"icon-512.png?v=185",isStaticDefault:true},
+  {id:"festive",name:"🎄 Festive CC",src:"icon-192.png?v=225",hiSrc:"icon-512.png?v=185",isStaticDefault:true},
   {id:"classic",name:"✨ Classic CC",src:chifMakeMinimalCcSvg("#16122e","#ffd54a",false)},
   {id:"santa",name:"🎅 Simple Santa",src:chifMakeMinimalCcSvg("#16122e","#ffd54a",true)},
   {id:"crimson",name:"🔴 Crimson CC",src:chifMakeMinimalCcSvg("#4a0e22","#ffd54a",false)},
@@ -15247,14 +15290,14 @@ function chifApplyAppLogo(){
   const fav=document.getElementById("chif-favicon")||document.querySelector('link[rel="icon"]');
   if(fav)fav.href=cur.src;
   const apl=document.getElementById("chif-apple-icon")||document.querySelector('link[rel="apple-touch-icon"]');
-  if(apl)apl.href=cur.isStaticDefault?"icon-180.png?v=224":cur.src;
+  if(apl)apl.href=cur.isStaticDefault?"icon-180.png?v=225":cur.src;
   const bsi=document.getElementById("chif-bs-icon");
   if(bsi)bsi.src=cur.src;
   const man=document.getElementById("chif-manifest-link")||document.querySelector('link[rel="manifest"]');
   if(man){
     if(cur.isStaticDefault){
       if(_chifManifestBlobUrl){try{URL.revokeObjectURL(_chifManifestBlobUrl)}catch(_){}_chifManifestBlobUrl=null}
-      man.href="manifest.json?v=224";
+      man.href="manifest.json?v=225";
     }else{
       try{
         const bg=(admCfg?.theme?.bg)||"#16122e";
@@ -15565,6 +15608,7 @@ function admNormCfg(raw){
     const tx=typeof v.text==="string"?v.text.trim().slice(0,220):"";
     if(st||tx)gameNotices[k]={status:st,text:tx};
   });
+  const authGoogleEnabled=Boolean(raw.authGoogleEnabled);
   const familyMode=Boolean(raw.familyMode);
   const filterMode=Boolean(raw.filterMode);
   const familyFilter=(raw.familyFilter!==false);
@@ -15585,7 +15629,7 @@ function admNormCfg(raw){
   const customBadWords=Array.isArray(raw.customBadWords)?raw.customBadWords.map(w=>String(w||"").trim().toLowerCase()).filter(Boolean).slice(0,80):[];
   const nova=admNormNovaCfg(raw.nova);
   return {
-    theme,font,defaultUiMode,familyMode,filterMode,familyFilter,festiveMode,festiveSnow,festiveScope,festiveOpaque,appLogo,customLogos,customBadWords,nova,
+    theme,font,defaultUiMode,authGoogleEnabled,familyMode,filterMode,familyFilter,festiveMode,festiveSnow,festiveScope,festiveOpaque,appLogo,customLogos,customBadWords,nova,
     heroTitle:typeof raw.heroTitle==="string"&&raw.heroTitle.trim()?raw.heroTitle.slice(0,24):def.heroTitle,
     heroSub:typeof raw.heroSub==="string"&&raw.heroSub.trim()?raw.heroSub.slice(0,80):def.heroSub,
     order,sections,tiles,featured,
@@ -16352,15 +16396,18 @@ function admRenderModal(){
   const prevBoxScroll=hostEl?.querySelector(".adm-box")?.scrollTop||0;
   const prevPoolScroll=hostEl?.querySelector(".adm-feat-pool")?.scrollTop||0;
   if(!hostEl){hostEl=document.createElement("div");hostEl.id="adm-modal-root";document.body.appendChild(hostEl)}
-  if(!admUnlocked){
+  if(CHIF.auth?.isAdmin?.())admUnlocked=true;
+  if(!admUnlocked||!CHIF.auth?.isAdmin?.()){
+    admUnlocked=false;
     hostEl.innerHTML='<div class="adm-modal" data-adm="close"><div class="adm-box">'
-      +'<div class="row"><h2>⚙️ Admin Access</h2><span style="flex:1"></span><button type="button" class="chip" data-adm="close">Close</button></div>'
-      +'<p class="idg-small" style="margin:6px 0 12px">Enter the admin password to reorganise games, pick featured games, and customise colours &amp; fonts.</p>'
-      +'<label class="idg-field">Admin password<input id="adm-pass" type="password" autocomplete="current-password" placeholder="Password"></label>'
+      +'<div class="row"><h2>🔐 Admin Sign-In</h2><span style="flex:1"></span><button type="button" class="chip" data-adm="close">Close</button></div>'
+      +'<p class="idg-small" style="margin:6px 0 10px">Sign in with your verified Firebase Admin email &amp; password (locked to your Admin UID in Firebase security rules).</p>'
+      +'<label class="idg-field">Admin email<input id="adm-email" type="email" autocomplete="username" placeholder="your-admin@email.com"></label>'
+      +'<label class="idg-field" style="margin-top:8px">Admin password<input id="adm-pass" type="password" autocomplete="current-password" placeholder="Password"></label>'
       +(admMsg?'<div class="adm-status '+admMsgType+'">'+esc(admMsg)+'</div>':'')
-      +'<button type="button" class="btn" data-adm="unlock">Unlock Admin Studio</button>'
+      +'<button type="button" class="btn" data-adm="unlock">🔐 Sign In to Admin Studio</button>'
       +'</div></div>';
-    setTimeout(()=>document.getElementById("adm-pass")?.focus(),40);
+    setTimeout(()=>document.getElementById("adm-email")?.focus(),40);
     return;
   }
   const t=admCfg.theme;
@@ -16507,6 +16554,13 @@ function admRenderModal(){
         +'</div>'
       ):'')
     +'</div>'
+    +'<div class="adm-auth-bar">'
+      +'<div class="adm-auth-row">'
+        +'<div style="min-width:0;flex:1"><b style="display:block;font-size:13px;color:#e0f2fe">🔐 Player Auth &amp; Google Sign-In</b><small style="display:block;font-size:11px;color:#bae6fd">'+(admCfg.authGoogleEnabled?'Google/Gmail Sign-In is VISIBLE to players':'Hidden (OFF) — Special ID + optional Password active')+'</small></div>'
+        +'<button type="button" class="adm-econ-tog '+(admCfg.authGoogleEnabled?'on':'off')+'" data-adm="toggle-google">'+(admCfg.authGoogleEnabled?'ON · Hide':'OFF · Enable')+'</button>'
+      +'</div>'
+      +'<div class="row" style="margin:6px 0 0;gap:6px"><input id="adm-unlock-id-inp" maxlength="16" placeholder="Unlock forgotten ID (e.g. SOHRAB7)" style="min-height:34px;padding:5px 9px;font-size:12.5px;text-transform:uppercase"><button type="button" class="chip" style="padding:5px 10px;font-size:11px;white-space:nowrap" data-adm="unlock-player-id">🔓 Reset ID Lock</button></div>'
+    +'</div>'
     +'<div class="adm-fam-bar '+(admCfg.familyMode?'on':'')+'"><div style="min-width:0;flex:1"><b style="display:block;font-size:13px">🛡️ Family-Friendly App Mode</b><small style="display:block;font-size:11px;opacity:.88">'+(admCfg.familyMode?'ACTIVE for everyone — all adult/drinking games &amp; spicy packs are locked':'Off — Standard mode (all games visible unless Child Account locked)')+'</small></div><button type="button" class="adm-econ-tog '+(admCfg.familyMode?'on':'off')+'" data-adm="toggle-family">'+(admCfg.familyMode?'ON · Deactivate':'OFF · Activate')+'</button></div>'
     +'<div class="adm-flt-bar '+(admCfg.filterMode?'on':'')+'">'
       +'<div class="adm-flt-top"><div style="min-width:0;flex:1"><b style="display:block;font-size:13px">🤬 Profanity Filter Mode (Whole App)</b><small style="display:block;font-size:11px;opacity:.88">'+(admCfg.filterMode?'ACTIVE for everyone — bad words &amp; naughty usernames are censored to ***':'Off globally — separate from Child Mode (Child Mode &amp; Child Accounts default ON)')+'</small></div><button type="button" class="adm-econ-tog '+(admCfg.filterMode?'on':'off')+'" data-adm="toggle-filter">'+(admCfg.filterMode?'ON · Deactivate':'OFF · Activate')+'</button></div>'
@@ -16591,9 +16645,29 @@ document.addEventListener("click",async e=>{
   admMsg="";
   if(act==="close"){admOpen=false;if(typeof chifAdmPeopleStopSub==="function")chifAdmPeopleStopSub();if(typeof chifAdmStatsStopSub==="function")chifAdmStatsStopSub();admRenderModal();return}
   if(act==="unlock"){
+    const em=(document.getElementById("adm-email")?.value||"").trim();
     const pw=document.getElementById("adm-pass")?.value||"";
-    if(pw!==ADM_PASS){admMsg="Wrong password.";admMsgType="err";admRenderModal();return}
-    admUnlocked=true;if(admTab==="people"&&typeof chifAdmPeopleStartSub==="function")chifAdmPeopleStartSub();if(admTab==="stats"&&typeof chifAdmStatsStartSub==="function")chifAdmStatsStartSub();admApplyHomeUi();admRenderModal();return;
+    if(!em||!pw){admMsg="Enter both your Admin email and password.";admMsgType="err";admRenderModal();return}
+    admMsg="Signing in…";admMsgType="warn";admRenderModal();
+    try{
+      await CHIF.auth.signInAdmin(em,pw);
+      admUnlocked=true;admMsg="✓ Verified Admin session active!";admMsgType="ok";
+      if(admTab==="people"&&typeof chifAdmPeopleStartSub==="function")chifAdmPeopleStartSub();
+      if(admTab==="stats"&&typeof chifAdmStatsStartSub==="function")chifAdmStatsStartSub();
+      admApplyHomeUi();admRenderModal();
+    }catch(err){
+      admUnlocked=false;admMsg=CHIF.auth.friendlyErr(err);admMsgType="err";admRenderModal();
+    }
+    return;
+  }
+  if(act==="toggle-google"){admCfg.authGoogleEnabled=!admCfg.authGoogleEnabled;await admSave(false);return}
+  if(act==="unlock-player-id"){
+    const raw=document.getElementById("adm-unlock-id-inp")?.value||"";
+    try{
+      const unlockedId=await CHIF.auth.adminUnlockProtectedId(raw);
+      admMsg="✓ Cleared password lock on @"+unlockedId+". Player can now reclaim their ID!";admMsgType="ok";admRenderModal();
+    }catch(err){admMsg=CHIF.auth.friendlyErr(err);admMsgType="err";admRenderModal();}
+    return;
   }
   if(act==="toggle-festive"){admCfg.festiveMode=!admCfg.festiveMode;await admSave(false);try{if(typeof chifSyncFestiveUi==="function")chifSyncFestiveUi();if(typeof catApplyHomeUi==="function")catApplyHomeUi(true)}catch(_){};return}
   if(act==="festive-snow"){const v=b.dataset.v;if(["gentle","classic","blizzard"].includes(v)){admCfg.festiveSnow=v;await admSave(false);try{if(typeof chifSyncFestiveUi==="function")chifSyncFestiveUi()}catch(_){}}return}
@@ -16659,7 +16733,7 @@ document.addEventListener("click",async e=>{
     if(typeof chifRebuildProfanityRegex==="function")chifRebuildProfanityRegex();
     await admSave(false);try{chifApplyDomFilter()}catch(_){};return;
   }
-  if(act==="lock"){admUnlocked=false;admOpen=false;admDirty=false;if(typeof chifAdmPeopleStopSub==="function")chifAdmPeopleStopSub();if(typeof chifAdmStatsStopSub==="function")chifAdmStatsStopSub();admApplyHomeUi();admRenderModal();return}
+  if(act==="lock"){admUnlocked=false;admOpen=false;admDirty=false;if(typeof chifAdmPeopleStopSub==="function")chifAdmPeopleStopSub();if(typeof chifAdmStatsStopSub==="function")chifAdmStatsStopSub();await CHIF.auth.signOutToGuest();admApplyHomeUi();admRenderModal();return}
   if(act==="tab"){admTab=b.dataset.v||"games";if((admTab==="coins"||admTab==="people"||admTab==="stats")&&typeof chifAdmLoadAccounts==="function")chifAdmLoadAccounts();if(admTab==="people"&&typeof chifAdmPeopleStartSub==="function")chifAdmPeopleStartSub();else if(typeof chifAdmPeopleStopSub==="function")chifAdmPeopleStopSub();if(admTab==="stats"&&typeof chifAdmStatsStartSub==="function")chifAdmStatsStartSub();else if(typeof chifAdmStatsStopSub==="function")chifAdmStatsStopSub();admRenderModal();return}
   if(act==="preset"){
     const p=ADM_PRESETS[+b.dataset.v];
@@ -17270,7 +17344,7 @@ function pwInjectHomeControls(){
       const bar=document.createElement("section");
       bar.className="pw-install-bar";
       bar.dataset.pwBar="1";
-      bar.innerHTML='<div class="pw-install-ico"><img data-chif-live-logo="1" src="'+esc(typeof chifResolveAppLogo==="function"?chifResolveAppLogo(false).src:"icon-192.png?v=224")+'" alt=""></div>'
+      bar.innerHTML='<div class="pw-install-ico"><img data-chif-live-logo="1" src="'+esc(typeof chifResolveAppLogo==="function"?chifResolveAppLogo(false).src:"icon-192.png?v=225")+'" alt=""></div>'
         +'<div class="pw-install-copy"><b>Add CHIFCHAF to Home Screen</b><small>'+(pwDeferredPrompt?'1-tap install — play full-screen like a real app.':'Save as a phone app shortcut (plus Lock Screen tip).')+'</small></div>'
         +'<button type="button" class="pw-install-go" data-pw="'+(pwDeferredPrompt?'native-install':'open-install')+'">'+(pwDeferredPrompt?'Install':'How')+'</button>'
         +'<button type="button" class="pw-install-x" data-pw="dismiss-bar" aria-label="Dismiss">✕</button>';
@@ -17329,7 +17403,7 @@ function pwRenderModal(){
       : '<p class="idg-small" style="margin:0 0 8px">On Android, install the app to your Home Screen first, then go to <b>Settings → Lock Screen → Shortcuts</b> (or use a Lock Screen widget) to assign CHIFCHAF.</p>')
     +'<div class="pw-url-row"><input id="pw-share-url" readonly value="'+esc(cleanUrl)+'"><button type="button" class="chip" style="padding:8px 12px;white-space:nowrap" data-pw="copy-url">'+(pwCopied?'✓ Copied!':'Copy link')+'</button></div>'
     +'</div>';
-  const pwLogoSrc=typeof chifResolveAppLogo==="function"?chifResolveAppLogo(false).src:"icon-192.png?v=224";
+  const pwLogoSrc=typeof chifResolveAppLogo==="function"?chifResolveAppLogo(false).src:"icon-192.png?v=225";
   const pwLogoName=typeof chifResolveAppLogo==="function"?chifResolveAppLogo(false).name:"CHIFCHAF";
   root.innerHTML='<div class="adm-modal" data-pw="close-modal"><div class="adm-box">'
     +'<div class="row"><h2>📲 App Shortcut</h2><span style="flex:1"></span><button type="button" class="chip" data-pw="close-modal">Close</button></div>'
@@ -17877,7 +17951,7 @@ function nvHeaderHtml(){
       +'<div class="nv-brand-row">'
         +(admCfg?.appLogo?.showInHeader&&typeof chifResolveAppLogo==="function"?'<img class="nv-logo-badge" data-chif-live-logo="1" src="'+esc(chifResolveAppLogo(false).src)+'" alt="">':'')
         +'<span class="nv-wordmark">'+esc(title)+'</span>'
-        +'<span class="nv-ver">v224</span>'
+        +'<span class="nv-ver">v225</span>'
         +(typeof chifIsTvDevice==="function"&&chifIsTvDevice()?'<span class="nv-tv-tag">📺 TV</span>':'')
       +'</div>'
       +'<span class="nv-subcredit">Party &amp; Social Studio · <b>by Sohrab</b></span>'
@@ -37293,6 +37367,9 @@ function chifHydrateAcctFromSnap(id,v,fallbackName=""){
     friends:(o.friends&&typeof o.friends==="object")?o.friends:{},
     photo:typeof o.photo==="string"?o.photo:"",
     ...chifMergeLocalClaims(id,o),
+    ownerUid:typeof o.ownerUid==="string"?o.ownerUid:"",
+    protected:Boolean(o.protected||o.ownerUid),
+    authMethod:typeof o.authMethod==="string"?o.authMethod:"",
     childLocked:Boolean(o.childLocked),
     childFilter:(o.childFilter!==false),
     showOnline:(o.showOnline!==false),
@@ -37597,6 +37674,11 @@ async function chifAcctLoadById(rawId,carryOverride=null){
     if(!snap||!snap.exists()){
       chifAcctMsg="No account found with ID \""+id+"\". Tap \"Claim New ID\" to create it!";
       chifAcctMsgType="err";return;
+    }
+    if(CHIF.auth?.needsAuthForAccount?.(snap.val())){
+      chifAcctBusy=false;renderHomeProfile();
+      CHIF.auth.openPasswordPrompt(targetId,snap.val()?.authMethod||"password",async()=>{await chifAcctLoadById(targetId,carryOverride);});
+      return;
     }
     if(carryOverride===null&&chifIsFirstIdSwap(targetId)){
       chifCarryModal={mode:"load",targetId};
@@ -38202,7 +38284,11 @@ function chifAcctProfileStripHtml(){
     +'</div>'
     +'<div class="cc-prof-id-row">'
       +'<div class="cc-prof-id-left">'
-        +'<button type="button" class="cc-id-pill" data-chifacct="copy-id" title="Tap to copy your Special ID">🆔 '+esc(idTxt)+'</button>'+(typeof chifFamilyBadgeHtml==="function"?chifFamilyBadgeHtml():"")
+        +'<button type="button" class="cc-id-pill" data-chifacct="copy-id" title="Tap to copy your Special ID">🆔 '+esc(idTxt)+'</button>'
+        +(Boolean(chifAcctData?.protected||chifAcctData?.ownerUid)
+          ?'<button type="button" class="chif-sec-badge ok" data-chifauth="open-sec" title="ID Protected">🔒</button>'
+          :'<button type="button" class="chif-sec-badge warn" data-chifauth="open-sec" title="Protect your packs &amp; friends with an optional password">🔓 Secure</button>')
+        +(typeof chifFamilyBadgeHtml==="function"?chifFamilyBadgeHtml():"")
       +'</div>'
       +'<div class="cc-prof-id-right">'
         +'<button type="button" class="cc-id-btn" data-chifacct="toggle-id">'+(chifAcctPanelOpen?'Close':'Switch / Claim ID')+'</button>'
@@ -38236,7 +38322,7 @@ function chifRenderInfoModal(){
       +'<div style="font-size:10.5px;font-weight:950;letter-spacing:1.6px;color:#fde047">YOUR PERMANENT CLOUD ID</div>'
       +'<div style="font-family:ui-monospace,monospace;font-size:28px;font-weight:1000;letter-spacing:3px;color:#fff;margin:5px 0">'+esc(idTxt)+'</div>'
       +'<div style="display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:900;color:#fef08a">'+chifCoinSvg(20)+' '+coins+' Chifchaf Coins</div>'
-      +'<div style="margin-top:9px"><button type="button" class="chip on" data-chifacct="copy-id">📋 Copy My ID</button></div>'
+      +'<div style="margin-top:9px;display:flex;gap:7px;justify-content:center;flex-wrap:wrap"><button type="button" class="chip on" data-chifacct="copy-id">📋 Copy My ID</button><button type="button" class="chip" style="border-color:'+(Boolean(chifAcctData?.protected||chifAcctData?.ownerUid)?'#4ade80;color:#bbf7d0':'#fbbf24;color:#fef08a')+'" data-chifauth="open-sec">'+(Boolean(chifAcctData?.protected||chifAcctData?.ownerUid)?'🔒 ID Protected':'🔓 Add Password Lock')+'</button></div>'
     +'</div>'
     +'<div class="dx-rules-grid">'
       +'<div class="dx-rule-step"><span class="dx-rule-num">💾</span><div><b>Save &amp; Remember This ID!</b><div class="idg-small">Even if you clear browser data, change devices, or rename yourself, typing this ID in your Profile restores all your <b>Chifchaf Coins</b> and <b>Pokémon TCG cards</b>!</div></div></div>'
@@ -40304,7 +40390,7 @@ function pkMount(body){
     +(pkRulesOpen?pkRulesModalHtml():"")
     +(pkRewardsOpen?pkRewardsModalHtml():"")
     +pkInspectModalHtml()
-    +'<p class="idg-small" style="text-align:center;margin-top:14px;opacity:.6">CHIFCHAF TCG <b style="color:#38bdf8">v224</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin-top:14px;opacity:.6">CHIFCHAF TCG <b style="color:#38bdf8">v225</b> · '+BUILD+'</p>'
   );
 }
 
@@ -42703,7 +42789,7 @@ function jhMount(body,title="🤣 Joking Hazard",allowFs=false){
     +(jhGalleryOpen?jhGalleryModalHtml(history,customCards):"")
     +(jhMakerOpen?jhMakerModalHtml():"")
     +jhZoomModalHtml()
-    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#4ade80">v224</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#4ade80">v225</b> · '+BUILD+'</p>'
   );
 }
 
@@ -44201,7 +44287,7 @@ function doMount(body,title="🍻 Drunk-Opoly 3D",allowFs=false){
     +(doRulesOpen?doRulesGuideHtml():"")
     +(doActiveRulesOpen?doActiveRulesModalHtml(rules):"")
     +doInspectTileModalHtml()
-    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#facc15">v224</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#facc15">v225</b> · '+BUILD+'</p>'
   );
 }
 
@@ -46126,7 +46212,7 @@ function casMount(body,title="🎰 Casino Royale"){
     +(casErr?'<div class="idg-error" style="margin:0">'+bgEsc(casErr)+'</div>':'')
     +body
     +'</div>'
-    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF CASINO <b style="color:#facc15">v224</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF CASINO <b style="color:#facc15">v225</b> · '+BUILD+'</p>'
   );
 }
 
@@ -47451,7 +47537,7 @@ function trMount(inner,subTitle="Tournaments",icon="🏆"){
     +'</div>'
     +(trErr?'<div class="idg-error">'+bgEsc(trErr)+'</div>':'')
     +inner
-    +'<p class="idg-small" style="text-align:center;margin:10px 0 0;opacity:.75">CHIFCHAF <b style="color:#fde047">v224</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin:10px 0 0;opacity:.75">CHIFCHAF <b style="color:#fde047">v225</b> · '+BUILD+'</p>'
     +'</div>'
   );
 }
@@ -49379,7 +49465,7 @@ function pcRenderViewScreen(){
       +'</div>'
     +'</div>'
     +modalHtml
-    +'<p class="idg-small" style="text-align:center;margin:4px 0 0;opacity:.7">CHIFCHAF <b style="color:#fde047">v224</b> · Point Counters</p>'
+    +'<p class="idg-small" style="text-align:center;margin:4px 0 0;opacity:.7">CHIFCHAF <b style="color:#fde047">v225</b> · Point Counters</p>'
     +'</div>';
   pcLastPopCardId="";
 }
@@ -51646,7 +51732,7 @@ function hsMount(body){
     +'</div>'
     +(hsHowOpen?hsRulesModalHtml():'')
     +(hsCustomOpen?hsCustomModalHtml():'')
-    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#ef4444">v224</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#ef4444">v225</b> · '+BUILD+'</p>'
   );
 }
 function hsRulesModalHtml(){
@@ -54679,7 +54765,7 @@ function sfMount(body,extraModal=""){
     +(sfTacOpen?sfTacModalHtml():"")
     +extraModal
     +(sfErr?'<div class="idg-error">'+bgEsc(sfErr)+'</div>':'')
-    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#4ade80">v224</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#4ade80">v225</b> · '+BUILD+'</p>'
   );
 }
 
@@ -56673,7 +56759,7 @@ function dcMount(body){
     +(dcHowOpen?dcHowModalHtml():"")
     +(dcZoomId?('<div class="dx-zoom-modal" data-dc="zoom-close"><div class="dx-zoom-card">'+dcCardSvg(dcZoomId)+'</div><button type="button" class="chip on" data-dc="zoom-close">Close Evidence</button></div>'):"")
     +(dcErr?'<div class="idg-error">'+bgEsc(dcErr)+'</div>':'')
-    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#4ade80">v224</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#4ade80">v225</b> · '+BUILD+'</p>'
   );
 }
 
@@ -60332,8 +60418,9 @@ function rkRenderModal(){
     +'</div>';
   }else if(rkEditPwOpen){
     manageHtml='<div class="bg-reset-box" style="margin:2px 0 0">'
-      +'<label for="rk-edit-pw">🔒 Enter Host / Admin password to edit or remove ranks</label>'
-      +'<input id="rk-edit-pw" type="password" placeholder="Host password" autocomplete="off">'
+      +(CHIF.auth?.isAdmin?.()
+        ?'<p class="idg-small" style="margin:0 0 6px;color:#86efac">✓ Verified Admin — tap Unlock below to edit ranks.</p>'
+        :'<label for="rk-edit-email">🔐 Admin sign-in required to edit or remove ranks</label><input id="rk-edit-email" type="email" placeholder="Admin email" autocomplete="username" style="margin-bottom:6px"><input id="rk-edit-pw" type="password" placeholder="Admin password" autocomplete="current-password">')
       +(rkEditPwErr?'<div class="idg-error" style="margin:8px 0 0;padding:8px;font-size:12.5px">'+esc(rkEditPwErr)+'</div>':'')
       +'<div class="row" style="margin-top:9px"><button type="button" class="btn" style="margin:0;padding:10px;font-size:14px" data-rk="unlock-edit">Unlock</button><button type="button" class="btn ghost" style="margin:0;padding:10px;font-size:14px" data-rk="cancel-pw">Cancel</button></div>'
     +'</div>';
@@ -60460,8 +60547,12 @@ document.addEventListener("click",async e=>{
   }
   if(a==="cancel-pw"){rkEditPwOpen=false;rkEditPwErr="";rkRenderModal();return}
   if(a==="unlock-edit"){
-    const pw=document.getElementById("rk-edit-pw")?.value||"";
-    if(pw!=="Johnny"){rkEditPwErr="Incorrect Host / Admin password.";rkRenderModal();return}
+    if(!CHIF.auth?.isAdmin?.()){
+      const em=document.getElementById("rk-edit-email")?.value||"";
+      const pw=document.getElementById("rk-edit-pw")?.value||"";
+      try{await CHIF.auth.signInAdmin(em,pw);}
+      catch(err){rkEditPwErr=CHIF.auth.friendlyErr(err);rkRenderModal();return;}
+    }
     rkEditMode=true;rkEditPwOpen=false;rkEditPwErr="";rkGiveMsg="";rkGiveMsgErr=false;
     if(typeof chifAdmLoadAccounts==="function"&&!Object.keys(chifAdmAccounts||{}).length)chifAdmLoadAccounts().then(()=>{if(rkModalOpen&&rkEditMode)rkRenderModal()}).catch(()=>{});
     window.CHIF_SFX?.play("coin");rkRenderModal();return;
@@ -73427,7 +73518,7 @@ function f7Mount(body,extraModal=""){
         +'<button type="button" class="chip" data-f7="rules-open" style="padding:7px 10px;font-size:12.5px;white-space:nowrap;flex:none">? Rules</button>'
         +'<button type="button" class="chip" data-f7="home" style="white-space:nowrap;flex:none">Home</button></div>'
         +'<div class="b-flow">'+(f7Err?'<div class="idg-error">'+bgEsc(f7Err)+'</div>':'')+body+'</div>'
-        +'<p class="idg-small" style="text-align:center;margin-top:14px">Card Table · Flip 7 <b style="color:#fde047">v224</b> · '+BUILD+'</p>'
+        +'<p class="idg-small" style="text-align:center;margin-top:14px">Card Table · Flip 7 <b style="color:#fde047">v225</b> · '+BUILD+'</p>'
       :body+chifGmFabHtml(chifGmCtx)+chifGmRenderMenuModal()
     )
     +(f7RulesOpen?f7RulesModalHtml():"")
@@ -75411,7 +75502,7 @@ document.addEventListener("click",async e=>{
 
 
 // ============================================================================
-// v224: TRAP QUEST — 3D ISOMETRIC TACTICAL ARENA x ULTIMATE CHICKEN HORSE TRAPS
+// v225: TRAP QUEST — 3D ISOMETRIC TACTICAL ARENA x ULTIMATE CHICKEN HORSE TRAPS
 // ============================================================================
 const TRQ_GRID=9;
 const TRQ_DIRS=[
@@ -77708,7 +77799,7 @@ document.addEventListener("click",async e=>{
 
 
 // ============================================================================
-// v224: CHIF TRAPS RUNS (PART 3) — 8 STAGES · 8 MASCOTS + HATS · CREATIVE MODE
+// v225: CHIF TRAPS RUNS (PART 3) — 8 STAGES · 8 MASCOTS + HATS · CREATIVE MODE
 // ============================================================================
 const CTR_W=1200,CTR_H=675,CTR_CELL=50;
 
@@ -77942,7 +78033,7 @@ let ctrRaf=0,ctrLastTs=0,ctrAcc=0;
 let ctrCanvasBound=null,ctrPadBound=null;
 let ctrKeys={};
 
-// --- DROP 1 (v224): FUNKY GROOVE SOUNDTRACK & CRISP CARTOON SFX ---
+// --- DROP 1 (v225): FUNKY GROOVE SOUNDTRACK & CRISP CARTOON SFX ---
 const CTR_AUDIO=(()=>{
   const KEY="chif_ctr_bgm_v1";
   let musicOff=false;
@@ -78205,7 +78296,7 @@ function ctrCreateMatch(players,opts){
 
 
 // ============================================================================
-// DROP 3 (v224): INTERACTIVE TREEHOUSE HUB LOBBY (SOLO · ONLINE · TV MODE)
+// DROP 3 (v225): INTERACTIVE TREEHOUSE HUB LOBBY (SOLO · ONLINE · TV MODE)
 // ============================================================================
 const CTR_TH_BLOCKS=[
   {x:20,y:585,w:1160,h:90,kind:"th_ground"},
@@ -81672,7 +81763,7 @@ function ctrRender(){
       +'<button type="button" class="chip" data-ctr="rules-open" style="padding:7px 10px;font-size:12.5px;white-space:nowrap;flex:none">? Rules</button>'
       +'<button type="button" class="chip" data-ctr="home" style="white-space:nowrap;flex:none">Home</button></div>'
       +'<div class="b-flow">'+(ctrErr?'<div class="idg-error">'+bgEsc(ctrErr)+'</div>':'')+body+'</div>'
-      +'<p class="idg-small" style="text-align:center;margin-top:14px">Board &amp; Arcade · Chif Traps Runs v224 · '+BUILD+'</p>'
+      +'<p class="idg-small" style="text-align:center;margin-top:14px">Board &amp; Arcade · Chif Traps Runs v225 · '+BUILD+'</p>'
       +(ctrRulesOpen?ctrRulesModalHtml():"")
   );
 }
@@ -81833,7 +81924,7 @@ document.addEventListener("click",async e=>{
 
 
 // ============================================================================
-// v224: CHIFOPOLY (PART 1) — LUXURY TV BOARD + CINEMATIC PHONE CONTROLLERS
+// v225: CHIFOPOLY (PART 1) — LUXURY TV BOARD + CINEMATIC PHONE CONTROLLERS
 // ============================================================================
 const MN_TOKENS=[
   {id:"hat",name:"Top Hat",ico:"🎩",col:"#38bdf8"},
@@ -84723,7 +84814,7 @@ document.addEventListener("click",async e=>{
 
 
 // ============================================================================
-// v224: ADMIN GAME NOTICES & STATUS RIBBONS ENGINE
+// v225: ADMIN GAME NOTICES & STATUS RIBBONS ENGINE
 // Synced live via existing Firebase appConfig/ui (admCfg.gameNotices)
 // ============================================================================
 const CHIF_NOTICE_STATUSES=[

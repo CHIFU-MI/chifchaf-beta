@@ -1,0 +1,102 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "appConfig": {
+      ".read": true,
+      ".write": "auth != null && auth.uid === 'wjF2QhAgneWqiV2bBT0X2Ydtg3p1'"
+    },
+    "bingoLibrary": {
+      "$uid": {
+        ".read": "auth != null && (auth.uid === $uid || auth.uid === 'wjF2QhAgneWqiV2bBT0X2Ydtg3p1')",
+        ".write": "auth != null && (auth.uid === $uid || auth.uid === 'wjF2QhAgneWqiV2bBT0X2Ydtg3p1')"
+      }
+    },
+    "chifUidToId": {
+      "$uid": {
+        ".read": "auth != null && (auth.uid === $uid || auth.uid === 'wjF2QhAgneWqiV2bBT0X2Ydtg3p1')",
+        ".write": "auth != null && (auth.uid === $uid || auth.uid === 'wjF2QhAgneWqiV2bBT0X2Ydtg3p1')"
+      }
+    },
+    "chifAccounts": {
+      ".read": "auth != null && auth.uid === 'wjF2QhAgneWqiV2bBT0X2Ydtg3p1'",
+      "$acctId": {
+        ".read": "auth != null",
+        ".write": "auth != null && (auth.uid === 'wjF2QhAgneWqiV2bBT0X2Ydtg3p1' || !data.exists() || !data.child('ownerUid').exists() || data.child('ownerUid').val() === '' || data.child('ownerUid').val() === auth.uid)",
+        "ownerUid": {
+          ".validate": "newData.isString() && (auth.uid === 'wjF2QhAgneWqiV2bBT0X2Ydtg3p1' || newData.val() === auth.uid)"
+        },
+        "friendRequests": {
+          "$fromId": {
+            ".write": "auth != null"
+          }
+        },
+        "chifChats": {
+          "$chatKey": {
+            ".write": "auth != null"
+          }
+        },
+        "chatUnread": {
+          "$fromId": {
+            ".write": "auth != null"
+          }
+        },
+        "chatLast": {
+          "$fromId": {
+            ".write": "auth != null"
+          }
+        },
+        "sharedCounters": {
+          "$cid": {
+            ".write": "auth != null"
+          }
+        },
+        "pointCounters": {
+          "$cid": {
+            ".write": "auth != null"
+          }
+        }
+      }
+    },
+    "boardGameRanks": {
+      ".read": true,
+      ".write": "auth != null && auth.uid === 'wjF2QhAgneWqiV2bBT0X2Ydtg3p1'",
+      "$playerKey": {
+        ".write": "auth != null && (auth.uid === 'wjF2QhAgneWqiV2bBT0X2Ydtg3p1' || !data.exists() || (newData.exists() && newData.child('wins').isNumber() && (!data.child('wins').exists() || (newData.child('wins').val() >= data.child('wins').val() && newData.child('wins').val() <= data.child('wins').val() + 3))))"
+      }
+    },
+    "siteStats": {
+      ".read": "auth != null && auth.uid === 'wjF2QhAgneWqiV2bBT0X2Ydtg3p1'",
+      ".write": "auth != null && auth.uid === 'wjF2QhAgneWqiV2bBT0X2Ydtg3p1'",
+      "liveSessions": {
+        ".read": "auth != null",
+        "$vid": {
+          ".write": "auth != null"
+        }
+      },
+      "summary": {
+        ".write": "auth != null && (auth.uid === 'wjF2QhAgneWqiV2bBT0X2Ydtg3p1' || newData.exists())"
+      },
+      "daily": {
+        ".write": "auth != null && (auth.uid === 'wjF2QhAgneWqiV2bBT0X2Ydtg3p1' || newData.exists())"
+      },
+      "games": {
+        ".write": "auth != null && (auth.uid === 'wjF2QhAgneWqiV2bBT0X2Ydtg3p1' || newData.exists())"
+      },
+      "devices": {
+        ".write": "auth != null && (auth.uid === 'wjF2QhAgneWqiV2bBT0X2Ydtg3p1' || newData.exists())"
+      }
+    },
+    "rooms": {
+      "$code": {
+        ".read": "auth != null",
+        ".write": "auth != null && (!data.exists() || data.child('meta/hostUid').val() === auth.uid || data.child('players').child(auth.uid).exists() || auth.uid === 'wjF2QhAgneWqiV2bBT0X2Ydtg3p1')",
+        "players": {
+          "$puid": {
+            ".write": "auth != null && ($puid === auth.uid || data.parent().parent().child('meta/hostUid').val() === auth.uid || auth.uid === 'wjF2QhAgneWqiV2bBT0X2Ydtg3p1')"
+          }
+        }
+      }
+    }
+  }
+}
