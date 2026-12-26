@@ -10,23 +10,24 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="CHIFCHAF">
-<link id="chif-manifest-link" rel="manifest" href="manifest.json?v=229">
-<link id="chif-favicon" rel="icon" type="image/png" href="icon-192.png?v=229">
-<link id="chif-apple-icon" rel="apple-touch-icon" href="icon-180.png?v=229">
+<link id="chif-manifest-link" rel="manifest" href="manifest.json?v=230">
+<link id="chif-favicon" rel="icon" type="image/png" href="icon-192.png?v=230">
+<link id="chif-apple-icon" rel="apple-touch-icon" href="icon-180.png?v=230">
 <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://chifchaf-d6fc7-default-rtdb.europe-west1.firebasedatabase.app" crossorigin>
 <link rel="preconnect" href="https://identitytoolkit.googleapis.com" crossorigin>
 <link rel="modulepreload" href="https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js" crossorigin>
 <link rel="modulepreload" href="https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js" crossorigin>
 <link rel="modulepreload" href="https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js" crossorigin>
-<link rel="stylesheet" href="css/app.css?v=229">
-<script src="core/chif-core.js?v=229"></script>
-<script src="core/chif-auth.js?v=229"></script>
-<script src="core/chif-nav.js?v=229"></script>
-<script src="core/chif-ui.js?v=229"></script>
+<link rel="stylesheet" href="css/app.css?v=230">
+<script src="core/chif-core.js?v=230"></script>
+<script src="core/chif-input.js?v=230"></script>
+<script src="core/chif-auth.js?v=230"></script>
+<script src="core/chif-nav.js?v=230"></script>
+<script src="core/chif-ui.js?v=230"></script>
 </head>
 <body class="chif-booting">
-<div id="chif-boot-splash" aria-hidden="true"><img id="chif-bs-icon" class="chif-bs-icon" src="icon-192.png?v=229" alt=""><div class="chif-bs-logo">CHIFCHAF</div><div class="chif-bs-sub">Party &amp; Social Studio</div><div class="chif-bs-bar"><i></i></div></div>
+<div id="chif-boot-splash" aria-hidden="true"><img id="chif-bs-icon" class="chif-bs-icon" src="icon-192.png?v=230" alt=""><div class="chif-bs-logo">CHIFCHAF</div><div class="chif-bs-sub">Party &amp; Social Studio</div><div class="chif-bs-bar"><i></i></div></div>
 <div id="app"></div>
 <script>
 
@@ -894,7 +895,7 @@ window.CHIF_SFX=(()=>{
   const unlock=()=>{setAmbient()};
   document.addEventListener("pointerdown",unlock,{passive:true,capture:true});
   document.addEventListener("keydown",unlock,{passive:true,capture:true});
-  document.addEventListener("click",e=>{
+  CHIF.input.onClick("*",e=>{
     if(!e.target||!e.target.closest)return;
     const b=e.target.closest("button,a[data-a],a[data-imp],[data-a='show']");
     if(!b||b.disabled)return;
@@ -1054,7 +1055,7 @@ window.CHIF_ART=(()=>{
     penPaper:"art-penpaper",scattergories:"art-scattergories",sc:"art-scattergories",hangman:"art-hangman",hm:"art-hangman",warships:"art-warships",ws:"art-warships",dotsboxes:"art-dotsboxes",dbx:"art-dotsboxes",twentyq:"art-twentyq",tq:"art-twentyq",flip7:"art-flip7",f7:"art-flip7",explodingkittens:"art-explodingkittens",ek:"art-explodingkittens",pokemontcg:"art-pokemontcg",pk:"art-pokemontcg",
     tournaments:"art-tournaments",quickGames:"art-quickgames",quickgames:"art-quickgames",stoptimer:"art-stoptimer",wavelength:"art-wavelength",highlow:"art-highlow",hotseat:"art-hotseat",hs:"art-hotseat",spyfall:"art-spyfall",sf:"art-spyfall",detectiveclub:"art-detectiveclub",dc:"art-detectiveclub",guessing:"art-guessing",worldmix:"art-guessing",guessflag:"art-guessflag",guesscountry:"art-guesscountry",guesslang:"art-guesslang",guessplace:"art-guessplace",whoami:"art-whoami",wai:"art-whoami",liarsdice:"art-liarsdice",ld:"art-liarsdice",taboo:"art-taboo",tb:"art-taboo",codenames:"art-codenames",cn:"art-codenames",bombbusters:"art-bombbusters",bb:"art-bombbusters",trapquest:"art-trapquest",trq:"art-trapquest",chiftrapsruns:"art-chiftrapsruns",ctr:"art-chiftrapsruns",monopoly:"art-monopoly",mn:"art-monopoly"
   };
-  const FILES={"art-monopoly":"assets/icons/art-monopoly.svg?v=229","art-chiftrapsruns":"assets/icons/art-chiftrapsruns.svg?v=229","art-trapquest":"assets/icons/art-trapquest.svg?v=229","art-bombbusters":"assets/icons/art-bombbusters.svg?v=229","art-flip7":"assets/icons/art-flip7.svg?v=229","art-liarsdice":"assets/icons/art-liarsdice.svg?v=229","art-taboo":"assets/icons/art-taboo.svg?v=229","art-codenames":"assets/icons/art-codenames.svg?v=229","art-huescues":"assets/icons/art-huescues.webp?v=229","art-uno":"assets/icons/art-uno.webp?v=229","art-wyr":"assets/icons/art-wyr.webp?v=229","art-tod":"assets/icons/art-tod.webp?v=229","art-impostor":"assets/icons/art-impostor.webp?v=229","art-spoon":"assets/icons/art-spoon.webp?v=229","art-rof":"assets/icons/art-rof.webp?v=229","art-nhie":"assets/icons/art-nhie.webp?v=229","art-bingo":"assets/icons/art-bingo.webp?v=229","art-classicbingo":"assets/icons/art-classicbingo.webp?v=229","art-blind20":"assets/icons/art-blind20.webp?v=229","art-idgame":"assets/icons/art-idgame.webp?v=229","art-cheat":"assets/icons/art-cheat.webp?v=229","art-crazy8":"assets/icons/art-crazy8.webp?v=229","art-blackjack":"assets/icons/art-blackjack.webp?v=229","art-gofish":"assets/icons/art-gofish.webp?v=229","art-snakes":"assets/icons/art-snakes.webp?v=229","art-ludo":"assets/icons/art-ludo.webp?v=229","art-chess":"assets/icons/art-chess.webp?v=229","art-draughts":"assets/icons/art-draughts.webp?v=229","art-connect4":"assets/icons/art-connect4.webp?v=229","art-ttt":"assets/icons/art-ttt.webp?v=229","art-cards":"assets/icons/art-cards.webp?v=229","art-boardgames":"assets/icons/art-boardgames.webp?v=229","art-penpaper":"assets/icons/art-penpaper.webp?v=229","art-scattergories":"assets/icons/art-scattergories.webp?v=229","art-hangman":"assets/icons/art-hangman.svg?v=229","art-dotsboxes":"assets/icons/art-dotsboxes.svg?v=229","art-twentyq":"assets/icons/art-twentyq.svg?v=229","art-mafia":"assets/icons/art-mafia.svg?v=229","art-imnotdrunk":"assets/icons/art-imnotdrunk.svg?v=229","art-cah":"assets/icons/art-cah.svg?v=229","art-dixit":"assets/icons/art-dixit.svg?v=229","art-warships":"assets/icons/art-warships.svg?v=229","art-explodingkittens":"assets/icons/art-explodingkittens.svg?v=229","art-pokemontcg":"assets/icons/art-pokemontcg.svg?v=229","art-tournaments":"assets/icons/art-tournaments.webp?v=229","art-quickgames":"assets/icons/art-quickgames.webp?v=229","art-stoptimer":"assets/icons/art-stoptimer.webp?v=229","art-wavelength":"assets/icons/art-wavelength.webp?v=229","art-highlow":"assets/icons/art-highlow.webp?v=229","art-jokinghazard":"assets/icons/art-jokinghazard.svg?v=229","art-drunkopoly":"assets/icons/art-drunkopoly.svg?v=229","art-casino":"assets/icons/art-casino.svg?v=229","art-roulette":"assets/icons/art-roulette.svg?v=229","art-slots":"assets/icons/art-slots.svg?v=229","art-ridethebus":"assets/icons/art-ridethebus.svg?v=229","art-crash":"assets/icons/art-crash.svg?v=229","art-hotseat":"assets/icons/art-hotseat.svg?v=229","art-spyfall":"assets/icons/art-spyfall.svg?v=229","art-detectiveclub":"assets/icons/art-detectiveclub.svg?v=229","art-guesswho":"assets/icons/art-guesswho.svg?v=229","art-guessing":"assets/icons/art-guessing.webp?v=229","art-guessflag":"assets/icons/art-guessflag.webp?v=229","art-guesscountry":"assets/icons/art-guesscountry.webp?v=229","art-guesslang":"assets/icons/art-guesslang.webp?v=229","art-guessplace":"assets/icons/art-guessplace.webp?v=229","art-whoami":"assets/icons/art-whoami.webp?v=229","art-unoflip":"assets/icons/art-unoflip.svg?v=229"};
+  const FILES={"art-monopoly":"assets/icons/art-monopoly.svg?v=230","art-chiftrapsruns":"assets/icons/art-chiftrapsruns.svg?v=230","art-trapquest":"assets/icons/art-trapquest.svg?v=230","art-bombbusters":"assets/icons/art-bombbusters.svg?v=230","art-flip7":"assets/icons/art-flip7.svg?v=230","art-liarsdice":"assets/icons/art-liarsdice.svg?v=230","art-taboo":"assets/icons/art-taboo.svg?v=230","art-codenames":"assets/icons/art-codenames.svg?v=230","art-huescues":"assets/icons/art-huescues.webp?v=230","art-uno":"assets/icons/art-uno.webp?v=230","art-wyr":"assets/icons/art-wyr.webp?v=230","art-tod":"assets/icons/art-tod.webp?v=230","art-impostor":"assets/icons/art-impostor.webp?v=230","art-spoon":"assets/icons/art-spoon.webp?v=230","art-rof":"assets/icons/art-rof.webp?v=230","art-nhie":"assets/icons/art-nhie.webp?v=230","art-bingo":"assets/icons/art-bingo.webp?v=230","art-classicbingo":"assets/icons/art-classicbingo.webp?v=230","art-blind20":"assets/icons/art-blind20.webp?v=230","art-idgame":"assets/icons/art-idgame.webp?v=230","art-cheat":"assets/icons/art-cheat.webp?v=230","art-crazy8":"assets/icons/art-crazy8.webp?v=230","art-blackjack":"assets/icons/art-blackjack.webp?v=230","art-gofish":"assets/icons/art-gofish.webp?v=230","art-snakes":"assets/icons/art-snakes.webp?v=230","art-ludo":"assets/icons/art-ludo.webp?v=230","art-chess":"assets/icons/art-chess.webp?v=230","art-draughts":"assets/icons/art-draughts.webp?v=230","art-connect4":"assets/icons/art-connect4.webp?v=230","art-ttt":"assets/icons/art-ttt.webp?v=230","art-cards":"assets/icons/art-cards.webp?v=230","art-boardgames":"assets/icons/art-boardgames.webp?v=230","art-penpaper":"assets/icons/art-penpaper.webp?v=230","art-scattergories":"assets/icons/art-scattergories.webp?v=230","art-hangman":"assets/icons/art-hangman.svg?v=230","art-dotsboxes":"assets/icons/art-dotsboxes.svg?v=230","art-twentyq":"assets/icons/art-twentyq.svg?v=230","art-mafia":"assets/icons/art-mafia.svg?v=230","art-imnotdrunk":"assets/icons/art-imnotdrunk.svg?v=230","art-cah":"assets/icons/art-cah.svg?v=230","art-dixit":"assets/icons/art-dixit.svg?v=230","art-warships":"assets/icons/art-warships.svg?v=230","art-explodingkittens":"assets/icons/art-explodingkittens.svg?v=230","art-pokemontcg":"assets/icons/art-pokemontcg.svg?v=230","art-tournaments":"assets/icons/art-tournaments.webp?v=230","art-quickgames":"assets/icons/art-quickgames.webp?v=230","art-stoptimer":"assets/icons/art-stoptimer.webp?v=230","art-wavelength":"assets/icons/art-wavelength.webp?v=230","art-highlow":"assets/icons/art-highlow.webp?v=230","art-jokinghazard":"assets/icons/art-jokinghazard.svg?v=230","art-drunkopoly":"assets/icons/art-drunkopoly.svg?v=230","art-casino":"assets/icons/art-casino.svg?v=230","art-roulette":"assets/icons/art-roulette.svg?v=230","art-slots":"assets/icons/art-slots.svg?v=230","art-ridethebus":"assets/icons/art-ridethebus.svg?v=230","art-crash":"assets/icons/art-crash.svg?v=230","art-hotseat":"assets/icons/art-hotseat.svg?v=230","art-spyfall":"assets/icons/art-spyfall.svg?v=230","art-detectiveclub":"assets/icons/art-detectiveclub.svg?v=230","art-guesswho":"assets/icons/art-guesswho.svg?v=230","art-guessing":"assets/icons/art-guessing.webp?v=230","art-guessflag":"assets/icons/art-guessflag.webp?v=230","art-guesscountry":"assets/icons/art-guesscountry.webp?v=230","art-guesslang":"assets/icons/art-guesslang.webp?v=230","art-guessplace":"assets/icons/art-guessplace.webp?v=230","art-whoami":"assets/icons/art-whoami.webp?v=230","art-unoflip":"assets/icons/art-unoflip.svg?v=230"};
   function nameFor(key){return MAP[key]||""}
   function srcFor(key){const n=nameFor(key);return n?(FILES[n]||""):""}
   function isReady(key){const n=nameFor(key);return Boolean(n&&FILES[n])}
@@ -1234,7 +1235,7 @@ home(){
   <div class="game-grid">
   <button class="card game-tile impostor-tile" data-a="setup"><span class="tile-icon">🕵️</span><span class="tile-copy"><b>Impostor</b><small>Pass &amp; Play on 1 phone or Online Multiplayer with secret roles &amp; voting.</small></span><span class="tile-tag">PASS &amp; PLAY · ONLINE</span><span class="tile-arrow">↗</span></button>
   <div class="card soft game-tile placeholder-tile id-placeholder">ID Game</div><div class="card soft game-tile placeholder-tile bingo-placeholder">Bingo</div><div class="card soft game-tile placeholder-tile classic-bingo-placeholder">Classic Bingo</div><div class="card soft game-tile placeholder-tile nhie-placeholder">Never Have I Ever</div><div class="card soft game-tile placeholder-tile b20-placeholder">Blind 20</div><div class="card soft game-tile placeholder-tile rof-offline-placeholder">Ring of Fire</div><div class="card soft game-tile placeholder-tile tod-placeholder">Truth or Dare</div><div class="card soft game-tile placeholder-tile wyr-placeholder">Would You Rather</div><div class="card soft game-tile placeholder-tile sr-placeholder">Spoon Roulette</div><div class="card soft game-tile placeholder-tile cards-placeholder">Cards</div><div class="card soft game-tile placeholder-tile bg-placeholder">Board Games</div><div class="card soft game-tile placeholder-tile pp-placeholder">Pen &amp; Paper</div>
-  </div><p class="home-footer">Made for friends, family, and questionable decisions. · <b style="color:var(--ac)">v229</b></p>`;
+  </div><p class="home-footer">Made for friends, family, and questionable decisions. · <b style="color:var(--ac)">v230</b></p>`;
 },
 setup(){
   const n=S.players.length;S.imp=Math.min(S.imp,mx());
@@ -1301,7 +1302,7 @@ window.CHIF_OPEN_HOME=(opts)=>{
   window.__chifRenderClassicHome();
 };
 
-document.addEventListener("click",e=>{
+CHIF.input.onClick(["data-a"],e=>{
   const b=e.target.closest("[data-a]");if(!b)return;
   const a=b.dataset.a,v=b.dataset.v;
   switch(a){
@@ -1336,7 +1337,7 @@ document.addEventListener("click",e=>{
       return}
   }
   save();chifClassicRender();
-});
+},false);
 app.addEventListener("input",e=>{const i=e.target.dataset.p;if(i!==undefined){S.players[+i]=e.target.value;save()}});
 chifClassicRender();
 if("serviceWorker"in navigator&&location.protocol.startsWith("http"))navigator.serviceWorker.register("sw.js").catch(()=>{});
@@ -1362,7 +1363,7 @@ setTimeout(function(){
   d.id="chif-boot-warn";
   d.style.cssText="margin:12px 0;padding:12px 14px;border-radius:16px;background:#45122b;border:1.5px solid #ff5c76;color:#ffe4e6;font-size:13px;line-height:1.4;text-align:center";
   var msg=window.__CHIF_BOOT_ERRS.length?window.__CHIF_BOOT_ERRS[0]:"Still loading online modules (check internet or tap Refresh below).";
-  d.innerHTML="<b>⚠️ CHIFCHAF v229 Boot Notice</b><div style=\"margin:5px 0 8px;opacity:.9;word-break:break-word\">"+msg.replace(/</g,"&lt;")+"</div><button type=\"button\" style=\"padding:8px 14px;border-radius:10px;border:0;background:#ffd54a;color:#211400;font-weight:900;cursor:pointer\" onclick=\"(async()=>{try{if('caches'in window){const ks=await caches.keys();await Promise.all(ks.map(k=>caches.delete(k)))}if(navigator.serviceWorker){const rs=await navigator.serviceWorker.getRegistrations();await Promise.all(rs.map(r=>r.unregister()))}}catch(_){}location.reload()})()\">🔄 Clear Cache &amp; Reload</button>";
+  d.innerHTML="<b>⚠️ CHIFCHAF v230 Boot Notice</b><div style=\"margin:5px 0 8px;opacity:.9;word-break:break-word\">"+msg.replace(/</g,"&lt;")+"</div><button type=\"button\" style=\"padding:8px 14px;border-radius:10px;border:0;background:#ffd54a;color:#211400;font-weight:900;cursor:pointer\" onclick=\"(async()=>{try{if('caches'in window){const ks=await caches.keys();await Promise.all(ks.map(k=>caches.delete(k)))}if(navigator.serviceWorker){const rs=await navigator.serviceWorker.getRegistrations();await Promise.all(rs.map(r=>r.unregister()))}}catch(_){}location.reload()})()\">🔄 Clear Cache &amp; Reload</button>";
   grid.before(d);
 },4500);
 
@@ -1372,7 +1373,7 @@ setTimeout(function(){
 import {initializeApp} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
 import {getAuth,signInAnonymously,onAuthStateChanged,EmailAuthProvider,GoogleAuthProvider,signInWithEmailAndPassword,createUserWithEmailAndPassword,linkWithCredential,linkWithPopup,signInWithPopup,signOut} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
 import {getDatabase,ref,set,get,update,onValue,remove,onDisconnect,serverTimestamp,increment} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js";
-const BUILD="2026-12-26-chif-unified-v229b";console.log("CHIFCHAF build",BUILD);
+const BUILD="2026-12-26-chif-input-v230";console.log("CHIFCHAF build",BUILD);
 const Q=["most likely to be the loudest during sex","most likely to cheat","most vanilla","most likely to be a failure in life","most likely to make you cum","most likely to enjoy anal","most likely to commit","most likely to get pegged/peg someone","most likely to have a sex change","best at head","best kisser","most ripped","biggest arsehole (figuratively)","biggest simp","most likely to OD","most likely to spark a member of the public","most likely to get stood up","smelliest breath","if you could be in someone’s body for 24 hours who would you choose","most likely to get with someone of the same sex","the member of the group nobody would care if they left","biggest slag","most likely to remain single forever","most likely to get a face tattoo","most likely to become famous","most likely to live the longest","most likely to get kicked out a club","most likely to marry a celeb","most likely to have plastic surgery","most likely to join a cult","most likely to date two people at once","most likely to forget the name of someone they hooked up with","most likely to have a threesome","most likely to masturbate at school","most likely to get with someone over the age of 60","most likely to give money to a homeless person and then take it back","most likely to make a sex tape","most likely to murder someone","most likely to become a terrorist","imagine we’re all pornstars - rank us best to worst","most annoying voice","most to least likely to become emotionally dependent on a SO","best to worst music taste","most likely to get with a teacher","best to worst person to introduce to your parents","rank us all by most ballsy to least ballsy","biggest pussy","most likely to be a dealer","most likely to start an OF","most likely to get sectioned","most likely to live on benefits","most likely to turn be an influencer","most likely to die alone with 10 cats","you get to choose one of us to be your sibling, what order you ranking us?","best to worst chef","best to worse dress sense","most likely to murder their SO","best to worst at parenting","most likely to do a hit n run","most likely to become a sugar daddy/sugar mummy","most likely to get preggers/get someone preggers","most likely to have a gay one night stand","poshest to chaviest voice","biggest to smallest glow up","most likely to become a child molester","most likely to join the mafia","most to least molestable","most to least bossy","best to worst hair at this point in time","most likely to get a divorce","most to least like to fuck their boss for a raise","most to least likely to drop out of uni","most to least likely to get a bbl/boob job/penis enlargement","most likely to still be living with their parents when their 30","most likely to kill themselves after a breakup","most likely to be a milf/dilf","most to least likely to be pushed around in a relationship","most to least likely to get hurt by this game","most to least likely to end up in prison","best to worst side profile","best to worst teeth","best looks without makeup/fresh trim","most likely to have a red room in their house when they’re older","cutest to least cutest baby face","who’s punching most to least","best to worse taste in boys/girls","most to least ‘pick me’ energy","best to worst personality","who you want to 69 the most","most likely to self harm for attention","who you want to get with for the shits and giggles","best to worst nudes","who you want to back you in a fight the most","most to least likely to bark at a cat caller/fight back","who would you most want to be your partner in crime","most to least likely to scam an old person","most to least likely to shit themselves","biggest wet wipe","who seeks validation from others the most","most likely to be killed first in a horror film","most likely to get caught having sex in public","most to least likely to suck toes","most likely to own the most sex toys","most to least likely to be late to everything","most likely to be a gambling addict","most likely become celibate","most insecure","most likely to chat shit/gossip","most likely to be sick on themselves","most likely bug out on drugs","Realest to fakest ass","most to least likely to be a people please","most likely to accidentally send a screenshot to the person they’re gossiping about","most likely to get lost despite using maps","best to worst at keeping a secret","most likely to become a terrible flatmate","most likely to win a pub quiz","most likely to forget why they walked into a room","most likely to adopt a pet on impulse","most likely to have the worst sleep schedule","most likely to spend their whole student loan in one weekend","most likely to get caught lying about being on the way","most likely to become the group’s unofficial therapist","most likely to cause a group chat argument","most likely to survive longest without their phone","most likely to befriend a stranger on a night out","most likely to lose their keys before leaving the house","most likely to be the first on the dance floor","most likely to leave the party without saying goodbye","most likely to order the same thing every time","most likely to be caught talking to themselves","most likely to get everyone home safely","most likely to make a simple plan complicated","most likely to take 100 photos and post none","most likely to become a millionaire by accident","most likely to laugh at the wrong moment","most likely to argue with a parking meter","most likely to bring snacks for everyone","most likely to volunteer someone else for karaoke","most likely to be late to their own birthday","most likely to know a weirdly specific fact","most likely to start a new hobby and buy all the gear","most likely to get emotional at a film","most likely to try to fix something and make it worse","most likely to befriend a dog before its owner","most likely to have the most tabs open","most likely to go viral for something embarrassing","most likely to hold a grudge over a board game","most likely to make friends in a queue","most likely to bring a plus one nobody knows","most likely to ask for one bite and eat half","most likely to be the designated playlist DJ","most likely to make a terrible first impression and a great second one","most likely to forget an important date but remember every lyric","most likely to get caught sneaking food into a cinema","most likely to suggest a holiday and be last to book it","most likely to become a local legend","most likely to have a strong opinion about a tiny inconvenience","most likely to be the best person to call at 2am","most likely to send a voice note that should have been a text","most likely to accidentally double-book themselves","most likely to become a regular somewhere after one visit","most likely to leave their drink somewhere and find it later","most likely to overpack for one night away","most likely to ask a question everyone else was afraid to ask","most likely to start a chant","most likely to be the calm one in a crisis","most likely to turn a quick story into a 20-minute story","most likely to discover a song and play it on repeat","most likely to make friends with the bouncer","most likely to have the most chaotic camera roll","most likely to get competitive over a silly game","most likely to make the group laugh when everyone is tired","most likely to be chosen to speak for the group","most likely to lose a game and demand a rematch","best to worst at choosing a takeaway","most likely to forget their own password","most likely to start a group tradition","most likely to have an oddly organised notes app","most likely to befriend the neighbours first","most likely to turn up with the exact thing everyone needs","most likely to book a trip at midnight","most likely to get a song stuck in everyone’s head","most likely to know the best cheap place to eat","most likely to turn a small win into a victory speech","most likely to accidentally match outfits with someone","most likely to become the group’s unofficial photographer","most likely to remember everyone’s coffee order","most likely to turn a five-minute errand into an adventure","most likely to make a spreadsheet for a night out","most likely to be the first to suggest dessert","most likely to bring the wrong charger but the right adapter","most likely to become obsessed with a new TV show","most likely to make the best toast at a celebration"];
 const fb=initializeApp({apiKey:"AIzaSyCr7hBohnmUimEH532LtI-4Y4zh6TT_ueI",authDomain:"chifchaf-d6fc7.firebaseapp.com",databaseURL:"https://chifchaf-d6fc7-default-rtdb.europe-west1.firebasedatabase.app",projectId:"chifchaf-d6fc7",storageBucket:"chifchaf-d6fc7.firebasestorage.app",messagingSenderId:"592566451568",appId:"1:592566451568:web:516a6a2840c7c4e876a3b5"});
 const auth=getAuth(fb),db=getDatabase(fb),app=document.getElementById("app");
@@ -2084,7 +2085,7 @@ function chifRefreshInlineProfileTarget(){
 
 // Capture-phase FIRST-TIME ONBOARDING GATE (blocks entering games/rooms until Name + User ID are set!)
 var _chifGateBypass=false;
-document.addEventListener("click",e=>{
+CHIF.input.onClick("*",e=>{
   if(_chifGateBypass||chifObOpen||chifAvPickerOpen)return;
   if(chifHasPlayerSetup())return;
   if(e.target.closest("#adm-modal-root,#chif-ob-modal-root,#chif-av-modal-root,#chif-lang-modal-root,#nv-dock-root,#nv-modal-root,[data-chif-lang-open],[data-adm-open],[data-ui-toggle],[data-gs-open],[data-pw],[data-prof],[data-chifacct='toggle-id'],[data-chifacct='info-open'],[data-chifacct='load-id'],[data-chifacct='claim-id']"))return;
@@ -2106,7 +2107,7 @@ document.addEventListener("click",e=>{
 },true);
 
 // Avatar Picker & Onboarding Modal Listeners
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#ob-ex-id", "#ob-ex-name", "#ob-ex-pw", "#ob-id-inp", "#ob-name-inp"],e=>{
   const t=e.target;
   if(t.id==="ob-name-inp"||t.id==="ob-ex-name"){
     chifObName=t.value;
@@ -2154,7 +2155,7 @@ document.addEventListener("input",e=>{
   }
 },true);
 
-document.addEventListener("change",async e=>{
+CHIF.input.onChange(["#ob-selfie-inp"],async e=>{
   const t=e.target;
   if(t.id==="ob-selfie-inp"){
     const f=t.files?.[0];if(!f)return;
@@ -2164,7 +2165,7 @@ document.addEventListener("change",async e=>{
   }
 },true);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-chifav", "data-chifob"],async e=>{
   const avBtn=e.target.closest("[data-chifav]");
   if(avBtn){
     const a=avBtn.dataset.chifav;
@@ -2298,13 +2299,12 @@ function homeProfileCard(){
   grid.before(box);
   renderHomeProfile(box);
 }
-new MutationObserver(homeProfileCard).observe(app,{childList:true});
-try{homeProfileCard();}catch(e){console.error("CHIF boot:",e)}
-document.addEventListener("input",e=>{
+/* Phase 5: Classic Grid homeProfileCard observer removed (Nova-only Home) */
+CHIF.input.onInput(["#id-name", "#prof-name"],e=>{
   if(e.target.id==="prof-name")profileDraftName=e.target.value;
   if(e.target.id==="id-name")inlineDraftName=e.target.value;
 },true);
-document.addEventListener("change",async e=>{
+CHIF.input.onChange(["#id-photo", "#prof-photo"],async e=>{
   if(e.target.id==="prof-photo"){
     const f=e.target.files?.[0];if(!f)return;
     profileErr="";
@@ -2324,7 +2324,7 @@ document.addEventListener("change",async e=>{
     }
   }
 },true);
-document.addEventListener("click",e=>{
+CHIF.input.onClick(["data-prof"],e=>{
   const b=e.target.closest("[data-prof]");if(!b)return;
   e.preventDefault();e.stopImmediatePropagation();
   const a=b.dataset.prof;profileErr="";
@@ -2780,9 +2780,9 @@ function clearSubs(){clearIdSus();un.concat(unr).forEach(f=>f&&f());if(unr.votes
 function fail(s){err=s;render()}
 function mount(h){renderToApp("id:"+screen,'<div class="row idg-page-head"><button class="ib" data-id="back">‹</button><h2>🪪 ID Game</h2><span style="flex:1"></span>'+(room&&screen==="game"?'<button class="chip" data-id="scoreboard">🏆 Scores</button>':'')+'<button class="chip" data-id="mainmenu">⌂ Main menu</button></div><main class="idg-flow">'+h+'</main>'+(announcement&&screen==="game"?'<div class="idg-flash">'+esc(announcement)+'</div>':'')+(scoreOpen&&screen==="game"?scoreBoardHtml():'')+(err?'<div class="idg-error">'+esc(err)+'</div>':'')+'<p class="idg-small" style="text-align:center;margin-top:18px">build '+BUILD+'</p>')}
 function homeCard(){if(!app.querySelector("h1")||app.querySelector("[data-idhome]"))return;let b=document.createElement("button");b.className="card game-tile id-tile";b.dataset.idhome="1";b.innerHTML='<span class="tile-icon">🪪</span><span class="tile-copy"><b>ID Game</b><small>Rank your friends, guess the question, and see who knows the group.</small></span><span class="tile-tag">RANK · GUESS · SCORE</span><span class="tile-arrow">↗</span>';let old=app.querySelector(".id-placeholder"),grid=app.querySelector(".game-grid");old?old.replaceWith(b):grid?grid.appendChild(b):app.appendChild(b)}
-new MutationObserver(homeCard).observe(app,{childList:true});try{homeCard();}catch(e){console.error("CHIF boot:",e)}
-document.addEventListener("click",async e=>{let h=e.target.closest("[data-idhome]");if(h){e.preventDefault();e.stopImmediatePropagation();screen="start";err="";render();return}let b=e.target.closest("[data-id]");if(!b||b.closest("#adm-modal-root,#gs-modal-root,#qj-modal-root,#rp-modal-root")||b.hasAttribute("data-adm"))return;e.preventDefault();e.stopImmediatePropagation();let a=b.dataset.id;err="";try{
-if(a==="back"){err="";if(screen==="create"||screen==="join"){screen="start";render()}else if(room)await exitRoom(false);else location.reload()}
+/* Phase 5: Classic Grid homeCard observer removed */
+CHIF.input.onClick(["data-id", "data-idhome"],async e=>{let h=e.target.closest("[data-idhome]");if(h){e.preventDefault();e.stopImmediatePropagation();screen="start";err="";render();return}let b=e.target.closest("[data-id]");if(!b||b.closest("#adm-modal-root,#gs-modal-root,#qj-modal-root,#rp-modal-root")||b.hasAttribute("data-adm"))return;e.preventDefault();e.stopImmediatePropagation();let a=b.dataset.id;err="";try{
+if(a==="back"){err="";if(screen==="create"||screen==="join"){screen="start";render()}else if(room)await exitRoom(false);else CHIF.nav.goHome()}
 if(a==="hostform"){photo=null;inlineDraftPhoto="";inlineDraftName="";inlineProfileEdit=false;meta={mode:"range",rankTimer:0,voteTimer:0,roundLimit:5};screen="create";render()}if(a==="joinform"){photo=null;inlineDraftPhoto="";inlineDraftName="";inlineProfileEdit=false;screen="join";render()}
 if(a==="make")await createRoom();if(a==="join")await joinRoom();if(a==="start")await startGame()
 if(a==="move")await move(b.dataset.v,+b.dataset.d);if(a==="tie")await tieCard(b.dataset.v,+b.dataset.d);if(a==="gmove")await moveGroup(+b.dataset.v,+b.dataset.d);if(a==="gsplit")await splitGroup(+b.dataset.v)
@@ -3164,7 +3164,7 @@ async function bPickWho(val){
   if(sel)sel.blur();
 }
 function bHomeCard(){if(!app.querySelector("h1")||app.querySelector("[data-bhome]"))return;let b=document.createElement("button");b.className="card game-tile bingo-tile";b.dataset.bhome="1";b.innerHTML='<span class="tile-icon">🎯</span><span class="tile-copy"><b>Bingo</b><small>Spot the moments, mark your card, and call bingo before everyone else.</small></span><span class="tile-tag">SPOT · MARK · SHOUT</span><span class="tile-arrow">↗</span>';let old=app.querySelector(".bingo-placeholder"),grid=app.querySelector(".game-grid");old?old.replaceWith(b):grid?grid.appendChild(b):app.appendChild(b)}
-new MutationObserver(bHomeCard).observe(app,{childList:true});try{bHomeCard();}catch(e){console.error("CHIF boot:",e)}
+/* Phase 5: Classic Grid bHomeCard observer removed */
 function bMount(content){
   if(bScreen!=="cards"&&fsActive)fsExit(true);
   const fsHtml=bScreen==="cards"?fsButtonsHtml("portrait"):"";
@@ -3298,8 +3298,8 @@ function bPlaySound(name){if(!name)return;bLastSoundFile=name;try{if(window.CHIF
 async function bCall(){if(!bRoom||bState.phase!=="playing")return;let claimAt=Date.now(),soundId=bMeta.sound?bChooseSound():null;if(soundId){bLastSoundClaim=claimAt;bPlaySound(soundId)}await update(ref(db,"rooms/"+bRoom+"/bingoState"),{phase:"claim",claimUid:uid,claimAt,soundId})}
 async function bAccept(){let t=Date.now(),soundId=bMeta.sound?"victoryscreech.mp3":null;bLastOutcomeSound=t;if(soundId)bPlaySound(soundId);await update(ref(db,"rooms/"+bRoom+"/bingoState"),{phase:"finished",winnerUid:bState.claimUid,outcomeSoundId:soundId,outcomeSoundAt:t})}
 async function bReject(){let t=Date.now(),soundId=bMeta.sound?"loser.mp3":null;bLastOutcomeSound=t;if(soundId)bPlaySound(soundId);await update(ref(db,"rooms/"+bRoom+"/bingoState"),{phase:"penalty",lastClaimName:bPlayers[bState.claimUid]?.name||"Player",outcomeSoundId:soundId,outcomeSoundAt:t});setTimeout(async()=>{if(bRoom){let s=await get(ref(db,"rooms/"+bRoom+"/bingoState"));if(s.val()?.phase==="penalty")await update(ref(db,"rooms/"+bRoom+"/bingoState"),{phase:"playing",claimUid:null,lastClaimName:null})}},4000)}
-document.addEventListener("click",async e=>{let home=e.target.closest("[data-bhome]");if(home){e.preventDefault();e.stopImmediatePropagation();bScreen="gate";bErr="";bRender();return}let x=e.target.closest("[data-b]");if(!x)return;e.preventDefault();e.stopImmediatePropagation();let a=x.dataset.b;bErr="";try{if(a==="main"||a==="leave"){if(bRoom){if(bHost)await update(ref(db,"rooms/"+bRoom+"/bingoState"),{phase:"closed"});stopPresence();await remove(ref(db,"rooms/"+bRoom+"/players/"+uid))}bMain();return}if(a==="back"){if(bRoom&&bHost&&bScreen==="library"){bScreen="lobby";bRender()}else if(bRoom){bErr="Leave the room to return to Bingo setup.";bRender()}else bMain();return}if(a==="joinform"){photo=null;inlineDraftPhoto="";inlineDraftName="";inlineProfileEdit=false;bScreen="join";bRender();return}if(a==="unlock"){if(!CHIF.auth?.isAdmin?.()){const em=document.getElementById("b-email")?.value||"",pw=document.getElementById("b-pass")?.value||"";try{await CHIF.auth.signInAdmin(em,pw);}catch(e){throw Error(CHIF.auth.friendlyErr(e));}}if(!uid)throw Error("Firebase is still signing in. Try again in a moment.");photo=null;inlineDraftPhoto="";inlineDraftName="";inlineProfileEdit=false;await bLoadLib();bScreen="library";bRender();return}if(a==="addperson"){let inp=document.getElementById("b-person-new"),n=(inp?.value||"").trim();if(!n)throw Error("Enter a person or category name.");if(bLib[n])throw Error("That category already exists.");bLib[n]=[];bEnabled[n]=true;await set(ref(db,"bingoLibrary/"+uid),bLib);if(inp)inp.value="";bRender();return}if(a==="addword"){let inp=document.getElementById("b-word-new"),w=(inp?.value||"").trim(),cat=document.getElementById("b-word-cat")?.value;if(!w)throw Error("Enter a Bingo phrase.");if(!Array.isArray(bLib[cat]))bLib[cat]=[];if(!bLib[cat].includes(w))bLib[cat].push(w);await set(ref(db,"bingoLibrary/"+uid),bLib);if(inp)inp.value="";bRender();return}if(a==="resetpack"){if(!(await CHIF.ui.confirm("Replace starter categories with the latest curated Bingo pack?")))return;const seed=bSeed();for(const n of Object.keys(seed)){bLib[n]=[...seed[n]];bEnabled[n]=true}await set(ref(db,"bingoLibrary/"+uid),bLib);try{localStorage.setItem(B_PACK_KEY,"1")}catch(_){}bRender();return}if(a==="delcat"){let n=x.dataset.cat;if(B_NAMES.includes(n))throw Error("Starter categories stay available; remove custom categories here.");if(!(await CHIF.ui.confirm("Remove "+n+" and all its saved phrases?")))return;delete bLib[n];delete bEnabled[n];await set(ref(db,"bingoLibrary/"+uid),bLib);bRender();return}if(a==="delword"){bLib[x.dataset.cat].splice(+x.dataset.i,1);await set(ref(db,"bingoLibrary/"+uid),bLib);bRender();return}if(a==="size"){bSize=+x.dataset.v;bRender();return}if(a==="create"){await bCreate();return}if(a==="joinform"){bScreen="join";bRender();return}if(a==="join"){await bJoin();return}if(a==="roomsize"){if(!bHost)throw Error("Only the host can choose card size.");bMeta.size=+x.dataset.v;await update(ref(db,"rooms/"+bRoom+"/meta"),{size:bMeta.size});await update(ref(db,"rooms/"+bRoom+"/bingoState"),{size:bMeta.size});bRender();return}if(a==="start"||a==="again"){if(!bHost)throw Error("Only the host can start another round.");await bStart();return}if(a==="returnlobby"){await bReturnLobby();bRender();return}if(a==="edit-settings"){if(!bHost)throw Error("Only the host can edit settings.");await bLoadLib();let chosen=new Set(Array.isArray(bMeta.enabled)?bMeta.enabled:[]);Object.keys(bLib).forEach(n=>bEnabled[n]=chosen.has(n));bSize=+bMeta.size||5;bSound=!!bMeta.sound;bScreen="library";bRender();return}if(a==="save-settings"){await bSaveSettings();bRender();return}if(a==="mark"){await bToggle(+x.dataset.i);return}if(a==="call"){await bCall();return}if(a==="soundtest"){bPlaySound(bChooseSound());return}if(a==="accept"){if(bHost)await bAccept();return}if(a==="reject"){if(bHost)await bReject();return}if(a==="close"){if(bHost)await update(ref(db,"rooms/"+bRoom+"/bingoState"),{phase:"closed"});bMain();return}}catch(q){bErr=q.message||"Bingo could not be updated.";bRender()}},true);
-document.addEventListener("change",async e=>{if(e.target.id==="b-who-select"){bPickWho(e.target.value).catch(q=>{bErr=q.message||"Could not save your selection.";bRender()});return}if(e.target.dataset.bcat){bEnabled[e.target.dataset.bcat]=e.target.checked;bRender();return}if(e.target.id==="b-sound")bSound=e.target.checked;if(e.target.id==="b-room-sound"&&bRoom&&bHost){bMeta.sound=e.target.checked;update(ref(db,"rooms/"+bRoom+"/meta"),{sound:bMeta.sound}).catch(q=>{bErr=q.message;bRender()})}},true);
+CHIF.input.onClick(["data-b", "data-bhome"],async e=>{let home=e.target.closest("[data-bhome]");if(home){e.preventDefault();e.stopImmediatePropagation();bScreen="gate";bErr="";bRender();return}let x=e.target.closest("[data-b]");if(!x)return;e.preventDefault();e.stopImmediatePropagation();let a=x.dataset.b;bErr="";try{if(a==="main"||a==="leave"){if(bRoom){if(bHost)await update(ref(db,"rooms/"+bRoom+"/bingoState"),{phase:"closed"});stopPresence();await remove(ref(db,"rooms/"+bRoom+"/players/"+uid))}bMain();return}if(a==="back"){if(bRoom&&bHost&&bScreen==="library"){bScreen="lobby";bRender()}else if(bRoom){bErr="Leave the room to return to Bingo setup.";bRender()}else bMain();return}if(a==="joinform"){photo=null;inlineDraftPhoto="";inlineDraftName="";inlineProfileEdit=false;bScreen="join";bRender();return}if(a==="unlock"){if(!CHIF.auth?.isAdmin?.()){const em=document.getElementById("b-email")?.value||"",pw=document.getElementById("b-pass")?.value||"";try{await CHIF.auth.signInAdmin(em,pw);}catch(e){throw Error(CHIF.auth.friendlyErr(e));}}if(!uid)throw Error("Firebase is still signing in. Try again in a moment.");photo=null;inlineDraftPhoto="";inlineDraftName="";inlineProfileEdit=false;await bLoadLib();bScreen="library";bRender();return}if(a==="addperson"){let inp=document.getElementById("b-person-new"),n=(inp?.value||"").trim();if(!n)throw Error("Enter a person or category name.");if(bLib[n])throw Error("That category already exists.");bLib[n]=[];bEnabled[n]=true;await set(ref(db,"bingoLibrary/"+uid),bLib);if(inp)inp.value="";bRender();return}if(a==="addword"){let inp=document.getElementById("b-word-new"),w=(inp?.value||"").trim(),cat=document.getElementById("b-word-cat")?.value;if(!w)throw Error("Enter a Bingo phrase.");if(!Array.isArray(bLib[cat]))bLib[cat]=[];if(!bLib[cat].includes(w))bLib[cat].push(w);await set(ref(db,"bingoLibrary/"+uid),bLib);if(inp)inp.value="";bRender();return}if(a==="resetpack"){if(!(await CHIF.ui.confirm("Replace starter categories with the latest curated Bingo pack?")))return;const seed=bSeed();for(const n of Object.keys(seed)){bLib[n]=[...seed[n]];bEnabled[n]=true}await set(ref(db,"bingoLibrary/"+uid),bLib);try{localStorage.setItem(B_PACK_KEY,"1")}catch(_){}bRender();return}if(a==="delcat"){let n=x.dataset.cat;if(B_NAMES.includes(n))throw Error("Starter categories stay available; remove custom categories here.");if(!(await CHIF.ui.confirm("Remove "+n+" and all its saved phrases?")))return;delete bLib[n];delete bEnabled[n];await set(ref(db,"bingoLibrary/"+uid),bLib);bRender();return}if(a==="delword"){bLib[x.dataset.cat].splice(+x.dataset.i,1);await set(ref(db,"bingoLibrary/"+uid),bLib);bRender();return}if(a==="size"){bSize=+x.dataset.v;bRender();return}if(a==="create"){await bCreate();return}if(a==="joinform"){bScreen="join";bRender();return}if(a==="join"){await bJoin();return}if(a==="roomsize"){if(!bHost)throw Error("Only the host can choose card size.");bMeta.size=+x.dataset.v;await update(ref(db,"rooms/"+bRoom+"/meta"),{size:bMeta.size});await update(ref(db,"rooms/"+bRoom+"/bingoState"),{size:bMeta.size});bRender();return}if(a==="start"||a==="again"){if(!bHost)throw Error("Only the host can start another round.");await bStart();return}if(a==="returnlobby"){await bReturnLobby();bRender();return}if(a==="edit-settings"){if(!bHost)throw Error("Only the host can edit settings.");await bLoadLib();let chosen=new Set(Array.isArray(bMeta.enabled)?bMeta.enabled:[]);Object.keys(bLib).forEach(n=>bEnabled[n]=chosen.has(n));bSize=+bMeta.size||5;bSound=!!bMeta.sound;bScreen="library";bRender();return}if(a==="save-settings"){await bSaveSettings();bRender();return}if(a==="mark"){await bToggle(+x.dataset.i);return}if(a==="call"){await bCall();return}if(a==="soundtest"){bPlaySound(bChooseSound());return}if(a==="accept"){if(bHost)await bAccept();return}if(a==="reject"){if(bHost)await bReject();return}if(a==="close"){if(bHost)await update(ref(db,"rooms/"+bRoom+"/bingoState"),{phase:"closed"});bMain();return}}catch(q){bErr=q.message||"Bingo could not be updated.";bRender()}},true);
+CHIF.input.onChange(["#b-room-sound", "#b-sound", "#b-who-select", "data-bcat"],async e=>{if(e.target.id==="b-who-select"){bPickWho(e.target.value).catch(q=>{bErr=q.message||"Could not save your selection.";bRender()});return}if(e.target.dataset.bcat){bEnabled[e.target.dataset.bcat]=e.target.checked;bRender();return}if(e.target.id==="b-sound")bSound=e.target.checked;if(e.target.id==="b-room-sound"&&bRoom&&bHost){bMeta.sound=e.target.checked;update(ref(db,"rooms/"+bRoom+"/meta"),{sound:bMeta.sound}).catch(q=>{bErr=q.message;bRender()})}},true);
 document.addEventListener("keydown",e=>{if(e.key!=="Enter"||bScreen!=="library")return;if(e.target.id==="b-word-new"){e.preventDefault();document.querySelector("[data-b='addword']")?.click()}else if(e.target.id==="b-person-new"){e.preventDefault();document.querySelector("[data-b='addperson']")?.click()}},true);
 // The entry screen offers create and join; setup is password-gated for hosts.
 
@@ -3311,7 +3311,7 @@ function cbStop(){cbStopAuto();cbUn.forEach(f=>f&&f());if(cbUn.cards)cbUn.cards(
 function cbMain(){document.body.classList.remove("cb-grid-wide");clearSession();stopPresence();cbStop();cbRoom="";cbHost=false;cbMeta={};cbState={};cbPlayers={};cbConfigs={};cbOwnCards=[];cbOwnMarks={};cbReviewCard=null;cbReviewMarks={};cbScreen="";cbErr="";CHIF.nav.goHome()}
 function cbMount(body){document.body.classList.toggle("cb-grid-wide",cbScreen==="play"&&cbGridMode==="grid2");renderToApp("cb:"+cbScreen,'<div class="row b-page-head"><button class="ib" data-cb="back" aria-label="Back">‹</button><h2>🎱 Classic Bingo</h2><span style="flex:1"></span><button class="chip" data-cb="main">'+(cbRoom?'Leave room':'⌂ Main menu')+'</button></div><main class="b-flow">'+body+'</main>'+(cbErr?'<div class="idg-error">'+cbEscape(cbErr)+'</div>':'')+'<p class="idg-small" style="text-align:center">Classic Bingo · '+BUILD+'</p>')}
 function cbHomeCard(){if(!app.querySelector("h1")||app.querySelector("[data-cbhome]"))return;let t=document.createElement("button");t.className="card game-tile classic-bingo-tile";t.dataset.cbhome="1";t.innerHTML='<span class="tile-icon">🎱</span><span class="tile-copy"><b>Classic Bingo</b><small>Call the numbers, mark your cards, and race to Bingo.</small></span><span class="tile-tag">BRITISH · AMERICAN</span><span class="tile-arrow">↗</span>';let old=app.querySelector(".classic-bingo-placeholder"),grid=app.querySelector(".game-grid");old?old.replaceWith(t):grid?grid.appendChild(t):app.appendChild(t)}
-new MutationObserver(cbHomeCard).observe(app,{childList:true});try{cbHomeCard();}catch(e){console.error("CHIF boot:",e)}
+/* Phase 5: Classic Grid cbHomeCard observer removed */
 function cbNumbers(mode){return Array.from({length:mode==="american"?75:90},(_,i)=>i+1)}
 function cbUsCard(){let out=[];for(let col=0;col<5;col++){let lo=col*15+1,hi=col===4?75:(col+1)*15;let pool=Array.from({length:hi-lo+1},(_,i)=>lo+i).sort(()=>Math.random()-.5).slice(0,5).sort((a,b)=>a-b);for(let row=0;row<5;row++)out[row*5+col]=pool[row]}out[12]=0;return out}
 function cbDense(card,len){return Array.from({length:len},(_,i)=>card&&card[i]!==undefined?card[i]:null)}
@@ -3506,9 +3506,9 @@ async function cbCheckClaim(){if(!cbHost||cbState.phase!=="claim")return;let id=
 async function cbAdvance(){if(!cbHost||cbState.phase!=="award")throw Error("Only the host can advance the round.");await cbUpdate({phase:"playing",round:Math.min(3,(+cbState.round||1)+1),claimUid:null,claimCard:null,claimAt:null})}
 async function cbReturnLobby(){if(!cbHost)throw Error("Only the host can return everyone to the lobby.");await cbUpdate({phase:"waiting",round:1,roundWinners:[],calls:[],claimUid:null,claimCard:null,winnerUid:null,winnerCard:null,lastClaimUid:null,outcomeSoundId:null,outcomeSoundAt:null})}
 async function cbLeave(){if(cbRoom){if(cbHost)await cbUpdate({phase:"closed"});stopPresence();await remove(ref(db,"rooms/"+cbRoom+"/players/"+uid))}cbMain()}
-document.addEventListener("click",async e=>{let home=e.target.closest("[data-cbhome]");if(home){e.preventDefault();e.stopImmediatePropagation();cbScreen="start";cbErr="";cbRender();return}let x=e.target.closest("[data-cb]");if(!x)return;e.preventDefault();e.stopImmediatePropagation();let a=x.dataset.cb;cbErr="";try{if(a==="main"){if(cbRoom&&!(await CHIF.ui.confirm(cbHost?"Leave and close this room for everyone?":"Leave this room?")))return;await cbLeave();return}if(a==="back"){if(cbScreen==="hostform"||cbScreen==="joinform"){cbScreen="start";cbRender();return}if(cbRoom){if((await CHIF.ui.confirm(cbHost?"Leave and close this room for everyone?":"Leave this room?")))await cbLeave();return}cbMain();return}if(a==="hostform"){photo=null;inlineDraftPhoto="";inlineDraftName="";inlineProfileEdit=false;cbName="";cbMode="british";cbCardCount=1;cbScreen="hostform";cbRender();return}if(a==="joinform"){photo=null;inlineDraftPhoto="";inlineDraftName="";inlineProfileEdit=false;cbName="";cbJoinCode="";cbCardCount=1;cbScreen="joinform";cbRender();return}if(a==="mode"){cbMode=x.dataset.v;cbRender();return}if(a==="create"){cbVoice=document.getElementById("cb-voice")?.checked??true;cbSounds=document.getElementById("cb-sounds")?.checked??true;cbAutoMark=document.getElementById("cb-auto")?.checked??true;cbAutoCall=document.getElementById("cb-auto-call")?.checked??true;cbCallPause=+(document.getElementById("cb-pause")?.value||5);await cbCreate();return}if(a==="join"){await cbJoin();return}if(a==="count"){if(cbRoom)await cbSetCount(+x.dataset.d);else{cbCardCount=Math.max(1,Math.min(4,cbCardCount+(+x.dataset.d)));cbRender()}return}if(a==="setmode"){if(!cbHost)throw Error("Only the host can select the Bingo mode.");cbMeta.classicMode=x.dataset.v;await update(ref(db,"rooms/"+cbRoom+"/meta"),{classicMode:cbMeta.classicMode});await cbUpdate({mode:cbMeta.classicMode});cbRender();return}if(a==="start"){if(!cbHost)throw Error("Only the host can start the game.");await cbStart();return}if(a==="next"){if(!cbHost)throw Error("Only the host calls the numbers.");await cbDraw();return}if(a==="mark"){await cbMark(+x.dataset.card,+x.dataset.cell);return}if(a==="bingo"){await cbCallBingo(+x.dataset.card);return}if(a==="check"){await cbCheckClaim();return}if(a==="advance"){await cbAdvance();return}if(a==="layout"){cbGridMode=x.dataset.v==="grid2"?"grid2":"stack";try{localStorage.setItem("cb_grid_mode_v1",cbGridMode)}catch(_){}cbRender();return}if(a==="sticky-tog"){cbStickyCalls=!cbStickyCalls;cbRender();return}if(a==="poss-tog"){cbShowPoss=!cbShowPoss;try{localStorage.setItem("cb_show_poss_v1",cbShowPoss?"1":"0")}catch(_){}cbRender();return}if(a==="left-tog"){cbShowLeft=!cbShowLeft;try{localStorage.setItem("cb_show_left_v1",cbShowLeft?"1":"0")}catch(_){}cbRender();return}if(a==="returnlobby"){await cbReturnLobby();return}}catch(q){cbErr=q.message||"Classic Bingo could not be updated.";cbRender()}},true);
-document.addEventListener("input",e=>{if(e.target.id==="id-name"&&(cbScreen==="hostform"||cbScreen==="joinform"))cbName=e.target.value;if(e.target.id==="cb-code"&&cbScreen==="joinform")cbJoinCode=e.target.value},true);
-document.addEventListener("change",e=>{if(e.target.id==="cb-opt-poss"){cbShowPoss=e.target.checked;try{localStorage.setItem("cb_show_poss_v1",cbShowPoss?"1":"0")}catch(_){}return}if(e.target.id==="cb-opt-left"){cbShowLeft=e.target.checked;try{localStorage.setItem("cb_show_left_v1",cbShowLeft?"1":"0")}catch(_){}return}if(e.target.id==="cb-voice")cbVoice=e.target.checked;if(e.target.id==="cb-sounds")cbSounds=e.target.checked;if(e.target.id==="cb-room-voice"&&cbHost){cbMeta.classicVoice=e.target.checked;update(ref(db,"rooms/"+cbRoom+"/meta"),{classicVoice:cbMeta.classicVoice}).catch(q=>{cbErr=q.message;cbRender()})}if(e.target.id==="cb-room-sounds"&&cbHost){cbMeta.classicSounds=e.target.checked;update(ref(db,"rooms/"+cbRoom+"/meta"),{classicSounds:cbMeta.classicSounds}).catch(q=>{cbErr=q.message;cbRender()})}if(e.target.id==="cb-auto")cbAutoMark=e.target.checked;if(e.target.id==="cb-room-auto"&&cbHost){cbMeta.classicAutoMark=e.target.checked;update(ref(db,"rooms/"+cbRoom+"/meta"),{classicAutoMark:cbMeta.classicAutoMark}).catch(q=>{cbErr=q.message;cbRender()})}if(e.target.id==="cb-auto-call")cbAutoCall=e.target.checked;if(e.target.id==="cb-room-auto-call"&&cbHost){cbMeta.classicAutoCall=e.target.checked;update(ref(db,"rooms/"+cbRoom+"/meta"),{classicAutoCall:cbMeta.classicAutoCall}).then(cbScheduleAuto).catch(q=>{cbErr=q.message;cbRender()})}if(e.target.id==="cb-pause")cbCallPause=+e.target.value;if(e.target.id==="cb-room-pause"&&cbHost){cbMeta.classicCallPause=+e.target.value;update(ref(db,"rooms/"+cbRoom+"/meta"),{classicCallPause:cbMeta.classicCallPause}).then(cbScheduleAuto).catch(q=>{cbErr=q.message;cbRender()})}},true);
+CHIF.input.onClick(["data-cb", "data-cbhome"],async e=>{let home=e.target.closest("[data-cbhome]");if(home){e.preventDefault();e.stopImmediatePropagation();cbScreen="start";cbErr="";cbRender();return}let x=e.target.closest("[data-cb]");if(!x)return;e.preventDefault();e.stopImmediatePropagation();let a=x.dataset.cb;cbErr="";try{if(a==="main"){if(cbRoom&&!(await CHIF.ui.confirm(cbHost?"Leave and close this room for everyone?":"Leave this room?")))return;await cbLeave();return}if(a==="back"){if(cbScreen==="hostform"||cbScreen==="joinform"){cbScreen="start";cbRender();return}if(cbRoom){if((await CHIF.ui.confirm(cbHost?"Leave and close this room for everyone?":"Leave this room?")))await cbLeave();return}cbMain();return}if(a==="hostform"){photo=null;inlineDraftPhoto="";inlineDraftName="";inlineProfileEdit=false;cbName="";cbMode="british";cbCardCount=1;cbScreen="hostform";cbRender();return}if(a==="joinform"){photo=null;inlineDraftPhoto="";inlineDraftName="";inlineProfileEdit=false;cbName="";cbJoinCode="";cbCardCount=1;cbScreen="joinform";cbRender();return}if(a==="mode"){cbMode=x.dataset.v;cbRender();return}if(a==="create"){cbVoice=document.getElementById("cb-voice")?.checked??true;cbSounds=document.getElementById("cb-sounds")?.checked??true;cbAutoMark=document.getElementById("cb-auto")?.checked??true;cbAutoCall=document.getElementById("cb-auto-call")?.checked??true;cbCallPause=+(document.getElementById("cb-pause")?.value||5);await cbCreate();return}if(a==="join"){await cbJoin();return}if(a==="count"){if(cbRoom)await cbSetCount(+x.dataset.d);else{cbCardCount=Math.max(1,Math.min(4,cbCardCount+(+x.dataset.d)));cbRender()}return}if(a==="setmode"){if(!cbHost)throw Error("Only the host can select the Bingo mode.");cbMeta.classicMode=x.dataset.v;await update(ref(db,"rooms/"+cbRoom+"/meta"),{classicMode:cbMeta.classicMode});await cbUpdate({mode:cbMeta.classicMode});cbRender();return}if(a==="start"){if(!cbHost)throw Error("Only the host can start the game.");await cbStart();return}if(a==="next"){if(!cbHost)throw Error("Only the host calls the numbers.");await cbDraw();return}if(a==="mark"){await cbMark(+x.dataset.card,+x.dataset.cell);return}if(a==="bingo"){await cbCallBingo(+x.dataset.card);return}if(a==="check"){await cbCheckClaim();return}if(a==="advance"){await cbAdvance();return}if(a==="layout"){cbGridMode=x.dataset.v==="grid2"?"grid2":"stack";try{localStorage.setItem("cb_grid_mode_v1",cbGridMode)}catch(_){}cbRender();return}if(a==="sticky-tog"){cbStickyCalls=!cbStickyCalls;cbRender();return}if(a==="poss-tog"){cbShowPoss=!cbShowPoss;try{localStorage.setItem("cb_show_poss_v1",cbShowPoss?"1":"0")}catch(_){}cbRender();return}if(a==="left-tog"){cbShowLeft=!cbShowLeft;try{localStorage.setItem("cb_show_left_v1",cbShowLeft?"1":"0")}catch(_){}cbRender();return}if(a==="returnlobby"){await cbReturnLobby();return}}catch(q){cbErr=q.message||"Classic Bingo could not be updated.";cbRender()}},true);
+CHIF.input.onInput(["#cb-code", "#id-name"],e=>{if(e.target.id==="id-name"&&(cbScreen==="hostform"||cbScreen==="joinform"))cbName=e.target.value;if(e.target.id==="cb-code"&&cbScreen==="joinform")cbJoinCode=e.target.value},true);
+CHIF.input.onChange(["#cb-auto", "#cb-auto-call", "#cb-opt-left", "#cb-opt-poss", "#cb-pause", "#cb-room-auto", "#cb-room-auto-call", "#cb-room-pause", "#cb-room-sounds", "#cb-room-voice", "#cb-sounds", "#cb-voice"],e=>{if(e.target.id==="cb-opt-poss"){cbShowPoss=e.target.checked;try{localStorage.setItem("cb_show_poss_v1",cbShowPoss?"1":"0")}catch(_){}return}if(e.target.id==="cb-opt-left"){cbShowLeft=e.target.checked;try{localStorage.setItem("cb_show_left_v1",cbShowLeft?"1":"0")}catch(_){}return}if(e.target.id==="cb-voice")cbVoice=e.target.checked;if(e.target.id==="cb-sounds")cbSounds=e.target.checked;if(e.target.id==="cb-room-voice"&&cbHost){cbMeta.classicVoice=e.target.checked;update(ref(db,"rooms/"+cbRoom+"/meta"),{classicVoice:cbMeta.classicVoice}).catch(q=>{cbErr=q.message;cbRender()})}if(e.target.id==="cb-room-sounds"&&cbHost){cbMeta.classicSounds=e.target.checked;update(ref(db,"rooms/"+cbRoom+"/meta"),{classicSounds:cbMeta.classicSounds}).catch(q=>{cbErr=q.message;cbRender()})}if(e.target.id==="cb-auto")cbAutoMark=e.target.checked;if(e.target.id==="cb-room-auto"&&cbHost){cbMeta.classicAutoMark=e.target.checked;update(ref(db,"rooms/"+cbRoom+"/meta"),{classicAutoMark:cbMeta.classicAutoMark}).catch(q=>{cbErr=q.message;cbRender()})}if(e.target.id==="cb-auto-call")cbAutoCall=e.target.checked;if(e.target.id==="cb-room-auto-call"&&cbHost){cbMeta.classicAutoCall=e.target.checked;update(ref(db,"rooms/"+cbRoom+"/meta"),{classicAutoCall:cbMeta.classicAutoCall}).then(cbScheduleAuto).catch(q=>{cbErr=q.message;cbRender()})}if(e.target.id==="cb-pause")cbCallPause=+e.target.value;if(e.target.id==="cb-room-pause"&&cbHost){cbMeta.classicCallPause=+e.target.value;update(ref(db,"rooms/"+cbRoom+"/meta"),{classicCallPause:cbMeta.classicCallPause}).then(cbScheduleAuto).catch(q=>{cbErr=q.message;cbRender()})}},true);
 
 
 // NEVER HAVE I EVER (NHIE): isolated multiplayer state, 3s suspense countdown, anonymous voting, reprompt loop & scoreboard.
@@ -3533,7 +3533,7 @@ function nhieHomeCard(){
   let old=app.querySelector(".nhie-placeholder"),grid=app.querySelector(".game-grid");
   old?old.replaceWith(b):grid?grid.appendChild(b):app.appendChild(b);
 }
-new MutationObserver(nhieHomeCard).observe(app,{childList:true});try{nhieHomeCard();}catch(e){console.error("CHIF boot:",e)}
+/* Phase 5: Classic Grid nhieHomeCard observer removed */
 function nhieScoreTotals(){
   let t={};nhieIds().forEach(id=>t[id]={correct:0,total:0});
   Object.values(nhieScores||{}).forEach(r=>Object.entries(r||{}).forEach(([id,v])=>{
@@ -3923,7 +3923,7 @@ async function nhieLeave(){
   }
   nhieMain();
 }
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-nhie", "data-nhiehome"],async e=>{
   let home=e.target.closest("[data-nhiehome]");
   if(home){e.preventDefault();e.stopImmediatePropagation();nhieScreen="start";nhieErr="";nhieRender();return}
   let x=e.target.closest("[data-nhie]");
@@ -3959,7 +3959,7 @@ document.addEventListener("click",async e=>{
     nhieRender();
   }
 },true);
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#nhie-code", "#nhie-input"],e=>{
   if(e.target.id==="nhie-code"&&nhieScreen==="join")nhieJoinCode=e.target.value;
   if(e.target.id==="nhie-input")nhieDraft=e.target.value;
 },true);
@@ -4598,7 +4598,7 @@ document.addEventListener("touchcancel",impEndHold,true);
 document.addEventListener("contextmenu",e=>{if(e.target.closest("[data-imphold]"))e.preventDefault()},true);
 window.addEventListener("blur",impEndHold);
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")impEndHold()});
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-imp", "data-imphome"],async e=>{
   let home=e.target.closest("[data-imphome]");
   if(home){e.preventDefault();e.stopImmediatePropagation();uiFromHub="";impScreen="start";impErr="";impRender();return}
   let x=e.target.closest("[data-imp]");
@@ -4665,7 +4665,7 @@ document.addEventListener("click",async e=>{
     impRender();
   }
 },true);
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#imp-code"],e=>{
   if(e.target.id==="imp-code"&&impScreen==="join")impJoinCode=e.target.value;
 },true);
 
@@ -4724,7 +4724,7 @@ function fsButtonsHtml(defaultOrient="portrait"){
   }
   return '<button type="button" class="chip fs-btn" data-fs="enter" data-fo="'+defaultOrient+'" title="Fullscreen">⛶</button>';
 }
-document.addEventListener("click",e=>{
+CHIF.input.onClick(["data-fs"],e=>{
   const b=e.target.closest("[data-fs]");if(!b)return;
   e.preventDefault();e.stopImmediatePropagation();
   const act=b.dataset.fs;
@@ -4905,7 +4905,7 @@ function cgHomeCard(){
   let old=app.querySelector(".cards-placeholder"),grid=app.querySelector(".game-grid");
   old?old.replaceWith(b):grid?grid.appendChild(b):app.appendChild(b);
 }
-new MutationObserver(cgHomeCard).observe(app,{childList:true});try{cgHomeCard();}catch(e){console.error("CHIF boot:",e)}
+/* Phase 5: Classic Grid cgHomeCard observer removed */
 function cgBookRows(){
   const booksMap=cgState.books||{};
   return cgIds().map(id=>{
@@ -5017,7 +5017,7 @@ function tvApplyCtrlOrientClasses(isCtrlNow){
 function tvCtrlOrientBtnHtml(prefix){
   return "";
 }
-document.addEventListener("click",e=>{
+CHIF.input.onClick(["data-tv-orient"],e=>{
   const b=e.target.closest("[data-tv-orient]");
   if(!b)return;
   e.preventDefault();e.stopImmediatePropagation();
@@ -5310,7 +5310,7 @@ function chifGmRenderMenuModal(){
     +'</div>'
   +'</div>';
 }
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-gm"],async e=>{
   const b=e.target.closest("[data-gm]");
   if(!b)return;
   const a=b.dataset.gm;
@@ -8185,7 +8185,7 @@ async function cgLeave(){
   }
   cgMain();
 }
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-cg", "data-cghome"],async e=>{
   let home=e.target.closest("[data-cghome]");
   if(home){e.preventDefault();e.stopImmediatePropagation();cgScreen="hub";cgErr="";cgRender();return}
   let x=e.target.closest("[data-cg]");
@@ -8436,7 +8436,7 @@ document.addEventListener("click",async e=>{
     cgRender();
   }
 },true);
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#cg-code", "data-uno-p"],e=>{
   if(e.target.id==="cg-code"&&cgScreen==="join")cgJoinCode=e.target.value;
   const up=e.target.closest("[data-uno-p]");
   if(up){
@@ -10681,7 +10681,7 @@ function rofHomeCards(){
     old?old.replaceWith(b):grid?grid.appendChild(b):app.appendChild(b);
   }
 }
-new MutationObserver(rofHomeCards).observe(app,{childList:true});try{rofHomeCards();}catch(e){console.error("CHIF boot:",e)}
+/* Phase 5: Classic Grid rofHomeCards observer removed */
 function rofNewOfflineGame(){
   rofOff={
     deck:cgBuildDeck(1),
@@ -11303,7 +11303,7 @@ async function rofLeave(){
   }
   rofMain();
 }
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-rof", "data-rofhome"],async e=>{
   let home=e.target.closest("[data-rofhome]");
   if(home){
     e.preventDefault();e.stopImmediatePropagation();
@@ -11387,7 +11387,7 @@ document.addEventListener("click",async e=>{
     rofRender();
   }
 },true);
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#rof-code", "#rof-rule-inp"],e=>{
   if(e.target.id==="rof-code"&&rofScreen==="join")rofJoinCode=e.target.value;
   if(e.target.id==="rof-rule-inp")rofRuleDraft=e.target.value;
 },true);
@@ -12788,7 +12788,7 @@ function bgHomeCard(){
   const old=app.querySelector(".bg-placeholder"),grid=app.querySelector(".game-grid");
   old?old.replaceWith(b):grid?grid.appendChild(b):app.appendChild(b);
 }
-new MutationObserver(bgHomeCard).observe(app,{childList:true});try{bgHomeCard();}catch(e){console.error("CHIF boot:",e)}
+/* Phase 5: Classic Grid bgHomeCard observer removed */
 
 function bgMount(body,extraModal=""){
   bgEnsureRanksSync();
@@ -14006,7 +14006,7 @@ async function bgLeave(){
   bgMain();
 }
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-bg", "data-bghome"],async e=>{
   let home=e.target.closest("[data-bghome]");
   if(home){e.preventDefault();e.stopImmediatePropagation();bgScreen="hub";bgErr="";bgRankOpen=false;bgEnsureRanksSync();bgRender();return}
   let x=e.target.closest("[data-bg]");
@@ -14090,7 +14090,7 @@ document.addEventListener("click",async e=>{
     bgRender();
   }
 },true);
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#bg-ai-player", "#bg-code", "#bg-reset-pw", "data-bg-offp"],e=>{
   if(e.target.id==="bg-code"&&bgScreen==="join")bgJoinCode=e.target.value;
   if(e.target.id==="bg-ai-player")bgOffSetup.chessAiPlayer=e.target.value;
   if(e.target.id==="bg-reset-pw"){bgResetPwDraft=e.target.value;bgResetErr=""}
@@ -14234,7 +14234,7 @@ function b20HomeCard(){
   const old=app.querySelector(".b20-placeholder"),grid=app.querySelector(".game-grid");
   old?old.replaceWith(b):grid?grid.appendChild(b):app.appendChild(b);
 }
-new MutationObserver(b20HomeCard).observe(app,{childList:true});try{b20HomeCard();}catch(e){console.error("CHIF boot:",e)}
+/* Phase 5: Classic Grid b20HomeCard observer removed */
 
 function b20Mount(body){
   const sk="b20:"+b20Screen+":"+(b20Room?b20State.phase||"":b20Mode);
@@ -14785,7 +14785,7 @@ function b20Render(){
   }
 }
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-b20", "data-b20home"],async e=>{
   const home=e.target.closest("[data-b20home]");
   if(home){e.preventDefault();e.stopImmediatePropagation();b20Screen="hub";b20Err="";b20Render();return}
   const x=e.target.closest("[data-b20]");
@@ -14847,7 +14847,7 @@ document.addEventListener("click",async e=>{
     b20Render();
   }
 },true);
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#b20-code", "data-b20p"],e=>{
   if(e.target.dataset&&e.target.dataset.b20p!==undefined){b20Cfg.players[+e.target.dataset.b20p]=e.target.value;return}
   if(e.target.id==="b20-code"&&b20Screen==="on-join")b20JoinCode=e.target.value;
 },true);
@@ -15333,7 +15333,7 @@ function chifMakeMinimalCcSvg(bg,fg,santa){
   return "data:image/svg+xml;charset=utf-8,"+encodeURIComponent(svg);
 }
 const CHIF_LOGO_PRESETS=[
-  {id:"festive",name:"🎄 Festive CC",src:"icon-192.png?v=229",hiSrc:"icon-512.png?v=185",isStaticDefault:true},
+  {id:"festive",name:"🎄 Festive CC",src:"icon-192.png?v=230",hiSrc:"icon-512.png?v=185",isStaticDefault:true},
   {id:"classic",name:"✨ Classic CC",src:chifMakeMinimalCcSvg("#16122e","#ffd54a",false)},
   {id:"santa",name:"🎅 Simple Santa",src:chifMakeMinimalCcSvg("#16122e","#ffd54a",true)},
   {id:"crimson",name:"🔴 Crimson CC",src:chifMakeMinimalCcSvg("#4a0e22","#ffd54a",false)},
@@ -15363,14 +15363,14 @@ function chifApplyAppLogo(){
   const fav=document.getElementById("chif-favicon")||document.querySelector('link[rel="icon"]');
   if(fav)fav.href=cur.src;
   const apl=document.getElementById("chif-apple-icon")||document.querySelector('link[rel="apple-touch-icon"]');
-  if(apl)apl.href=cur.isStaticDefault?"icon-180.png?v=229":cur.src;
+  if(apl)apl.href=cur.isStaticDefault?"icon-180.png?v=230":cur.src;
   const bsi=document.getElementById("chif-bs-icon");
   if(bsi)bsi.src=cur.src;
   const man=document.getElementById("chif-manifest-link")||document.querySelector('link[rel="manifest"]');
   if(man){
     if(cur.isStaticDefault){
       if(_chifManifestBlobUrl){try{URL.revokeObjectURL(_chifManifestBlobUrl)}catch(_){}_chifManifestBlobUrl=null}
-      man.href="manifest.json?v=229";
+      man.href="manifest.json?v=230";
     }else{
       try{
         const bg=(admCfg?.theme?.bg)||"#16122e";
@@ -16714,11 +16714,11 @@ function admEnsureSync(){
   },()=>{admNotifyBootCloudReady()});
 }
 try{admApplyTheme()}catch(e){console.error("admApplyTheme:",e)}
-new MutationObserver(()=>{try{admApplyHomeUi()}catch(e){console.error("admApplyHomeUi:",e)}}).observe(app,{childList:true});
+CHIF.events.on("nav:home",()=>{try{admApplyHomeUi()}catch(e){console.error("admApplyHomeUi:",e)}});
 try{admApplyHomeUi()}catch(e){console.error("admApplyHomeUi:",e)}
 onAuthStateChanged(auth,u=>{if(u)admEnsureSync()});
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-adm", "data-adm-open"],async e=>{
   const openBtn=e.target.closest("[data-adm-open]");
   if(openBtn){e.preventDefault();e.stopImmediatePropagation();admOpen=true;admMsg="";if(admUnlocked&&admTab==="people"&&typeof chifAdmPeopleStartSub==="function")chifAdmPeopleStartSub();if(admUnlocked&&admTab==="stats"&&typeof chifAdmStatsStartSub==="function")chifAdmStatsStartSub();admRenderModal();return}
   const b=e.target.closest("[data-adm]");
@@ -16971,7 +16971,7 @@ document.addEventListener("click",async e=>{
     await admSave(true);return;
   }
 },true);
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#adm-logo-name", "#adm-logo-url", "#adm-sec-search", "data-adm-color", "data-adm-fq", "data-adm-hero", "data-adm-tile", "data-k"],e=>{
   const t=e.target;
   if(t.dataset&&t.dataset.admColor){
     admCfg.theme[t.dataset.admColor]=t.value;
@@ -17013,7 +17013,7 @@ document.addEventListener("input",e=>{
   }
 },true);
 
-document.addEventListener("change",async e=>{
+CHIF.input.onChange(["data-adm-logo-file", "data-adm-move-sec", "data-from-sec"],async e=>{
   const t=e.target;
   if(admUnlocked&&t.dataset?.admLogoFile){
     const file=t.files&&t.files[0];
@@ -17056,7 +17056,7 @@ document.addEventListener("change",async e=>{
   admRenderModal();
 },true);
 
-document.addEventListener("click",e=>{
+CHIF.input.onClick(["data-chif-launch"],e=>{
   const lb=e.target.closest("[data-chif-launch]");
   if(!lb)return;
   e.preventDefault();e.stopImmediatePropagation();
@@ -17067,7 +17067,7 @@ document.addEventListener("click",e=>{
 // ============================================================================
 
 // Admin Studio -> Nova Studio Customiser Listeners
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-admnv"],async e=>{
   const nb=e.target.closest("[data-admnv]");
   if(!nb||!admUnlocked)return;
   e.preventDefault();e.stopImmediatePropagation();
@@ -17252,7 +17252,7 @@ document.addEventListener("click",async e=>{
   }
 },true);
 
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["data-admnv-glow", "data-admnv-inp", "data-admnv-q", "data-g-key", "data-g-target", "data-i", "data-id", "data-k"],e=>{
   const t=e.target;
   if(!admUnlocked||!t?.dataset)return;
   if(t.dataset.admnvQ){
@@ -17325,7 +17325,7 @@ document.addEventListener("input",e=>{
   if(typeof nvSyncFloatingRoots==="function")nvSyncFloatingRoots();
 },true);
 
-document.addEventListener("change",e=>{
+CHIF.input.onChange(["data-admnv-chg", "data-i", "data-k"],e=>{
   const t=e.target;
   if(!admUnlocked||!t?.dataset?.admnvChg)return;
   const chg=t.dataset.admnvChg,i=+t.dataset.i,nc=nvCfg();
@@ -17428,7 +17428,7 @@ function pwInjectHomeControls(){
       const bar=document.createElement("section");
       bar.className="pw-install-bar";
       bar.dataset.pwBar="1";
-      bar.innerHTML='<div class="pw-install-ico"><img data-chif-live-logo="1" src="'+esc(typeof chifResolveAppLogo==="function"?chifResolveAppLogo(false).src:"icon-192.png?v=229")+'" alt=""></div>'
+      bar.innerHTML='<div class="pw-install-ico"><img data-chif-live-logo="1" src="'+esc(typeof chifResolveAppLogo==="function"?chifResolveAppLogo(false).src:"icon-192.png?v=230")+'" alt=""></div>'
         +'<div class="pw-install-copy"><b>Add CHIFCHAF to Home Screen</b><small>'+(pwDeferredPrompt?'1-tap install — play full-screen like a real app.':'Save as a phone app shortcut (plus Lock Screen tip).')+'</small></div>'
         +'<button type="button" class="pw-install-go" data-pw="'+(pwDeferredPrompt?'native-install':'open-install')+'">'+(pwDeferredPrompt?'Install':'How')+'</button>'
         +'<button type="button" class="pw-install-x" data-pw="dismiss-bar" aria-label="Dismiss">✕</button>';
@@ -17487,7 +17487,7 @@ function pwRenderModal(){
       : '<p class="idg-small" style="margin:0 0 8px">On Android, install the app to your Home Screen first, then go to <b>Settings → Lock Screen → Shortcuts</b> (or use a Lock Screen widget) to assign CHIFCHAF.</p>')
     +'<div class="pw-url-row"><input id="pw-share-url" readonly value="'+esc(cleanUrl)+'"><button type="button" class="chip" style="padding:8px 12px;white-space:nowrap" data-pw="copy-url">'+(pwCopied?'✓ Copied!':'Copy link')+'</button></div>'
     +'</div>';
-  const pwLogoSrc=typeof chifResolveAppLogo==="function"?chifResolveAppLogo(false).src:"icon-192.png?v=229";
+  const pwLogoSrc=typeof chifResolveAppLogo==="function"?chifResolveAppLogo(false).src:"icon-192.png?v=230";
   const pwLogoName=typeof chifResolveAppLogo==="function"?chifResolveAppLogo(false).name:"CHIFCHAF";
   root.innerHTML='<div class="adm-modal" data-pw="close-modal"><div class="adm-box">'
     +'<div class="row"><h2>📲 App Shortcut</h2><span style="flex:1"></span><button type="button" class="chip" data-pw="close-modal">Close</button></div>'
@@ -17497,10 +17497,9 @@ function pwRenderModal(){
     +'</div></div>';
 }
 
-new MutationObserver(pwInjectHomeControls).observe(app,{childList:true});
-try{pwInjectHomeControls();}catch(e){console.error("CHIF boot:",e)}
+/* Phase 5: Classic Grid pwInjectHomeControls observer removed */
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-pw"],async e=>{
   const b=e.target.closest("[data-pw]");
   if(!b)return;
   const act=b.dataset.pw;
@@ -17655,7 +17654,7 @@ document.addEventListener("click",async e=>{
     },260);
   }
 
-  document.addEventListener("click",e=>{
+  CHIF.input.onClick(["data-ptr"],e=>{
     const b=e.target.closest&&e.target.closest("[data-ptr]");
     if(!b)return;
     e.preventDefault();e.stopImmediatePropagation();
@@ -18022,7 +18021,7 @@ function nvHeaderHtml(){
       +'<div class="nv-brand-row">'
         +(admCfg?.appLogo?.showInHeader&&typeof chifResolveAppLogo==="function"?'<img class="nv-logo-badge" data-chif-live-logo="1" src="'+esc(chifResolveAppLogo(false).src)+'" alt="">':'')
         +'<span class="nv-wordmark">'+esc(title)+'</span>'
-        +'<span class="nv-ver">v229</span>'
+        +'<span class="nv-ver">v230</span>'
         +(typeof chifIsTvDevice==="function"&&chifIsTvDevice()?'<span class="nv-tv-tag">📺 TV</span>':'')
       +'</div>'
       +'<span class="nv-subcredit">Party &amp; Social Studio · <b>by Sohrab</b></span>'
@@ -18832,7 +18831,7 @@ function nvRunSurpriseSpin(){
   nvSpinTimer=setTimeout(nextTick,delays[0]);
 }
 
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#nv-search-inp"],e=>{
   if(e.target&&e.target.id==="nv-search-inp"){
     e.stopImmediatePropagation();
     nvQuery=e.target.value;
@@ -18854,7 +18853,7 @@ document.addEventListener("keydown",e=>{
   }
 },true);
 
-document.addEventListener("click",e=>{
+CHIF.input.onClick(["data-nv"],e=>{
   if(e.target?.dataset?.nv==="close-modal"){
     e.preventDefault();e.stopImmediatePropagation();
     if(nvSpinTimer){clearTimeout(nvSpinTimer);nvSpinTimer=null;nvSpinRolling=false}
@@ -19262,10 +19261,11 @@ function catLaunchDirect(key){
 
 window.__chifSyncAltUi=()=>queueDraw("cat",()=>catApplyHomeUi(false));
 window.__chifSyncAltUiImmediate=()=>{try{if(typeof admApplyHomeUi==="function")admApplyHomeUi();catApplyHomeUi(false);}catch(_){}};
-new MutationObserver(()=>queueDraw("cat",()=>catApplyHomeUi(false))).observe(app,{childList:true});
+CHIF.events.on("nav:home",()=>queueDraw("cat",()=>catApplyHomeUi(false)));
+CHIF.events.on("ui:rendered",()=>queueDraw("cat",()=>catSyncBodyClass()));
 try{catApplyHomeUi(false);}catch(e){console.error("catApplyHomeUi:",e)}
 
-document.addEventListener("click",e=>{
+CHIF.input.onClick(["data-ui-toggle", "data-uihub"],e=>{
   const tog=e.target.closest("[data-ui-toggle]");
   if(tog){
     e.preventDefault();e.stopImmediatePropagation();
@@ -19840,9 +19840,9 @@ function srHomeCard(){
   const old=app.querySelector(".sr-placeholder"),grid=app.querySelector(".game-grid");
   old?old.replaceWith(b):grid?grid.appendChild(b):app.appendChild(b);
 }
-new MutationObserver(srHomeCard).observe(app,{childList:true});try{srHomeCard();}catch(e){console.error("CHIF boot:",e)}
+/* Phase 5: Classic Grid srHomeCard observer removed */
 
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["data-sr-p"],e=>{
   const inp=e.target.closest("[data-sr-p]");
   if(!inp)return;
   const idx=Number(inp.dataset.srP);
@@ -19851,13 +19851,13 @@ document.addEventListener("input",e=>{
   }
 },true);
 
-document.addEventListener("change",e=>{
+CHIF.input.onChange("*",e=>{
   const chk=e.target.closest('[data-sr="nodup"]');
   if(!chk)return;
   srCfg.noDup=chk.checked;srSaveCfg();
 },true);
 
-document.addEventListener("click",e=>{
+CHIF.input.onClick(["data-sr", "data-srhome"],e=>{
   const home=e.target.closest("[data-srhome]");
   if(home){
     e.preventDefault();e.stopImmediatePropagation();
@@ -21374,9 +21374,9 @@ function todHomeCard(){
   const old=app.querySelector(".tod-placeholder"),grid=app.querySelector(".game-grid");
   old?old.replaceWith(b):grid?grid.appendChild(b):app.appendChild(b);
 }
-new MutationObserver(todHomeCard).observe(app,{childList:true});try{todHomeCard();}catch(e){console.error("CHIF boot:",e)}
+/* Phase 5: Classic Grid todHomeCard observer removed */
 
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#tod-code", "data-tod-p"],e=>{
   const inp=e.target.closest("[data-tod-p]");
   if(inp){
     const idx=Number(inp.dataset.todP);
@@ -21389,7 +21389,7 @@ document.addEventListener("input",e=>{
   if(codeInp){todJoinCode=codeInp.value.toUpperCase()}
 },true);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-tod", "data-todhome"],async e=>{
   const homeBtn=e.target.closest("[data-todhome]");
   if(homeBtn){
     e.preventDefault();e.stopImmediatePropagation();
@@ -22652,9 +22652,9 @@ function wyrHomeCard(){
   const old=app.querySelector(".wyr-placeholder"),grid=app.querySelector(".game-grid");
   old?old.replaceWith(b):grid?grid.appendChild(b):app.appendChild(b);
 }
-new MutationObserver(wyrHomeCard).observe(app,{childList:true});try{wyrHomeCard();}catch(e){console.error("CHIF boot:",e)}
+/* Phase 5: Classic Grid wyrHomeCard observer removed */
 
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#wyr-code", "data-wyr-p"],e=>{
   const inp=e.target.closest("[data-wyr-p]");
   if(inp){
     const idx=Number(inp.dataset.wyrP);
@@ -22667,7 +22667,7 @@ document.addEventListener("input",e=>{
   if(codeInp){wyrJoinCode=codeInp.value.toUpperCase()}
 },true);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-wyr", "data-wyrhome"],async e=>{
   const homeBtn=e.target.closest("[data-wyrhome]");
   if(homeBtn){
     e.preventDefault();e.stopImmediatePropagation();
@@ -23991,9 +23991,9 @@ function ppHomeCard(){
   const old=app.querySelector(".pp-placeholder"),grid=app.querySelector(".game-grid");
   old?old.replaceWith(b):grid?grid.appendChild(b):app.appendChild(b);
 }
-new MutationObserver(ppHomeCard).observe(app,{childList:true});try{ppHomeCard();}catch(e){console.error("CHIF boot:",e)}
+/* Phase 5: Classic Grid ppHomeCard observer removed */
 
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#sc-code", "data-sc-ans"],e=>{
   const codeInp=e.target.closest("#sc-code");
   if(codeInp){scJoinCode=codeInp.value.toUpperCase();return}
 
@@ -24030,7 +24030,7 @@ document.addEventListener("input",e=>{
   }
 },true);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-pp", "data-pphome"],async e=>{
   const homeBtn=e.target.closest("[data-pphome]");
   if(homeBtn){
     e.preventDefault();e.stopImmediatePropagation();
@@ -26410,7 +26410,7 @@ async function wsHandleClick(a,btn){
 }
 
 // Input sync for Hangman & Warships room codes, Pass-Play names & custom word fields
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#hm-code", "#hm-on-hint", "#hm-on-solve-inp", "#hm-on-word", "#hm-pass-hint", "#hm-pass-word", "#ws-code", "data-hm-pl", "data-ws-pl"],e=>{
   const t=e.target;
   if(!t)return;
   if(t.id==="hm-code"){hmJoinCode=t.value.toUpperCase();return}
@@ -28912,14 +28912,14 @@ function dxRender(){
 }
 
 // ---------- DIXIT EVENT HANDLERS (CLICKS & INPUTS) ----------
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#dx-clue-inp", "#dx-code", "#dx-on-clue", "data-dx-pl"],e=>{
   const t=e.target;if(!t)return;
   if(t.id==="dx-code"){dxJoinCode=t.value.toUpperCase();return}
   if(t.id==="dx-clue-inp"||t.id==="dx-on-clue"){dxClueDraft=t.value;return}
   if(t.dataset&&t.dataset.dxPl!=null){dxPassNames[+t.dataset.dxPl]=t.value;return}
 },true);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-dx"],async e=>{
   const btn=e.target.closest("[data-dx]");
   if(!btn)return;
   const a=btn.dataset.dx;
@@ -30357,11 +30357,11 @@ function cahRender(){
 }
 
 // ---------- CAH INPUT & CLICK HANDLERS ----------
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#cah-code"],e=>{
   if(e.target&&e.target.id==="cah-code")cahJoinCode=e.target.value.toUpperCase();
 },true);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-cah"],async e=>{
   const btn=e.target.closest("[data-cah]");
   if(!btn)return;
   const a=btn.dataset.cah;
@@ -31455,13 +31455,13 @@ function indRender(){
 }
 
 // ---------- "I'M NOT DRUNK" INPUT & CLICK HANDLERS ----------
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#ind-code", "data-ind-pl"],e=>{
   const t=e.target;if(!t)return;
   if(t.id==="ind-code"){indJoinCode=t.value.toUpperCase();return}
   if(t.dataset&&t.dataset.indPl!=null){indOffNames[+t.dataset.indPl]=t.value;return}
 },true);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-ind"],async e=>{
   const btn=e.target.closest("[data-ind]");
   if(!btn)return;
   const a=btn.dataset.ind;
@@ -31681,10 +31681,9 @@ function homeNewDropsBox(){
   const rail=box.querySelector(".nd-rail");
   if(rail&&wasSameMode)rail.scrollLeft=0;
 }
-new MutationObserver(()=>homeNewDropsBox()).observe(app,{childList:true});
-try{homeNewDropsBox();}catch(e){console.error("CHIF boot:",e)}
+/* Phase 5: Classic Grid homeNewDropsBox observer removed */
 
-document.addEventListener("click",e=>{
+CHIF.input.onClick(["data-nd-open", "data-nd-shuffle"],e=>{
   const sh=e.target.closest("[data-nd-shuffle]");
   if(sh){
     e.preventDefault();e.stopImmediatePropagation();
@@ -31808,7 +31807,7 @@ document.addEventListener("keydown",e=>{
   if(rpOpen&&e.key==="Escape"){e.preventDefault();rpCloseModal()}
 },true);
 
-document.addEventListener("click",e=>{
+CHIF.input.onClick(["data-rp"],e=>{
   const el=e.target.closest("[data-rp]");
   if(!el)return;
   const a=el.dataset.rp;
@@ -31920,7 +31919,7 @@ function gsRenderModal(){
   gsUpdateResultsDom();
 }
 
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#gs-search-inp"],e=>{
   if(e.target&&e.target.id==="gs-search-inp"){
     e.stopImmediatePropagation();
     gsQuery=e.target.value;
@@ -31942,7 +31941,7 @@ document.addEventListener("keydown",e=>{
   }
 },true);
 
-document.addEventListener("click",e=>{
+CHIF.input.onClick(["data-gs", "data-gs-open"],e=>{
   const openBtn=e.target.closest("[data-gs-open]");
   if(openBtn){
     e.preventDefault();e.stopImmediatePropagation();
@@ -31982,8 +31981,7 @@ function mafiaHomeCard(){
   b.innerHTML='<span class="tile-icon">🎩</span><span class="tile-copy"><b>Mafia</b><small>Noir online deduction — Mafia, Doctor, Detective &amp; Anti-Peek Night Pulse Checks!</small></span><span class="tile-tag">4–14P · ANTI-PEEK · ONLINE</span><span class="tile-arrow">↗</span>';
   grid.prepend(b);
 }
-new MutationObserver(mafiaHomeCard).observe(app,{childList:true});
-try{mafiaHomeCard();}catch(e){console.error("CHIF boot:",e)}
+/* Phase 5: Classic Grid mafiaHomeCard observer removed */
 
 // ============================================================================
 // MAFIA — SLEEK NOIR ONLINE SOCIAL DEDUCTION + EQUAL-ACTIVITY NIGHT WATCH
@@ -32868,11 +32866,11 @@ document.addEventListener("pointerdown",e=>{
   },true);
 });
 
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#maf-code"],e=>{
   if(e.target&&e.target.id==="maf-code")mafJoinCode=e.target.value.toUpperCase();
 },true);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-maf", "data-mafiahome"],async e=>{
   const homeBtn=e.target.closest("[data-mafiahome]");
   if(homeBtn){e.preventDefault();e.stopImmediatePropagation();mafOpenGame();return}
   const btn=e.target.closest("[data-maf]");
@@ -33477,7 +33475,7 @@ async function chifSmartDirectJoin(rawCode,expectedGt=""){
   await qjExecuteJoin(false,true);
 }
 
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#qj-code-inp"],e=>{
   if(e.target&&e.target.id==="qj-code-inp"){
     qjHandleCodeChange(e.target.value);
   }
@@ -33491,7 +33489,7 @@ document.addEventListener("keydown",e=>{
   }
 },true);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-qj"],async e=>{
   const el=e.target.closest("[data-qj]");
   if(!el)return;
   const a=el.dataset.qj;
@@ -34680,7 +34678,7 @@ async function tqHandleClick(a,btn){
   }
 }
 
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#dbx-code", "#tq-code", "#tq-hint-inp", "#tq-q-inp", "#tq-sec-inp", "data-dbx-pl"],e=>{
   const t=e.target;if(!t)return;
   if(t.id==="dbx-code"){dbxJoinCode=t.value.toUpperCase();return}
   if(t.id==="tq-code"){tqJoinCode=t.value.toUpperCase();return}
@@ -35227,7 +35225,7 @@ async function cgEndDragCandidate(cancelled){
   }
 }
 
-document.addEventListener("click",e=>{
+CHIF.input.onClick("*",e=>{
   if(Date.now()<cgSuppressClickUntil){
     e.preventDefault();e.stopImmediatePropagation();
   }
@@ -37158,7 +37156,7 @@ function ekRender(){
 // ============================================================================
 // EXPLODING KITTENS EVENT LISTENERS (INPUT + CLICK)
 // ============================================================================
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#ek-code", "data-ek-bury-range", "data-ek-pl"],e=>{
   const t=e.target;
   if(t.id==="ek-code"){ekJoinCode=t.value.toUpperCase().replace(/[^A-Z0-9]/g,"");return}
   if(t.dataset&&t.dataset.ekPl!=null){
@@ -37170,9 +37168,9 @@ document.addEventListener("input",e=>{
     ekBuryIdx=+t.value||0;
     ekRender();
   }
-});
+},false);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-ek"],async e=>{
   const btn=e.target.closest("[data-ek]");
   if(!btn)return;
   const a=btn.dataset.ek;
@@ -38312,7 +38310,7 @@ function chifAdmEconomyTabHtml(){
     +'</div>';
 }
 
-document.addEventListener("change",e=>{
+CHIF.input.onChange(["data-adm-econ-sel", "data-adm-gsel", "data-k"],e=>{
   const t=e.target;
   if(!admUnlocked)return;
   if(t.dataset?.admEconSel){
@@ -38330,7 +38328,7 @@ document.addEventListener("change",e=>{
   }
 },true);
 
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#adm-econ-search", "data-adm-econ", "data-adm-gecon", "data-adm-setprice", "data-k"],e=>{
   const t=e.target;
   if(t.id==="adm-econ-search"){e.stopImmediatePropagation();chifAdmEconSearch=t.value;const el=document.getElementById("adm-econ-games-list");if(el)el.innerHTML=chifAdmEconGamesListHtml();return}
   if(!admUnlocked)return;
@@ -38356,7 +38354,7 @@ document.addEventListener("input",e=>{
   }
 },true);
 
-document.addEventListener("click",e=>{
+CHIF.input.onClick(["data-adm-econ-tog", "data-adm-gtog"],e=>{
   if(!admUnlocked)return;
   const bt=e.target.closest("[data-adm-econ-tog]");
   if(bt){
@@ -38604,7 +38602,7 @@ function chifAdmCoinsTabHtml(){
     +'<div id="adm-cc-list" style="max-height:260px;overflow-y:auto">'+chifAdmCoinsRowsHtml()+'</div></div>';
 }
 
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#adm-badword-inp", "#adm-cc-amt", "#adm-cc-id", "#adm-cc-search", "#adm-name-id", "#adm-name-new", "#adm-ren-new", "#adm-ren-old", "#cc-id-input"],e=>{
   const t=e.target;
   if(t.id==="cc-id-input"){chifAcctDraftId=t.value.toUpperCase();return}
   if(t.id==="adm-cc-id"){chifAdmCustomId=t.value.toUpperCase();return}
@@ -38617,7 +38615,7 @@ document.addEventListener("input",e=>{
   if(t.id==="adm-cc-search"){e.stopImmediatePropagation();chifAdmSearch=t.value;const el=document.getElementById("adm-cc-list");if(el)el.innerHTML=chifAdmCoinsRowsHtml();return}
 },true);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-chifacct", "data-chifadm"],async e=>{
   const ab=e.target.closest("[data-chifacct]");
   if(ab){
     const a=ab.dataset.chifacct;
@@ -39417,7 +39415,7 @@ function pkRenderWinCardModal(){
     +'</div></div>';
 }
 
-document.addEventListener("click",e=>{
+CHIF.input.onClick(["data-pk-winclose"],e=>{
   const wc=e.target.closest("[data-pk-winclose]");
   if(!wc)return;
   if(wc.dataset.pkWinclose==="1"&&e.target!==wc)return;
@@ -40584,7 +40582,7 @@ function pkMount(body){
     +(pkRulesOpen?pkRulesModalHtml():"")
     +(pkRewardsOpen?pkRewardsModalHtml():"")
     +pkInspectModalHtml()
-    +'<p class="idg-small" style="text-align:center;margin-top:14px;opacity:.6">CHIFCHAF TCG <b style="color:#38bdf8">v229</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin-top:14px;opacity:.6">CHIFCHAF TCG <b style="color:#38bdf8">v230</b> · '+BUILD+'</p>'
   );
 }
 
@@ -41251,7 +41249,7 @@ function pkUpdateSliceProgress(pct){
   }
 }
 
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#pk-b-search", "#pk-code", "#pk-tr-search", "data-pk-rip"],e=>{
   const t=e.target;
   if(t.id==="pk-code"){pkJoinCode=t.value.toUpperCase().replace(/[^A-Z0-9]/g,"");return}
   if(t.id==="pk-tr-search"){pkTradeSearch=t.value;pkRender();const el=document.getElementById("pk-tr-search");if(el){el.focus();el.setSelectionRange(el.value.length,el.value.length)}return}
@@ -41286,7 +41284,7 @@ document.addEventListener("input",e=>{
   }
 },true);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-pk"],async e=>{
   const btn=e.target.closest("[data-pk]");
   if(!btn)return;
   const a=btn.dataset.pk;
@@ -42982,7 +42980,7 @@ function jhMount(body,title="🤣 Joking Hazard",allowFs=false){
     +(jhGalleryOpen?jhGalleryModalHtml(history,customCards):"")
     +(jhMakerOpen?jhMakerModalHtml():"")
     +jhZoomModalHtml()
-    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#4ade80">v229</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#4ade80">v230</b> · '+BUILD+'</p>'
   );
 }
 
@@ -43211,7 +43209,7 @@ function jhRender(){
 }
 
 // --- JOKING HAZARD INPUT & CLICK HANDLERS ---
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#jh-code", "#jh-mk-cap", "#jh-mk-t", "data-jh-pname"],e=>{
   const t=e.target;
   if(t.id==="jh-code"){jhJoinCode=t.value.toUpperCase().replace(/[^A-Z0-9]/g,"");return}
   if(t.dataset&&t.dataset.jhPname!==undefined){jhSetup.localPlayers[+t.dataset.jhPname]=t.value;return}
@@ -43219,14 +43217,14 @@ document.addEventListener("input",e=>{
   if(t.id==="jh-mk-cap"){jhMakerDraft.cap=t.value.toUpperCase();const p=document.querySelector(".jh-maker-prev");if(p)p.innerHTML=jhCardSvg({id:"prev",...jhMakerDraft});return}
 },true);
 
-document.addEventListener("change",e=>{
+CHIF.input.onChange(["#jh-mk-e1", "#jh-mk-e2", "#jh-mk-sc"],e=>{
   const t=e.target;
   if(t.id==="jh-mk-sc"){jhMakerDraft.sc=t.value;jhRender();return}
   if(t.id==="jh-mk-e1"){jhMakerDraft.e1=t.value;jhRender();return}
   if(t.id==="jh-mk-e2"){jhMakerDraft.e2=t.value;jhRender();return}
 },true);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-jh"],async e=>{
   const btn=e.target.closest("[data-jh]");
   if(!btn)return;
   const a=btn.dataset.jh;
@@ -44479,7 +44477,7 @@ function doMount(body,title="🍻 Drunk-Opoly 3D",allowFs=false){
     +(doRulesOpen?doRulesGuideHtml():"")
     +(doActiveRulesOpen?doActiveRulesModalHtml(rules):"")
     +doInspectTileModalHtml()
-    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#facc15">v229</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#facc15">v230</b> · '+BUILD+'</p>'
   );
 }
 
@@ -44581,14 +44579,14 @@ function doRender(){
   }
 }
 
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#do-code", "#do-rule-inp", "data-do-pname"],e=>{
   const t=e.target;
   if(t.id==="do-code"){doJoinCode=t.value.toUpperCase().replace(/[^A-Z0-9]/g,"");return}
   if(t.id==="do-rule-inp"){doRuleDraft=t.value;return}
   if(t.dataset&&t.dataset.doPname!==undefined){doSetup.localPlayers[+t.dataset.doPname]=t.value;return}
 },true);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-do"],async e=>{
   const btn=e.target.closest("[data-do]");
   if(!btn)return;
   const a=btn.dataset.do;
@@ -46407,7 +46405,7 @@ function casMount(body,title="🎰 Casino Royale"){
     +(casErr?'<div class="idg-error" style="margin:0">'+bgEsc(casErr)+'</div>':'')
     +body
     +'</div>'
-    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF CASINO <b style="color:#facc15">v229</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF CASINO <b style="color:#facc15">v230</b> · '+BUILD+'</p>'
   );
 }
 
@@ -46579,7 +46577,7 @@ function casAdmTabHtml(){
 }
 
 // --- CASINO & ADMIN CASINO INPUT / CLICK LISTENERS ---
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#adm-cas-tamt", "#adm-cas-tid", "#cas-code", "data-adm-cas", "data-adm-cm-f", "data-adm-cm-i", "data-cas-stack-inp"],e=>{
   const t=e.target;
   if(t.id==="cas-code"){casJoinCode=t.value.toUpperCase().replace(/[^A-Z0-9]/g,"");return}
   if(t.id==="adm-cas-tid"){casAdmGiftId=t.value.toUpperCase();return}
@@ -46608,7 +46606,7 @@ document.addEventListener("input",e=>{
   }
 },true);
 
-document.addEventListener("change",e=>{
+CHIF.input.onChange(["data-adm-cm-f", "data-adm-cm-i", "data-cas-stack-inp"],e=>{
   const t=e.target;
   if(t.dataset&&t.dataset.casStackInp==="off"){
     casStartStack=Math.max(10,Math.min(100000,Math.floor(+t.value||500)));
@@ -46621,7 +46619,7 @@ document.addEventListener("change",e=>{
   }
 },true);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-adm-cas-gift", "data-adm-cas-tog", "data-adm-cm-add", "data-adm-cm-del", "data-adm-cm-rep", "data-cas"],async e=>{
   // Admin Casino Controls
   const tog=e.target.closest("[data-adm-cas-tog]");
   if(tog){
@@ -46869,7 +46867,7 @@ function chifOpenSafetyModal(){
   document.body.appendChild(wrap);
   window.CHIF_SFX?.play("modal");
 }
-document.addEventListener("click",e=>{
+CHIF.input.onClick(["data-chif-safe"],e=>{
   const el=e.target.closest("[data-chif-safe]");
   if(!el)return;
   const act=el.dataset.chifSafe;
@@ -46925,9 +46923,9 @@ function chifEnforceFamilyDom(){
     });
   }finally{chifDomFamBusy=false}
 }
-new MutationObserver(chifEnforceFamilyDom).observe(app,{childList:true});
+CHIF.events.on("ui:rendered",()=>{try{chifEnforceFamilyDom()}catch(_){}});
 
-document.addEventListener("click",e=>{
+CHIF.input.onClick("*",e=>{
   if(!chifIsFamilySafe())return;
   const hit=e.target.closest("[data-idhome],[data-nhiehome],[data-rofhome],[data-srhome],.cah-mode,.ind-mode");
   if(hit){e.preventDefault();e.stopImmediatePropagation();chifShowFamilyBlockedToast()}
@@ -46957,8 +46955,7 @@ function trAddHomeTiles(){
   }
   if(added){try{if(typeof admApplyHomeUi==="function")admApplyHomeUi()}catch(_){}}
 }
-new MutationObserver(trAddHomeTiles).observe(app,{childList:true});
-try{trAddHomeTiles();}catch(e){console.error("CHIF boot:",e)}
+/* Phase 5: Classic Grid trAddHomeTiles observer removed */
 
 
 const QG_SB_KEY="chif_qg_scoreboard_v1";
@@ -47731,7 +47728,7 @@ function trMount(inner,subTitle="Tournaments",icon="🏆"){
     +'</div>'
     +(trErr?'<div class="idg-error">'+bgEsc(trErr)+'</div>':'')
     +inner
-    +'<p class="idg-small" style="text-align:center;margin:10px 0 0;opacity:.75">CHIFCHAF <b style="color:#fde047">v229</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin:10px 0 0;opacity:.75">CHIFCHAF <b style="color:#fde047">v230</b> · '+BUILD+'</p>'
     +'</div>'
   );
 }
@@ -49659,7 +49656,7 @@ function pcRenderViewScreen(){
       +'</div>'
     +'</div>'
     +modalHtml
-    +'<p class="idg-small" style="text-align:center;margin:4px 0 0;opacity:.7">CHIFCHAF <b style="color:#fde047">v229</b> · Point Counters</p>'
+    +'<p class="idg-small" style="text-align:center;margin:4px 0 0;opacity:.7">CHIFCHAF <b style="color:#fde047">v230</b> · Point Counters</p>'
     +'</div>';
   pcLastPopCardId="";
 }
@@ -50790,7 +50787,7 @@ function trGpGraphicHtml(st){
   }
 }
 
-document.addEventListener("change",e=>{
+CHIF.input.onChange(["data-m", "data-r", "data-s", "data-tr-ed", "data-tr-edsc", "data-tr-gpev", "data-tr-gpren", "data-tr-gpset", "data-tr-live-rg", "data-tr-mgame", "data-tr-rg", "data-tr-slot"],e=>{
   const t=e.target;
   if(t.dataset?.trRg!==undefined){
     trEnsureRoundGames(+t.dataset.trRg+1);
@@ -50842,7 +50839,7 @@ document.addEventListener("change",e=>{
   }
 },true);
 
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#hl-guess-inp", "#hl-max", "#hl-min", "#hl-rounds", "#qg-hl-guess", "#qg-join-inp", "#qg-wl-clue", "#stt-max", "#stt-min", "#stt-rounds", "#stt-tgt", "#tr-custom-game", "#tr-import-inp", "#tr-join-inp", "#tr-live-tgt", "#tr-live-title", "#tr-lob-guest-inp", "#tr-target-inp", "#tr-title-inp", "#wl-cl", "#wl-clue-inp", "#wl-cr", "#wl-rounds", "data-hl-p", "data-m", "data-qg-wl-slider", "data-r", "data-s", "data-stt-p", "data-tr-edsc", "data-tr-lpts", "data-tr-p", "data-tr-pts", "data-wl-p", "data-wl-slider"],e=>{
   const t=e.target;
   if(t.id==="tr-title-inp"){trSetup.title=t.value;if(trScreen==="on-lobby")trSyncLobbyCfgIfHost();return}
   if(t.id==="tr-import-inp"){trImportDraft=t.value;return}
@@ -50917,7 +50914,7 @@ document.addEventListener("pointerup",()=>{wlDialDragging=false},{passive:true})
 // ============================================================================
 // POINT COUNTERS EVENT LISTENERS (v145)
 // ============================================================================
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#pc-add-id", "#pc-add-name", "#pc-new-custom", "#pc-new-id", "#pc-new-name", "#pc-share-id"],e=>{
   const t=e.target;
   if(t.id==="pc-new-name"){pcCreateDraft.name=t.value;return}
   if(t.id==="pc-new-id"){pcAddDraft.acctId=t.value.toUpperCase();return}
@@ -50927,7 +50924,7 @@ document.addEventListener("input",e=>{
   if(t.id==="pc-share-id"){pcShareDraft.id=t.value.toUpperCase();return}
 },true);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-pc", "data-pc-bgclose"],async e=>{
   if(e.target?.dataset?.pcBgclose){
     e.preventDefault();e.stopImmediatePropagation();
     pcModal="";pcModalCardId="";pcConfirmDelId="";trRender();return;
@@ -51141,7 +51138,7 @@ document.addEventListener("click",async e=>{
 },true);
 
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-casinohome", "data-hl", "data-qghome", "data-stt", "data-tr", "data-trhome", "data-wl"],async e=>{
   if(e.target.closest("[data-trhome]")){e.preventDefault();e.stopImmediatePropagation();trOpenHub("home");return}
   if(e.target.closest("[data-casinohome]")){e.preventDefault();e.stopImmediatePropagation();casOpenHub();return}
   if(e.target.closest("[data-qghome]")){e.preventDefault();e.stopImmediatePropagation();qgOpenHub();return}
@@ -51929,7 +51926,7 @@ function hsMount(body){
     +'</div>'
     +(hsHowOpen?hsRulesModalHtml():'')
     +(hsCustomOpen?hsCustomModalHtml():'')
-    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#ef4444">v229</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#ef4444">v230</b> · '+BUILD+'</p>'
   );
 }
 function hsRulesModalHtml(){
@@ -53055,7 +53052,7 @@ function hsRender(){
 }
 
 // ---------- HOT SEAT EVENT LISTENERS ----------
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#hs-ans-inp", "#hs-custom-inp", "#hs-join-code", "#hs-ownq-inp", "data-hs-pname"],e=>{
   const t=e.target;
   if(t.id==="hs-join-code"){hsOnJoinCode=t.value.toUpperCase();return}
   if(t.id==="hs-ans-inp"){if(hsRoom)hsOnMyAns=t.value;else hsDraftAns=t.value;return}
@@ -53064,13 +53061,13 @@ document.addEventListener("input",e=>{
   if(t.dataset?.hsPname!==undefined){hsOffNames[+t.dataset.hsPname]=t.value;return}
 },true);
 
-document.addEventListener("change",e=>{
+CHIF.input.onChange(["#hs-off-bonus", "#hs-on-bonus"],e=>{
   const t=e.target;
   if(t.id==="hs-on-bonus"){hsOnSeatBonus=t.checked;return}
   if(t.id==="hs-off-bonus"){hsOffSeatBonus=t.checked;return}
 },true);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-hs", "data-hshome"],async e=>{
   const hBtn=e.target.closest("[data-hshome]");
   if(hBtn){e.preventDefault();e.stopImmediatePropagation();hsOpenGame();return}
   const b=e.target.closest("[data-hs]");
@@ -54201,7 +54198,7 @@ function chifRenderChatModal(scrollBottom=false){
   }
 }
 
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#cchat-msg-inp"],e=>{
   if(e.target&&e.target.id==="cchat-msg-inp"){chifChatDraft=e.target.value}
 },true);
 
@@ -54212,7 +54209,7 @@ document.addEventListener("keydown",e=>{
   }
 },true);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-cchat"],async e=>{
   const cb=e.target.closest("[data-cchat]");
   if(!cb)return;
   const act=cb.dataset.cchat;
@@ -54439,7 +54436,7 @@ function chifSyncSpectatorUi(){
 }
 
 // Universal Spectator Click Handler & In-Game Read-Only Action Guard
-document.addEventListener("click",async e=>{
+CHIF.input.onClick("*",async e=>{
   const sb=e.target.closest("[data-chifspec]");
   if(sb){
     e.preventDefault();e.stopImmediatePropagation();
@@ -54530,7 +54527,7 @@ function chifSyncLobbyFriendButtons(){
 }
 
 let _chifLobbyObsTimer=null;
-new MutationObserver(()=>{
+function _chifScheduleLobbySync(){
   if(_chifLobbyObsTimer)return;
   _chifLobbyObsTimer=setTimeout(()=>{
     _chifLobbyObsTimer=null;
@@ -54540,9 +54537,11 @@ new MutationObserver(()=>{
     }
     if(uid&&chifAcctId)chifPushPresenceNow(false);
   },180);
-}).observe(app,{childList:true,subtree:true});
+}
+CHIF.events.on("ui:rendered",_chifScheduleLobbySync);
+CHIF.events.on("nav:home",_chifScheduleLobbySync);
 
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#fr-add-inp"],e=>{
   if(e.target.id==="fr-add-inp"){chifFriendsDraft=e.target.value.toUpperCase();return}
 },true);
 
@@ -54553,7 +54552,7 @@ document.addEventListener("keydown",e=>{
   }
 },true);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-chiffr", "data-fr-toggle"],async e=>{
   const lb=e.target.closest("[data-fr-toggle]");
   if(lb){
     e.preventDefault();e.stopImmediatePropagation();
@@ -54907,8 +54906,7 @@ function sfHomeCard(){
   b.innerHTML='<span class="tile-icon">🕵️‍♂️</span><span class="tile-copy"><b>Spyfall</b><small>Classic, Spyfall 2, Time Travel &amp; DC Spyfall — 90 official locations, 2-Spy mode &amp; seamless Multiverse Mix!</small></span><span class="tile-tag">4 EDITIONS · 90 LOCATIONS · MIX</span><span class="tile-arrow">↗</span>';
   grid.prepend(b);
 }
-new MutationObserver(()=>{try{sfHomeCard()}catch(_){}}).observe(app,{childList:true});
-try{sfHomeCard();}catch(e){console.error("CHIF boot sfHomeCard:",e)}
+/* Phase 5: Classic Grid sfHomeCard observer removed */
 
 function sfStopClocks(){
   if(sfOffClockIv){clearInterval(sfOffClockIv);sfOffClockIv=null}
@@ -54962,7 +54960,7 @@ function sfMount(body,extraModal=""){
     +(sfTacOpen?sfTacModalHtml():"")
     +extraModal
     +(sfErr?'<div class="idg-error">'+bgEsc(sfErr)+'</div>':'')
-    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#4ade80">v229</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#4ade80">v230</b> · '+BUILD+'</p>'
   );
 }
 
@@ -56403,7 +56401,7 @@ document.addEventListener("touchend",sfEndHold,true);
 document.addEventListener("touchcancel",sfEndHold,true);
 window.addEventListener("blur",sfEndHold);
 
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#sf-cloc-name", "#sf-cloc-roles", "#sf-join-code", "#sf-loc-search", "data-sf-gmode", "data-sf-gsel", "data-sf-pname"],e=>{
   const t=e.target;
   if(t.id==="sf-join-code"){sfOnJoinCode=t.value.toUpperCase();return}
   if(t.id==="sf-cloc-name"){sfDraftLocName=t.value;return}
@@ -56434,7 +56432,7 @@ function sfTogglePackList(cur,pid){
   return [...arr,pid];
 }
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-sf", "data-sfhome"],async e=>{
   const hBtn=e.target.closest("[data-sfhome]");
   if(hBtn){e.preventDefault();e.stopImmediatePropagation();sfOpenGame();return}
   const b=e.target.closest("[data-sf]");
@@ -56956,7 +56954,7 @@ function dcMount(body){
     +(dcHowOpen?dcHowModalHtml():"")
     +(dcZoomId?('<div class="dx-zoom-modal" data-dc="zoom-close"><div class="dx-zoom-card">'+dcCardSvg(dcZoomId)+'</div><button type="button" class="chip on" data-dc="zoom-close">Close Evidence</button></div>'):"")
     +(dcErr?'<div class="idg-error">'+bgEsc(dcErr)+'</div>':'')
-    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#4ade80">v229</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#4ade80">v230</b> · '+BUILD+'</p>'
   );
 }
 
@@ -58126,7 +58124,7 @@ document.addEventListener("touchend",dcEndHold,true);
 document.addEventListener("touchcancel",dcEndHold,true);
 window.addEventListener("blur",dcEndHold);
 
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#dc-join-code", "#dc-word-inp", "data-dc-pname"],e=>{
   const t=e.target;
   if(t.id==="dc-join-code"){dcOnJoinCode=t.value.toUpperCase();return}
   if(t.id==="dc-word-inp"){
@@ -58138,7 +58136,7 @@ document.addEventListener("input",e=>{
   if(t.dataset?.dcPname!==undefined){dcOffNames[+t.dataset.dcPname]=t.value;return}
 },true);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-dc"],async e=>{
   const b=e.target.closest("[data-dc]");
   if(!b)return;
   const a=b.dataset.dc;
@@ -59870,7 +59868,7 @@ function gwMaybeAutoScroll(key){
   });
 }
 
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#gw-ask-inp"],e=>{
   if(e.target.id==="gw-ask-inp")gwAskDraft=e.target.value;
 },true);
 
@@ -59881,7 +59879,7 @@ document.addEventListener("keydown",e=>{
   }
 },true);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-gw"],async e=>{
   const b=e.target.closest("[data-gw]");
   if(!b)return;
   const a=b.dataset.gw;
@@ -60675,10 +60673,9 @@ function rkAdmTabHtml(){
   +'</div>';
 }
 
-new MutationObserver(()=>{try{homeRanksBox()}catch(_){}}).observe(app,{childList:true});
-try{homeRanksBox()}catch(_){}
+/* Phase 5: Classic Grid homeRanksBox observer removed */
 
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#rk-give-name", "#rk-give-qty", "data-rk-admq"],e=>{
   if(e.target.id==="rk-give-name"){rkGiveName=e.target.value;return}
   if(e.target.id==="rk-give-qty"){rkGiveQty=Math.max(1,Math.min(99,Math.floor(+e.target.value||1)));return}
   if(e.target.dataset?.rkAdmq){
@@ -60689,7 +60686,7 @@ document.addEventListener("input",e=>{
   }
 },true);
 
-document.addEventListener("change",e=>{
+CHIF.input.onChange(["data-rk-addsel", "data-rk-admsec", "data-rk-bulksel", "data-rk-givegame", "data-rk-givepick"],e=>{
   const t=e.target;
   if(t.dataset?.rkBulksel){rkBulkGameId=t.value;rkRenderModal();return}
   if(t.dataset?.rkAddsel){rkAddGameId=t.value;return}
@@ -60713,7 +60710,7 @@ document.addEventListener("change",e=>{
   }
 },true);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-rk", "data-rk-htab", "data-rk-open"],async e=>{
   const htab=e.target.closest("[data-rk-htab]");
   if(htab){
     e.preventDefault();e.stopImmediatePropagation();
@@ -60955,16 +60952,11 @@ function chifFilterTree(rootEl,active){
 }
 
 let _chifFltWasActive=false,_chifFltObsOn=false;
-const _chifFltObs=new MutationObserver(chifScheduleDomFilter);
 function chifSyncFilterObserver(want){
-  if(want&&!_chifFltObsOn){
-    _chifFltObs.observe(document.body,{childList:true,subtree:true,characterData:true});
-    _chifFltObsOn=true;
-  }else if(!want&&_chifFltObsOn){
-    _chifFltObs.disconnect();
-    _chifFltObsOn=false;
-  }
+  _chifFltObsOn=Boolean(want);
 }
+CHIF.events.on("ui:rendered",()=>{if(_chifFltObsOn||_chifFltWasActive)chifScheduleDomFilter();});
+CHIF.events.on("ui:interaction",()=>{if(_chifFltObsOn)chifScheduleDomFilter();});
 function chifApplyDomFilter(){
   if(_chifFltBusy)return;
   const active=chifIsFilterActive();
@@ -62379,8 +62371,7 @@ function ggHomeCard(){
   if(grid)grid.appendChild(b);
   else app.appendChild(b);
 }
-new MutationObserver(ggHomeCard).observe(app,{childList:true});
-try{ggHomeCard()}catch(e){console.error("ggHomeCard:",e)}
+/* Phase 5: Classic Grid ggHomeCard observer removed */
 
 document.addEventListener("keydown",e=>{
   if(ggScreen!=="play"&&ggScreen!=="on-play")return;
@@ -62401,16 +62392,16 @@ document.addEventListener("keydown",e=>{
   }
 });
 
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#gg-hub-join", "#gg-join-code", "#gg-type-inp", "data-gg-pname"],e=>{
   if(e.target.id==="gg-hub-join"){ggOnHubJoin=e.target.value.toUpperCase();return}
   if(e.target.id==="gg-join-code"){ggOnJoinCode=e.target.value.toUpperCase();return}
   if(e.target.id==="gg-type-inp"){ggTypeTxt=e.target.value;ggRender();const inp=document.getElementById("gg-type-inp");if(inp){inp.focus();inp.setSelectionRange(ggTypeTxt.length,ggTypeTxt.length)}return}
   if(e.target.dataset&&e.target.dataset.ggPname!==undefined){
     ggCfg.players[+e.target.dataset.ggPname]=e.target.value;
   }
-});
+},false);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-gg", "data-gghome"],async e=>{
   const homeBtn=e.target.closest("[data-gghome]");
   if(homeBtn){
     e.preventDefault();e.stopImmediatePropagation();
@@ -62513,7 +62504,7 @@ document.addEventListener("click",async e=>{
     if(ggHost&&ggRoom)await update(ggR("scState"),{phase:"closed"}).catch(()=>{});
     clearSession();ggStopOnline();ggOpenHub();return;
   }
-});
+},false);
 
 
 // ============================================================================
@@ -63772,10 +63763,9 @@ function waiHomeCard(){
   if(grid)grid.appendChild(b);
   else app.appendChild(b);
 }
-new MutationObserver(waiHomeCard).observe(app,{childList:true});
-try{waiHomeCard()}catch(e){console.error("waiHomeCard:",e)}
+/* Phase 5: Classic Grid waiHomeCard observer removed */
 
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#wai-chat-inp", "#wai-guess-inp", "#wai-join-code", "#wai-off-minp", "#wai-q-inp", "#wai-sug-inp", "#wai-tchat-inp", "data-wai-pname"],e=>{
   if(e.target.id==="wai-join-code"){waiOnJoinCode=e.target.value.toUpperCase();return}
   if(e.target.id==="wai-off-minp"){waiOffManualInp=e.target.value;return}
   if(e.target.id==="wai-sug-inp"){waiCouncilSugDraft=e.target.value;return}
@@ -63786,7 +63776,7 @@ document.addEventListener("input",e=>{
   if(e.target.dataset&&e.target.dataset.waiPname!==undefined){
     waiCfg.players[+e.target.dataset.waiPname]=e.target.value;
   }
-});
+},false);
 
 document.addEventListener("keydown",e=>{
   if(e.key!=="Enter")return;
@@ -63797,7 +63787,7 @@ document.addEventListener("keydown",e=>{
   if(e.target.id==="wai-guess-inp"){e.preventDefault();app.querySelector('[data-wai="submit-guess"]')?.click();return}
 });
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-wai", "data-waihome"],async e=>{
   const homeBtn=e.target.closest("[data-waihome]");
   if(homeBtn){
     e.preventDefault();e.stopImmediatePropagation();
@@ -63979,7 +63969,7 @@ document.addEventListener("click",async e=>{
     await update(waiR("scState"),{phase:"waiting",solved:{},qCounts:{},pendingGuess:null,lastQuestion:null,stamps:{},actionSeq:(+waiOnState.actionSeq||1)+1});
     return;
   }
-});
+},false);
 
 
 
@@ -65196,7 +65186,7 @@ function hcRender(){
 }
 
 // --- HUES & CUES INPUT & CLICK LISTENERS ---
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#hc-clue-inp", "#hc-join-code", "data-hc-pl"],e=>{
   const t=e.target;
   if(!t)return;
   if(t.id==="hc-join-code"){hcOnJoinCode=t.value.toUpperCase().replace(/[^A-Z0-9]/g,"");return}
@@ -65218,7 +65208,7 @@ document.addEventListener("input",e=>{
       wb.innerHTML=w?'<div class="hc-cue-warn">⚠️ '+bgEsc(w)+'</div>':(isC2?'':'<small style="display:block;color:#cbd5e1;text-align:center">Avoid basic colours, “light/dark”, or coords.</small>');
     }
   }
-});
+},false);
 
 document.addEventListener("keydown",async e=>{
   if(e.key==="Enter"&&e.target&&e.target.id==="hc-clue-inp"){
@@ -65228,7 +65218,7 @@ document.addEventListener("keydown",async e=>{
   }
 });
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-hc"],async e=>{
   const b=e.target.closest("[data-hc]");
   if(!b)return;
   const a=b.dataset.hc;
@@ -66410,7 +66400,7 @@ function trRenderIgkPlay(onRoomBarHtml,toolbarHtml,footBtnsHtml,canEdit){
 // ----------------------------------------------------------------------------
 // F. EVENT LISTENERS FOR BOTH SGL & IGK
 // ----------------------------------------------------------------------------
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["data-st-adj", "data-st-sglnum", "data-st-sglp"],e=>{
   const t=e.target;if(!t)return;
   if(t.dataset?.stSglp!==undefined){
     const idx=+t.dataset.stSglp;
@@ -66426,7 +66416,7 @@ document.addEventListener("input",e=>{
   }
 },true);
 
-document.addEventListener("change",e=>{
+CHIF.input.onChange(["data-st-adj", "data-st-igkl", "data-st-igkl-live", "data-st-igkng", "data-st-igks", "data-st-igksg", "data-st-igkt", "data-st-mgame", "data-st-pogame", "data-st-ren", "data-st-sg"],e=>{
   const t=e.target;if(!t)return;
   if(t.dataset?.stAdj!==undefined&&trState&&trState.format==="sgl"){
     trState.manualAdj[t.dataset.stAdj]=Math.floor(Number(t.value)||0);
@@ -66488,7 +66478,7 @@ document.addEventListener("change",e=>{
   }
 },true);
 
-document.addEventListener("click",e=>{
+CHIF.input.onClick(["data-st"],e=>{
   const b=e.target.closest("[data-st]");
   if(!b)return;
   e.preventDefault();e.stopImmediatePropagation();
@@ -67049,7 +67039,7 @@ document.addEventListener("click",e=>{
   }
 
   // Event delegation scoped strictly to #chifchat-root
-  document.addEventListener("click",async e=>{
+  CHIF.input.onClick(["data-gchat"],async e=>{
     const hit=e.target.closest("#chifchat-root [data-gchat]");
     if(!hit)return;
     const act=hit.dataset.gchat;
@@ -67081,12 +67071,12 @@ document.addEventListener("click",e=>{
     }
   },true);
 
-  document.addEventListener("input",e=>{
+  CHIF.input.onInput(["#gchat-inp"],e=>{
     if(e.target&&e.target.id==="gchat-inp"){
       draftText=e.target.value;
       if(draftText.trim())pingTyping();
     }
-  });
+  },false);
 
   document.addEventListener("keydown",e=>{
     if(e.target&&e.target.id==="gchat-inp"&&e.key==="Enter"){
@@ -67470,15 +67460,11 @@ function chifTranslateTree(rootEl){
 }
 
 let _chifI18nWasActive=false,_chifI18nObsMode="";
-const _chifI18nObs=new MutationObserver(chifScheduleDomI18n);
 function chifSyncI18nObserver(active){
-  const want=active?"full":"home";
-  if(_chifI18nObsMode===want)return;
-  _chifI18nObs.disconnect();
-  if(want==="full")_chifI18nObs.observe(document.body,{childList:true,subtree:true,characterData:true});
-  else _chifI18nObs.observe(app,{childList:true});
-  _chifI18nObsMode=want;
+  _chifI18nObsMode=active?"full":"off";
 }
+CHIF.events.on("ui:rendered",()=>{if(_chifI18nObsMode==="full"||_chifI18nWasActive)chifScheduleDomI18n();});
+CHIF.events.on("ui:interaction",()=>{if(_chifI18nObsMode==="full")chifScheduleDomI18n();});
 function chifApplyDomI18n(){
   if(_chifI18nBusy)return;
   const active=(chifLang!=="en");
@@ -67519,7 +67505,7 @@ function chifScheduleDomI18n(){
 
 try{chifApplyDomI18n()}catch(_){}
 
-document.addEventListener("click",e=>{
+CHIF.input.onClick(["data-chif-lang", "data-chif-lang-open"],e=>{
   const open=e.target.closest("[data-chif-lang-open]");
   if(open){
     e.preventDefault();e.stopImmediatePropagation();
@@ -68495,13 +68481,13 @@ function ldRender(){
 }
 
 // --- EVENTS ---
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#ld-join-code", "data-ld-pname"],e=>{
   const t=e.target;
   if(t.id==="ld-join-code"){ldOnJoinCode=t.value.toUpperCase().replace(/[^A-Z0-9]/g,"");return}
   if(t.dataset?.ldPname!=null){ldSetup.players[+t.dataset.ldPname]=t.value;return}
-});
+},false);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-ld"],async e=>{
   const b=e.target.closest("[data-ld]");
   if(!b)return;
   const a=b.dataset.ld;
@@ -68602,7 +68588,7 @@ document.addEventListener("click",async e=>{
     if(ldHost&&ldRoom)await update(ldR("bgState"),{phase:"closed"}).catch(()=>{});
     clearSession();ldStopOnline();ldOpenGame();return;
   }
-});
+},false);
 
 
 // ============================================================================
@@ -69481,11 +69467,10 @@ function tbRender(){
     b.innerHTML="⏱️ Taboo<small>60s Speed Describe · Live 3D Buzzer · 150+ Cards</small>";
     refBtn.parentNode.insertBefore(b,refBtn.nextSibling);
   };
-  new MutationObserver(ensureTbHome).observe(document.getElementById("app"),{childList:true});
-  setTimeout(ensureTbHome,120);
+  /* Phase 5: Classic Grid ensureTbHome observer removed */
 })();
 
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#tb-c-f1", "#tb-c-f2", "#tb-c-f3", "#tb-c-f4", "#tb-c-f5", "#tb-c-word", "#tb-join-code", "#tb-ta", "#tb-tb"],e=>{
   const t=e.target;
   if(t.id==="tb-join-code"){tbOnJoinCode=t.value.toUpperCase().replace(/[^A-Z0-9]/g,"");return}
   if(t.id==="tb-ta"){tbSetup.teamA=t.value;return}
@@ -69496,9 +69481,9 @@ document.addEventListener("input",e=>{
   if(t.id==="tb-c-f3"){tbCustomDraft.f3=t.value;return}
   if(t.id==="tb-c-f4"){tbCustomDraft.f4=t.value;return}
   if(t.id==="tb-c-f5"){tbCustomDraft.f5=t.value;return}
-});
+},false);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-tb", "data-tbhome"],async e=>{
   if(e.target.closest("[data-tbhome]")){tbOpenGame();return}
   const b=e.target.closest("[data-tb]");
   if(!b)return;
@@ -69579,7 +69564,7 @@ document.addEventListener("click",async e=>{
     if(tbHost&&tbRoom)await update(tbR("scState"),{phase:"closed"}).catch(()=>{});
     clearSession();tbStopTimers();tbStopOnline();tbOpenGame();return;
   }
-});
+},false);
 
 
 // ============================================================================
@@ -70223,14 +70208,14 @@ function cnRender(){
 }
 
 // --- EVENTS ---
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#cn-c-inp", "#cn-clue-inp", "#cn-join-code"],e=>{
   const t=e.target;
   if(t.id==="cn-join-code"){cnOnJoinCode=t.value.toUpperCase().replace(/[^A-Z0-9]/g,"");return}
   if(t.id==="cn-clue-inp"){cnClueWord=t.value;return}
   if(t.id==="cn-c-inp"){cnCustomDraft=t.value;return}
-});
+},false);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-cn"],async e=>{
   const b=e.target.closest("[data-cn]");
   if(!b)return;
   const a=b.dataset.cn;
@@ -70324,7 +70309,7 @@ document.addEventListener("click",async e=>{
     if(cnHost&&cnRoom)await update(cnR("bgState"),{phase:"closed"}).catch(()=>{});
     clearSession();cnStopOnline();cnOpenGame();return;
   }
-});
+},false);
 
 
 // ============================================================================
@@ -70830,14 +70815,14 @@ function chifAdmStatsTabHtml(){
   +'</div>';
 }
 
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#adm-ppl-search"],e=>{
   if(e.target&&e.target.id==="adm-ppl-search"){
     admPeopleSearch=e.target.value;
     if(admOpen&&admUnlocked&&admTab==="people")admRenderModal();
   }
 },true);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-adm-ppl", "data-adm-st"],async e=>{
   const pb=e.target.closest("[data-adm-ppl]");
   if(pb&&admUnlocked){
     e.preventDefault();e.stopImmediatePropagation();
@@ -71575,20 +71560,7 @@ function chifEnhanceLobbyQr(root){
 }
 
 // Catch games that write app.innerHTML directly (Tournaments & Guess Who)
-(function(){
-  const appEl=document.getElementById("app");
-  if(!appEl||typeof MutationObserver==="undefined")return;
-  let queued=false;
-  const obs=new MutationObserver(()=>{
-    if(queued)return;
-    queued=true;
-    queueMicrotask(()=>{
-      queued=false;
-      try{if(appEl.querySelector(".idg-code"))chifEnhanceLobbyQr(appEl);}catch(_){}
-    });
-  });
-  obs.observe(appEl,{childList:true,subtree:false});
-})();
+CHIF.events.on("ui:rendered",()=>{try{const appEl=document.getElementById("app");if(appEl&&appEl.querySelector(".idg-code"))chifEnhanceLobbyQr(appEl);}catch(_){}});
 
 function chifQrOpenZoom(code){
   const c=String(code||"").toUpperCase().replace(/[^A-Z0-9]/g,"").slice(0,7);
@@ -71615,7 +71587,7 @@ function chifQrOpenZoom(code){
   window.CHIF_SFX?.play("modal");
 }
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-chif-qr"],async e=>{
   const btn=e.target.closest("[data-chif-qr]");
   if(!btn)return;
   const act=btn.dataset.chifQr;
@@ -72533,7 +72505,7 @@ function trEnhanceGameDom(screenKey,root){
   }
 }
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-tr-joinlive", "data-tr-ret"],async e=>{
   const rb=e.target.closest("[data-tr-ret]");
   if(rb){e.preventDefault();e.stopImmediatePropagation();await trReturnToTournamentNow(true);return}
   const jb=e.target.closest("[data-tr-joinlive]");
@@ -73688,7 +73660,7 @@ function f7Mount(body,extraModal=""){
         +'<button type="button" class="chip" data-f7="rules-open" style="padding:7px 10px;font-size:12.5px;white-space:nowrap;flex:none">? Rules</button>'
         +'<button type="button" class="chip" data-f7="home" style="white-space:nowrap;flex:none">Home</button></div>'
         +'<div class="b-flow">'+(f7Err?'<div class="idg-error">'+bgEsc(f7Err)+'</div>':'')+body+'</div>'
-        +'<p class="idg-small" style="text-align:center;margin-top:14px">Card Table · Flip 7 <b style="color:#fde047">v229</b> · '+BUILD+'</p>'
+        +'<p class="idg-small" style="text-align:center;margin-top:14px">Card Table · Flip 7 <b style="color:#fde047">v230</b> · '+BUILD+'</p>'
       :body+chifGmFabHtml(chifGmCtx)+chifGmRenderMenuModal()
     )
     +(f7RulesOpen?f7RulesModalHtml():"")
@@ -74178,7 +74150,7 @@ function f7Render(){
 }
 
 // --- Flip 7 Input & Click Listeners (Zero Dead Buttons!) ---
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#f7-code", "data-f7-pname"],e=>{
   const pInp=e.target.closest("[data-f7-pname]");
   if(pInp){
     const i=+pInp.dataset.f7Pname;
@@ -74188,9 +74160,9 @@ document.addEventListener("input",e=>{
   if(e.target?.id==="f7-code"){
     f7JoinCode=e.target.value.toUpperCase().replace(/[^A-Z0-9]/g,"");
   }
-});
+},false);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-f7"],async e=>{
   const btn=e.target.closest("[data-f7]");
   if(!btn)return;
   const a=btn.dataset.f7;
@@ -75535,16 +75507,16 @@ function bbRender(){
 }
 
 // --- EVENT LISTENERS ---
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#bb-join-code", "data-bb-pname"],e=>{
   const inp=e.target;
   if(inp.id==="bb-join-code"){bbJoinCode=inp.value.toUpperCase();return}
   if(inp.dataset&&inp.dataset.bbPname!==undefined){
     const idx=+inp.dataset.bbPname;
     if(bbSetup.passNames[idx]!==undefined)bbSetup.passNames[idx]=inp.value;
   }
-});
+},false);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-bb"],async e=>{
   const btn=e.target.closest("[data-bb]");
   if(!btn)return;
   const a=btn.dataset.bb;
@@ -75670,7 +75642,7 @@ document.addEventListener("click",async e=>{
 
 
 // ============================================================================
-// v229: TRAP QUEST — 3D ISOMETRIC TACTICAL ARENA x ULTIMATE CHICKEN HORSE TRAPS
+// v230: TRAP QUEST — 3D ISOMETRIC TACTICAL ARENA x ULTIMATE CHICKEN HORSE TRAPS
 // ============================================================================
 const TRQ_GRID=9;
 const TRQ_DIRS=[
@@ -77891,14 +77863,14 @@ document.addEventListener("keydown",e=>{
   }
 });
 
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#trq-join-code", "data-trq-pname"],e=>{
   if(e.target.id==="trq-join-code"){trqJoinCode=e.target.value.toUpperCase();return}
   if(e.target.dataset&&e.target.dataset.trqPname!==undefined){
     trqSetup.passNames[+e.target.dataset.trqPname]=e.target.value;
   }
-});
+},false);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-trq"],async e=>{
   const btn=e.target.closest("[data-trq]");
   if(!btn)return;
   const a=btn.dataset.trq;
@@ -77965,7 +77937,7 @@ document.addEventListener("click",async e=>{
 
 
 // ============================================================================
-// v229: CHIF TRAPS RUNS (PART 3) — 8 STAGES · 8 MASCOTS + HATS · CREATIVE MODE
+// v230: CHIF TRAPS RUNS (PART 3) — 8 STAGES · 8 MASCOTS + HATS · CREATIVE MODE
 // ============================================================================
 const CTR_W=1200,CTR_H=675,CTR_CELL=50;
 
@@ -78199,7 +78171,7 @@ let ctrRaf=0,ctrLastTs=0,ctrAcc=0;
 let ctrCanvasBound=null,ctrPadBound=null;
 let ctrKeys={};
 
-// --- DROP 1 (v229): FUNKY GROOVE SOUNDTRACK & CRISP CARTOON SFX ---
+// --- DROP 1 (v230): FUNKY GROOVE SOUNDTRACK & CRISP CARTOON SFX ---
 const CTR_AUDIO=(()=>{
   const KEY="chif_ctr_bgm_v1";
   let musicOff=false;
@@ -78460,7 +78432,7 @@ function ctrCreateMatch(players,opts){
 
 
 // ============================================================================
-// DROP 3 (v229): INTERACTIVE TREEHOUSE HUB LOBBY (SOLO · ONLINE · TV MODE)
+// DROP 3 (v230): INTERACTIVE TREEHOUSE HUB LOBBY (SOLO · ONLINE · TV MODE)
 // ============================================================================
 const CTR_TH_BLOCKS=[
   {x:20,y:585,w:1160,h:90,kind:"th_ground"},
@@ -81927,7 +81899,7 @@ function ctrRender(){
       +'<button type="button" class="chip" data-ctr="rules-open" style="padding:7px 10px;font-size:12.5px;white-space:nowrap;flex:none">? Rules</button>'
       +'<button type="button" class="chip" data-ctr="home" style="white-space:nowrap;flex:none">Home</button></div>'
       +'<div class="b-flow">'+(ctrErr?'<div class="idg-error">'+bgEsc(ctrErr)+'</div>':'')+body+'</div>'
-      +'<p class="idg-small" style="text-align:center;margin-top:14px">Board &amp; Arcade · Chif Traps Runs v229 · '+BUILD+'</p>'
+      +'<p class="idg-small" style="text-align:center;margin-top:14px">Board &amp; Arcade · Chif Traps Runs v230 · '+BUILD+'</p>'
       +(ctrRulesOpen?ctrRulesModalHtml():"")
   );
 }
@@ -81978,9 +81950,9 @@ document.addEventListener("keydown",e=>{
   ctrKeys[e.code]=true;
 });
 document.addEventListener("keyup",e=>{ctrKeys[e.code]=false;});
-document.addEventListener("input",e=>{if(e.target.id==="ctr-join-code")ctrJoinCode=e.target.value.toUpperCase();});
+CHIF.input.onInput(["#ctr-join-code"],e=>{if(e.target.id==="ctr-join-code")ctrJoinCode=e.target.value.toUpperCase();},false);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-ctr"],async e=>{
   const btn=e.target.closest("[data-ctr]");
   if(!btn)return;
   const a=btn.dataset.ctr;
@@ -82088,7 +82060,7 @@ document.addEventListener("click",async e=>{
 
 
 // ============================================================================
-// v229: CHIFOPOLY (PART 1) — LUXURY TV BOARD + CINEMATIC PHONE CONTROLLERS
+// v230: CHIFOPOLY (PART 1) — LUXURY TV BOARD + CINEMATIC PHONE CONTROLLERS
 // ============================================================================
 const MN_TOKENS=[
   {id:"hat",name:"Top Hat",ico:"🎩",col:"#38bdf8"},
@@ -84856,14 +84828,14 @@ document.addEventListener("touchmove",e=>{
   if(t&&t.closest("button,[data-mn],[data-gm],.mn-bills-stack,.mn-action-drawer,.mn-modal-box,.idg-modal-box,.gm-menu-box"))return;
   e.preventDefault();
 },{passive:false,capture:true});
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#mn-join-code", "#mn-tr-ocash", "#mn-tr-rcash"],e=>{
   if(e.target.id==="mn-join-code")mnJoinCode=e.target.value.toUpperCase();
   if(e.target.id==="mn-tr-ocash"){mnTradeDraft.offerCash=+e.target.value||0;const el=document.getElementById("mn-tr-ocash-v");if(el)el.textContent=mnSym(mnState)+mnTradeDraft.offerCash;}
   if(e.target.id==="mn-tr-rcash"){mnTradeDraft.reqCash=+e.target.value||0;const el=document.getElementById("mn-tr-rcash-v");if(el)el.textContent=mnSym(mnState)+mnTradeDraft.reqCash;}
-});
-document.addEventListener("change",e=>{if(e.target&&(e.target.id==="mn-tr-ocash"||e.target.id==="mn-tr-rcash"))mnUpdatePlayUi(false);});
+},false);
+CHIF.input.onChange(["#mn-tr-ocash", "#mn-tr-rcash"],e=>{if(e.target&&(e.target.id==="mn-tr-ocash"||e.target.id==="mn-tr-rcash"))mnUpdatePlayUi(false);},false);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-mn"],async e=>{
   const btn=e.target.closest("[data-mn]");
   if(!btn)return;
   const a=btn.dataset.mn;
@@ -84976,7 +84948,7 @@ document.addEventListener("click",async e=>{
 
 
 // ============================================================================
-// v229: ADMIN GAME NOTICES & STATUS RIBBONS ENGINE
+// v230: ADMIN GAME NOTICES & STATUS RIBBONS ENGINE
 // Synced live via existing Firebase appConfig/ui (admCfg.gameNotices)
 // ============================================================================
 const CHIF_NOTICE_STATUSES=[
@@ -85189,7 +85161,7 @@ function chifAdmNoticesTabHtml(){
   +'</div>';
 }
 
-document.addEventListener("input",e=>{
+CHIF.input.onInput(["#adm-nt-search", "data-adm-nt-inp"],e=>{
   const t=e.target;if(!t)return;
   if(t.id==="adm-nt-search"){admNoticeQ=t.value;admRenderModal();return}
   if(t.dataset&&t.dataset.admNtInp){
@@ -85201,9 +85173,9 @@ document.addEventListener("input",e=>{
     else admCfg.gameNotices[k]={status:cur.status||"",text:nextTxt};
     admDirty=true;
   }
-});
+},false);
 
-document.addEventListener("click",async e=>{
+CHIF.input.onClick(["data-adm-nt"],async e=>{
   const b=e.target.closest("[data-adm-nt]");
   if(!b||!admUnlocked)return;
   e.preventDefault();e.stopImmediatePropagation();
@@ -85236,7 +85208,7 @@ document.addEventListener("click",async e=>{
 
 
 // ============================================================================
-// v229 Phase 4: Master Unmount Sweep, Home Router & Full 66-Game Registry
+// v230 Phase 4: Master Unmount Sweep, Home Router & Full 66-Game Registry
 // ============================================================================
 function chifMasterUnmountAll(opts){
   const cfg=opts||{};

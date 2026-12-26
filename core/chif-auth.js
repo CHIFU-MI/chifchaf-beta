@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Base OS — 3-Tier Auth & Security Kernel (Phase 3 · v229)
+   CHIFCHAF Base OS — 3-Tier Auth & Security Kernel (Phase 3 · v230)
    1) Quick Special ID (default, zero friction, optional security reminder)
    2) Optional Special ID Password Lock (Firebase Email/Password — 0 passwords in RTDB)
    3) Optional Google/Gmail Sign-In (Admin-toggled, OFF by default)
@@ -333,7 +333,7 @@
     renderPwPrompt();
   }
 
-  document.addEventListener("click", async e => {
+  global.CHIF.input.onClick(["data-chifauth"], async e => {
     const btn = e.target.closest("[data-chifauth]");
     if(!btn) return;
     const act = btn.dataset.chifauth;
@@ -412,7 +412,7 @@
       }
       return;
     }
-  }, true);
+  }, { capture: true, priority: true });
 
   document.addEventListener("keydown", e => {
     if(e.key !== "Enter") return;

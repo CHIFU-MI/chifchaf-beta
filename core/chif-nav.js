@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Base OS — Game Registry, Router, Lifecycle & Crash Boundary (Phase 4 · v229)
+   CHIFCHAF Base OS — Game Registry, Router, Lifecycle & Crash Boundary (Phase 4 · v230)
    Exposes:
      - CHIF.games  (register, registerMany, get, has, list, resolveId)
      - CHIF.nav    (go, goHome, unmountCurrent, setHomeHandler, setGlobalCleanup, current, history)
@@ -234,7 +234,7 @@
         if(/PERMISSION_DENIED|network-request-failed|Failed to fetch/i.test(msg)) return;
         crash.report(msg, nav.current() || global.CHIF?.state?.get?.("screen") || "");
       });
-      document.addEventListener("click", e => {
+      global.CHIF.input.onClick(["data-chifcrash"], e => {
         const b = e.target.closest("[data-chifcrash]");
         if(!b) return;
         e.preventDefault(); e.stopImmediatePropagation();
@@ -245,7 +245,7 @@
         } else if(a === "reload"){
           location.reload();
         }
-      }, true);
+      }, { capture: true, priority: true });
     }
   };
 
