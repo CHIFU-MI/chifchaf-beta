@@ -1,6 +1,6 @@
-const C="chifchaf-v222",F=["./","index.html","manifest.json","manifest.json?v=222","icon-180.png","icon-180.png?v=222","icon-192.png","icon-192.png?v=222","icon-512.png","icon-512.png?v=222"];
+const C="chifchaf-beta-v223",PREFIX="chifchaf-beta-",F=["./","index.html","css/app.css?v=223","manifest.json","manifest.json?v=223","icon-180.png","icon-180.png?v=223","icon-192.png","icon-192.png?v=223","icon-512.png","icon-512.png?v=223"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(F)));self.skipWaiting()});
-self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))));self.clients.claim()});
+self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith(PREFIX)&&x!==C).map(x=>caches.delete(x)))));self.clients.claim()});
 self.addEventListener("fetch",e=>{
   if(e.request.method!=="GET")return;
   const u=new URL(e.request.url);
@@ -19,4 +19,3 @@ self.addEventListener("fetch",e=>{
     return cached||net;
   })));
 });
-
