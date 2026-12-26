@@ -19,9 +19,11 @@
     return String(raw || "").toUpperCase().replace(/[^A-Z0-9_-]/g, "").slice(0, 16);
   }
 
-  function synthEmail(id){
+  function synthEmail(id, ver){
     const clean = normId(id).toLowerCase().replace(/[^a-z0-9_-]/g, "");
-    return clean + "@" + SYNTH_DOMAIN;
+    const hasVer = ver !== undefined && ver !== null && ver !== "" && ver !== 0 && ver !== "0";
+    const suffix = hasVer ? (".v" + String(ver).toLowerCase().replace(/[^a-z0-9]/g, "")) : "";
+    return clean + suffix + "@" + SYNTH_DOMAIN;
   }
 
   function friendlyErr(err){
@@ -29,7 +31,7 @@
     if(code.includes("wrong-password") || code.includes("invalid-credential") || code.includes("invalid-login-credentials")) return "Incorrect email/password. Double-check and try again.";
     if(code.includes("user-not-found")) return "No login found for that account.";
     if(code.includes("weak-password")) return "Password must be at least 6 characters.";
-    if(code.includes("email-already-in-use") || code.includes("credential-already-in-use")) return "This Special ID is already secured with a password. Sign in with that password instead.";
+    if(code.includes("email-already-in-use") || code.includes("credential-already-in-use")) return "This User Tag is already secured with a password. Sign in with that password instead.";
     if(code.includes("popup-closed-by-user")) return "Google sign-in popup was closed.";
     if(code.includes("popup-blocked")) return "Popup blocked by browser — allow popups and try again.";
     if(code.includes("too-many-requests")) return "Too many attempts — wait a minute and try again.";
@@ -86,40 +88,72 @@
     if(!_ctx) throw new Error("Auth not initialized yet.");
     const id = normId(rawId);
     const pw = String(password || "");
-    if(id.length < 3) throw new Error("Create or load a Special ID first.");
+    if(id.length < 3) throw new Error("Create or load a User Tag first.");
     if(pw.length < 6) throw new Error("Password must be at least 6 characters.");
-    const email = synthEmail(id);
-    const cur = currentUser();
+
+    // Verify account state in RTDB before touching Firebase Auth
+    const snap = await _ctx.get(_ctx.ref(_ctx.db, "chifAccounts/" + id));
+    if(!snap.exists()) throw new Error("Account @" + id + " not found.");
+    const data = snap.val() || {};
+    const curUid = currentUid();
+    if((data.protected || data.ownerUid) && data.ownerUid !== curUid && !isAdmin()){
+      throw new Error("This User Tag is already protected with a password.");
+    }
+
+    let ver = (data.authVer !== undefined && data.authVer !== null && data.authVer !== "") ? data.authVer : 0;
     let user = null;
-    if(cur && cur.isAnonymous){
+    let lastErr = null;
+
+    for(let attempt = 0; attempt < 4; attempt++){
+      const email = synthEmail(id, ver);
+      const cur = currentUser();
       try {
-        const cred = _ctx.fbAuth.EmailAuthProvider.credential(email, pw);
-        const res = await _ctx.fbAuth.linkWithCredential(cur, cred);
-        user = res.user;
-      } catch(err){
-        const code = String(err?.code || "");
-        if(code.includes("provider-already-linked") || code.includes("credential-already-in-use")){
+        if(cur && cur.isAnonymous){
+          try {
+            const cred = _ctx.fbAuth.EmailAuthProvider.credential(email, pw);
+            const res = await _ctx.fbAuth.linkWithCredential(cur, cred);
+            user = res.user;
+          } catch(linkErr){
+            const lCode = String(linkErr?.code || "");
+            if(lCode.includes("provider-already-linked")){
+              const res = await _ctx.fbAuth.createUserWithEmailAndPassword(_ctx.auth, email, pw);
+              user = res.user;
+            } else {
+              throw linkErr;
+            }
+          }
+        } else {
           const res = await _ctx.fbAuth.createUserWithEmailAndPassword(_ctx.auth, email, pw);
           user = res.user;
-        } else {
-          throw err;
         }
+        break;
+      } catch(err){
+        lastErr = err;
+        const code = String(err?.code || "");
+        // Account is confirmed unprotected in RTDB, so any existing Auth email is an orphaned pre-reset record -> bump version & retry!
+        if(code.includes("email-already-in-use") || code.includes("credential-already-in-use")){
+          ver = (attempt === 0 && typeof ver === "number" && Number.isFinite(ver))
+            ? (ver + 1)
+            : (Date.now().toString(36) + Math.floor(Math.random() * 1296).toString(36));
+          continue;
+        }
+        throw err;
       }
-    } else {
-      const res = await _ctx.fbAuth.createUserWithEmailAndPassword(_ctx.auth, email, pw);
-      user = res.user;
     }
+    if(!user) throw (lastErr || new Error("Could not secure this User Tag. Try again."));
+
     const now = Date.now();
     await _ctx.update(_ctx.ref(_ctx.db, "chifAccounts/" + id), {
       ownerUid: user.uid,
       protected: true,
       authMethod: "password",
+      authVer: ver,
       securedAt: now,
       updatedAt: now
     });
     await _ctx.set(_ctx.ref(_ctx.db, "chifUidToId/" + user.uid), id).catch(() => {});
     global.CHIF?.state?.set({ uid: user.uid, acctId: id });
-    global.CHIF?.events?.emit("auth:secured", { id, uid: user.uid, method: "password" });
+    global.CHIF?.events?.emit("auth:secured", { id, uid: user.uid, method: "password", authVer: ver });
     return user;
   }
 
@@ -127,18 +161,27 @@
     if(!_ctx) throw new Error("Auth not initialized yet.");
     const id = normId(rawId);
     const pw = String(password || "");
-    if(id.length < 3) throw new Error("Enter your Special ID.");
+    if(id.length < 3) throw new Error("Enter your User Tag.");
     if(!pw) throw new Error("Enter the password for @" + id + ".");
-    const res = await _ctx.fbAuth.signInWithEmailAndPassword(_ctx.auth, synthEmail(id), pw);
-    const user = res.user;
+
     const snap = await _ctx.get(_ctx.ref(_ctx.db, "chifAccounts/" + id));
     if(!snap.exists()) throw new Error("Account @" + id + " no longer exists.");
     const data = snap.val() || {};
+    const ver = (data.authVer !== undefined && data.authVer !== null && data.authVer !== "") ? data.authVer : 0;
+
+    const res = await _ctx.fbAuth.signInWithEmailAndPassword(_ctx.auth, synthEmail(id, ver), pw);
+    const user = res.user;
     if(data.ownerUid && data.ownerUid !== user.uid && user.uid !== ADMIN_UID){
       throw new Error("That password does not match the owner of @" + id + ".");
     }
     if(!data.ownerUid){
-      await _ctx.update(_ctx.ref(_ctx.db, "chifAccounts/" + id), { ownerUid: user.uid, protected: true, authMethod: "password", updatedAt: Date.now() }).catch(() => {});
+      await _ctx.update(_ctx.ref(_ctx.db, "chifAccounts/" + id), {
+        ownerUid: user.uid,
+        protected: true,
+        authMethod: "password",
+        authVer: ver,
+        updatedAt: Date.now()
+      }).catch(() => {});
     }
     await _ctx.set(_ctx.ref(_ctx.db, "chifUidToId/" + user.uid), id).catch(() => {});
     global.CHIF?.state?.set({ uid: user.uid, acctId: id });
@@ -203,11 +246,17 @@
     if(id.length < 3) throw new Error("Enter a valid Special ID (3–16 chars).");
     const snap = await _ctx.get(_ctx.ref(_ctx.db, "chifAccounts/" + id));
     if(!snap.exists()) throw new Error("Special ID @" + id + " not found.");
-    const oldOwner = snap.val()?.ownerUid || "";
+    const curVal = snap.val() || {};
+    const oldOwner = curVal.ownerUid || "";
+    const oldVer = curVal.authVer;
+    const nextVer = (typeof oldVer === "number" && Number.isFinite(oldVer))
+      ? (oldVer + 1)
+      : (Date.now().toString(36) + Math.floor(Math.random() * 1296).toString(36));
     await _ctx.update(_ctx.ref(_ctx.db, "chifAccounts/" + id), {
       ownerUid: null,
       protected: false,
       authMethod: null,
+      authVer: nextVer,
       updatedAt: Date.now()
     });
     if(oldOwner){
@@ -227,7 +276,7 @@
     const gOn = isGoogleEnabled();
     root.innerHTML =
       '<div class="idg-modal" data-chifauth="sec-close"><div class="idg-modal-box chif-auth-box" onclick="event.stopPropagation()">'
-        + '<div class="row"><h2>' + (isProt ? '🔒 ID Protected' : '🛡️ Secure Your Special ID') + '</h2><span style="flex:1"></span><button type="button" class="chip" data-chifauth="sec-close">Close</button></div>'
+        + '<div class="row"><h2>' + (isProt ? '🔒 ID Protected' : '🛡️ Secure Your User Tag') + '</h2><span style="flex:1"></span><button type="button" class="chip" data-chifauth="sec-close">Close</button></div>'
         + '<div class="chif-auth-idchip">🆔 <b>' + esc(info.id || "No ID") + '</b>'
           + (isProt ? ' <span class="chif-sec-badge ok">🔒 Protected (' + esc(info.authMethod || "locked") + ')</span>' : ' <span class="chif-sec-badge warn">🔓 Unprotected</span>')
         + '</div>'
