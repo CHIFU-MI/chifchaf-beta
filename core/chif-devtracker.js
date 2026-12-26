@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Admin Dev Studio — Hidden Game Roadmap & Notes Tracker (v236)
+   CHIFCHAF Admin Dev Studio — Hidden Game Roadmap & Notes Tracker (v237)
    Accessible ONLY from authenticated Admin Studio (locked to Admin UID).
    - Lists every game with artwork, category & modular status (Lazy vs Inline)
    - Quick status markings right on each row + Priority flags
@@ -134,46 +134,68 @@
     saveLocal();
   }
 
+  const CLOUD_PATHS = ["appConfig/devTracker", "appConfig/ui/devTracker"];
+
   async function pullFromCloud(){
     const H = global.CHIF_HOST;
-    if(!H || !H.db || !H.ref || !H.get || !global.CHIF?.auth?.isAdmin?.()) return;
+    if(!H || !H.db || !H.ref || !H.get || !global.CHIF?.auth?.isAdmin?.()) return false;
     _syncState = "syncing";
     updateSyncBadge();
-    try {
-      const snap = await H.get(H.ref(H.db, "appConfig/devTracker"));
-      if(snap.exists()){
-        mergeCloud(snap.val());
+    let pulledAny = false;
+    for(let i = 0; i < CLOUD_PATHS.length; i++){
+      try {
+        const snap = await H.get(H.ref(H.db, CLOUD_PATHS[i]));
+        if(snap.exists()){
+          mergeCloud(snap.val());
+          pulledAny = true;
+        }
+      } catch(err){
+        console.warn("[CHIF.devTracker] cloud pull (" + CLOUD_PATHS[i] + "):", err?.code || err?.message || err);
       }
-      _syncState = "synced";
-    } catch(err){
-      console.warn("[CHIF.devTracker] cloud pull:", err);
-      _syncState = "local";
     }
+    _syncState = pulledAny ? "synced" : "local";
     if(_open) render(true);
+    return pulledAny;
   }
 
-  async function pushToCloudNow(){
+  async function pushToCloudNow(manual){
     saveLocal();
     const H = global.CHIF_HOST;
     if(!H || !H.db || !H.ref || !H.set || !global.CHIF?.auth?.isAdmin?.()){
       _syncState = "local";
       updateSyncBadge();
-      return;
+      if(manual) global.CHIF?.fx?.toast?.("Sign into Admin Studio first to cloud-sync.", 2200);
+      return false;
     }
     _syncState = "syncing";
     updateSyncBadge();
-    try {
-      await H.set(H.ref(H.db, "appConfig/devTracker"), {
-        items: _data.items,
-        custom: _data.custom,
-        updatedAt: _data.updatedAt
-      });
-      _syncState = "synced";
-    } catch(err){
-      console.warn("[CHIF.devTracker] cloud save:", err);
-      _syncState = "error";
+    const payload = {
+      items: _data.items,
+      custom: _data.custom,
+      updatedAt: _data.updatedAt
+    };
+    let savedOk = false;
+    let lastErr = null;
+    for(let i = 0; i < CLOUD_PATHS.length; i++){
+      try {
+        await H.set(H.ref(H.db, CLOUD_PATHS[i]), payload);
+        savedOk = true;
+        break;
+      } catch(err){
+        lastErr = err;
+        console.warn("[CHIF.devTracker] cloud save (" + CLOUD_PATHS[i] + "):", err?.code || err?.message || err);
+      }
     }
+    _syncState = savedOk ? "synced" : "error";
     updateSyncBadge();
+    if(manual){
+      if(savedOk){
+        global.CHIF?.fx?.toast?.("☁️ Dev Roadmap saved & synced to all your devices!", 2200);
+      } else {
+        global.CHIF?.fx?.toast?.("⚠️ Saved locally — cloud sync blocked: " + (lastErr?.code || lastErr?.message || "check rules"), 2800);
+      }
+    }
+    return savedOk;
   }
 
   function scheduleCloudPush(immediate){
@@ -508,7 +530,7 @@
               + '<h2>🛠️ Dev Studio Roadmap</h2>'
             + '</div>'
             + '<div class="devt-head-r">'
-              + '<span id="devt-sync-pill" class="devt-sync-pill dim">💾 Local</span>'
+              + '<button type="button" id="devt-sync-pill" class="devt-sync-pill dim" data-devt="sync-now" title="Tap to Save &amp; Sync across all devices">💾 Local</button>'
               + '<button type="button" class="devt-x" data-devt="close" aria-label="Close">✕</button>'
             + '</div>'
           + '</div>'
@@ -535,9 +557,10 @@
           + '<div class="devt-list">' + rowsHtml + '</div>'
         + '</div>'
         + '<div class="devt-footer">'
-          + '<button type="button" class="devt-btn gold" data-devt="copy-md">📋 Copy Summary</button>'
-          + '<button type="button" class="devt-btn ghost" data-devt="export-json">⬇️ Export</button>'
-          + '<button type="button" class="devt-btn ghost" data-devt="import-json">⬆️ Import</button>'
+          + '<button type="button" class="devt-btn sync" data-devt="sync-now">☁️ Save &amp; Sync</button>'
+          + '<button type="button" class="devt-btn gold" data-devt="copy-md">📋 Copy</button>'
+          + '<button type="button" class="devt-btn ghost" data-devt="export-json" title="Export JSON">⬇️</button>'
+          + '<button type="button" class="devt-btn ghost" data-devt="import-json" title="Import JSON">⬆️</button>'
           + '<input id="devt-import-file" type="file" accept="application/json,.json" style="display:none">'
         + '</div>'
         + renderNoteDrawer(allRows)
@@ -594,6 +617,7 @@
       e.stopImmediatePropagation();
 
       if(act === "open-studio"){ open(); return; }
+      if(act === "sync-now"){ await pushToCloudNow(true); return; }
       if(act === "close"){ close(); return; }
       if(act === "clear-q"){ _query = ""; render(false); return; }
       if(act === "filter"){ _filter = btn.dataset.v || "all"; render(false); return; }
@@ -805,6 +829,8 @@
   const devTrackerApi = {
     open,
     close,
+    syncNow: (manual) => pushToCloudNow(Boolean(manual)),
+    pullNow: () => pullFromCloud(),
     isOpen: () => _open,
     stats(){
       const items = Object.values(_data.items || {});

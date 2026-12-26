@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Base OS — Lazy Game Module Loader (Phase 10 · v236)
+   CHIFCHAF Base OS — Lazy Game Module Loader (Phase 10 · v237)
    Dynamically imports /games/<id>.js on first launch, Quick Join, or Session
    Restore so heavy flagship engines cost zero parse/memory overhead at boot.
    Head-safe (never touches document.body on load).
@@ -115,10 +115,56 @@
     return p;
   }
 
-  async function open(idOrKind){
+  async function open(idOrKind, arg){
     const api = await load(idOrKind);
-    if(api && typeof api.open === "function") api.open();
+    if(api && typeof api.open === "function") api.open(arg);
     return api;
+  }
+
+  function hasActiveScreen(){
+    let active = false;
+    _loaded.forEach(api => {
+      if(active || !api) return;
+      try { if(typeof api.getScreen === "function" && api.getScreen()) active = true; } catch(_){}
+    });
+    return active;
+  }
+
+  function setActiveError(msg){
+    let did = false;
+    _loaded.forEach(api => {
+      if(did || !api) return;
+      try {
+        if(typeof api.getScreen === "function" && api.getScreen() && typeof api.setError === "function"){
+          api.setError(msg);
+          did = true;
+        }
+      } catch(_){}
+    });
+    return did;
+  }
+
+  function retrySyncErrors(){
+    let did = false;
+    _loaded.forEach(api => {
+      if(did || !api) return;
+      try { if(typeof api.retrySync === "function" && api.retrySync()) did = true; } catch(_){}
+    });
+    return did;
+  }
+
+  function extractTournamentResult(ctx, helpers){
+    let res = null;
+    _loaded.forEach(api => {
+      if(res || !api) return;
+      try {
+        if(typeof api.extractTournamentResult === "function"){
+          const r = api.extractTournamentResult(ctx, helpers);
+          if(r) res = r;
+        }
+      } catch(_){}
+    });
+    return res;
   }
 
   async function joinOnline(idOrKind, code, isHost){
@@ -176,7 +222,8 @@
         try {
           if(typeof api.getRoom === "function" && api.getRoom() === rCode){
             const scr = typeof api.getScreen === "function" ? api.getScreen() : "";
-            found = { gameName: api.title || api.id, inLobby: scr === "on-lobby" };
+            const gTitle = typeof api.getOnlineTitle === "function" ? api.getOnlineTitle() : (api.title || api.id);
+            found = { gameName: gTitle, inLobby: scr === "on-lobby" };
           }
         } catch(_){}
       });
@@ -185,6 +232,10 @@
     _loaded.forEach(api => {
       if(found || !api) return;
       try {
+        if(typeof api.getOfflineActivity === "function"){
+          const customAct = api.getOfflineActivity();
+          if(customAct){ found = customAct; return; }
+        }
         if(typeof api.getScreen === "function" && api.getScreen() === "off-play"){
           found = { status: "offline_game", gameName: api.title || api.id, room: "" };
         }
@@ -218,11 +269,16 @@
     return false;
   }
 
-  register("flip7",         { path: "./games/flip7.js?v=236",         kind: "f7",  title: "Flip 7" });
-  register("bombbusters",   { path: "./games/bombbusters.js?v=236",   kind: "bb",  title: "Bomb Busters" });
-  register("trapquest",     { path: "./games/trapquest.js?v=236",     kind: "trq", title: "Trap Quest" });
-  register("chiftrapsruns", { path: "./games/chiftrapsruns.js?v=236", kind: "ctr", title: "Chif Traps Runs" });
-  register("monopoly",      { path: "./games/monopoly.js?v=236",      kind: "mn",  title: "Chifopoly" });
+  register("flip7",         { path: "./games/flip7.js?v=237",         kind: "f7",  title: "Flip 7" });
+  register("bombbusters",   { path: "./games/bombbusters.js?v=237",   kind: "bb",  title: "Bomb Busters" });
+  register("trapquest",     { path: "./games/trapquest.js?v=237",     kind: "trq", title: "Trap Quest" });
+  register("chiftrapsruns", { path: "./games/chiftrapsruns.js?v=237", kind: "ctr", title: "Chif Traps Runs" });
+  register("monopoly",      { path: "./games/monopoly.js?v=237",      kind: "mn",  title: "Chifopoly" });
+  register("dixit",         { path: "./games/dixit.js?v=237",         kind: "dx",  title: "Dixit" });
+  register("pokemontcg",    { path: "./games/pokemontcg.js?v=237",    kind: "pk",  title: "Pokémon TCG" });
+  register("casino",        { path: "./games/casino.js?v=237",        kind: "cas", title: "Casino Royale" });
+  register("spyfall",       { path: "./games/spyfall.js?v=237",       kind: "sf",  title: "Spyfall" });
+  register("guesswho",      { path: "./games/guesswho.js?v=237",      kind: "gw",  title: "Guess Who?" });
 
   const loaderApi = {
     register,
@@ -233,6 +289,10 @@
     joinOnline,
     stop,
     stopAllLoaded,
+    hasActiveScreen,
+    setActiveError,
+    retrySyncErrors,
+    extractTournamentResult,
     renderActive,
     refreshHubs,
     detectActivity,
