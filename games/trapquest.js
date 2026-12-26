@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — trapquest (Phase 10 · v235)
+   CHIFCHAF Lazy Game Module — trapquest (Phase 10 · v236)
    Loaded on demand via CHIF.loader.load('trapquest')
    ============================================================================ */
 export function initGame(H){
@@ -18,7 +18,7 @@ export function initGame(H){
   } = H;
 
 // ============================================================================
-// v235: TRAP QUEST — 3D ISOMETRIC TACTICAL ARENA x ULTIMATE CHICKEN HORSE TRAPS
+// v236: TRAP QUEST — 3D ISOMETRIC TACTICAL ARENA x ULTIMATE CHICKEN HORSE TRAPS
 // ============================================================================
 const TRQ_GRID=9;
 const TRQ_DIRS=[

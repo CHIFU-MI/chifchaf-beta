@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — chiftrapsruns (Phase 10 · v235)
+   CHIFCHAF Lazy Game Module — chiftrapsruns (Phase 10 · v236)
    Loaded on demand via CHIF.loader.load('chiftrapsruns')
    ============================================================================ */
 export function initGame(H){
@@ -18,7 +18,7 @@ export function initGame(H){
   } = H;
 
 // ============================================================================
-// v235: CHIF TRAPS RUNS (PART 3) — 8 STAGES · 8 MASCOTS + HATS · CREATIVE MODE
+// v236: CHIF TRAPS RUNS (PART 3) — 8 STAGES · 8 MASCOTS + HATS · CREATIVE MODE
 // ============================================================================
 const CTR_W=1200,CTR_H=675,CTR_CELL=50;
 
@@ -252,7 +252,7 @@ let ctrRaf=0,ctrLastTs=0,ctrAcc=0;
 let ctrCanvasBound=null,ctrPadBound=null;
 let ctrKeys={};
 
-// --- DROP 1 (v235): FUNKY GROOVE SOUNDTRACK & CRISP CARTOON SFX ---
+// --- DROP 1 (v236): FUNKY GROOVE SOUNDTRACK & CRISP CARTOON SFX ---
 const CTR_AUDIO=(()=>{
   const KEY="chif_ctr_bgm_v1";
   let musicOff=false;
@@ -521,7 +521,7 @@ function ctrCreateMatch(players,opts){
 
 
 // ============================================================================
-// DROP 3 (v235): INTERACTIVE TREEHOUSE HUB LOBBY (SOLO · ONLINE · TV MODE)
+// DROP 3 (v236): INTERACTIVE TREEHOUSE HUB LOBBY (SOLO · ONLINE · TV MODE)
 // ============================================================================
 const CTR_TH_BLOCKS=[
   {x:20,y:585,w:1160,h:90,kind:"th_ground"},
@@ -3986,7 +3986,7 @@ function ctrRender(){
       +'<button type="button" class="chip" data-ctr="rules-open" style="padding:7px 10px;font-size:12.5px;white-space:nowrap;flex:none">? Rules</button>'
       +'<button type="button" class="chip" data-ctr="home" style="white-space:nowrap;flex:none">Home</button></div>'
       +'<div class="b-flow">'+(ctrErr?'<div class="idg-error">'+bgEsc(ctrErr)+'</div>':'')+body+'</div>'
-      +'<p class="idg-small" style="text-align:center;margin-top:14px">Board &amp; Arcade · Chif Traps Runs v235 · '+BUILD+'</p>'
+      +'<p class="idg-small" style="text-align:center;margin-top:14px">Board &amp; Arcade · Chif Traps Runs v236 · '+BUILD+'</p>'
       +(ctrRulesOpen?ctrRulesModalHtml():"")
   );
 }

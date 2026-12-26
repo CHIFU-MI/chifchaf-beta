@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Base OS — Lazy Game Module Loader (Phase 10 · v235)
+   CHIFCHAF Base OS — Lazy Game Module Loader (Phase 10 · v236)
    Dynamically imports /games/<id>.js on first launch, Quick Join, or Session
    Restore so heavy flagship engines cost zero parse/memory overhead at boot.
    Head-safe (never touches document.body on load).
@@ -218,11 +218,11 @@
     return false;
   }
 
-  register("flip7",         { path: "./games/flip7.js?v=235",         kind: "f7",  title: "Flip 7" });
-  register("bombbusters",   { path: "./games/bombbusters.js?v=235",   kind: "bb",  title: "Bomb Busters" });
-  register("trapquest",     { path: "./games/trapquest.js?v=235",     kind: "trq", title: "Trap Quest" });
-  register("chiftrapsruns", { path: "./games/chiftrapsruns.js?v=235", kind: "ctr", title: "Chif Traps Runs" });
-  register("monopoly",      { path: "./games/monopoly.js?v=235",      kind: "mn",  title: "Chifopoly" });
+  register("flip7",         { path: "./games/flip7.js?v=236",         kind: "f7",  title: "Flip 7" });
+  register("bombbusters",   { path: "./games/bombbusters.js?v=236",   kind: "bb",  title: "Bomb Busters" });
+  register("trapquest",     { path: "./games/trapquest.js?v=236",     kind: "trq", title: "Trap Quest" });
+  register("chiftrapsruns", { path: "./games/chiftrapsruns.js?v=236", kind: "ctr", title: "Chif Traps Runs" });
+  register("monopoly",      { path: "./games/monopoly.js?v=236",      kind: "mn",  title: "Chifopoly" });
 
   const loaderApi = {
     register,

@@ -3,8 +3,13 @@
     ".read": false,
     ".write": false,
     "appConfig": {
-      ".read": true,
-      ".write": "auth != null && auth.uid === 'wjF2QhAgneWqiV2bBT0X2Ydtg3p1'"
+      ".write": "auth != null && auth.uid === 'wjF2QhAgneWqiV2bBT0X2Ydtg3p1'",
+      "ui": {
+        ".read": true
+      },
+      "devTracker": {
+        ".read": "auth != null && auth.uid === 'wjF2QhAgneWqiV2bBT0X2Ydtg3p1'"
+      }
     },
     "bingoLibrary": {
       "$uid": {

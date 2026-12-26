@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — monopoly (Phase 10 · v235)
+   CHIFCHAF Lazy Game Module — monopoly (Phase 10 · v236)
    Loaded on demand via CHIF.loader.load('monopoly')
    ============================================================================ */
 export function initGame(H){
@@ -18,7 +18,7 @@ export function initGame(H){
   } = H;
 
 // ============================================================================
-// v235: CHIFOPOLY (PART 1) — LUXURY TV BOARD + CINEMATIC PHONE CONTROLLERS
+// v236: CHIFOPOLY (PART 1) — LUXURY TV BOARD + CINEMATIC PHONE CONTROLLERS
 // ============================================================================
 const MN_TOKENS=[
   {id:"hat",name:"Top Hat",ico:"🎩",col:"#38bdf8"},
