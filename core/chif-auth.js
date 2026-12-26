@@ -268,7 +268,7 @@
         + '<div class="row"><h2>🔒 Protected Special ID</h2><span style="flex:1"></span><button type="button" class="chip" data-chifauth="pw-close">Cancel</button></div>'
         + '<p class="idg-small" style="margin:6px 0 10px"><b>@' + esc(p.targetId) + '</b> is protected. Verify it’s you to restore your packs, coins &amp; friends.</p>'
         + (!gOnly
-          ? '<label class="idg-field">Password for @' + esc(p.targetId) + '<input id="chif-unlock-pw" type="password" autocomplete="current-password" placeholder="Enter your ID password"></label>'
+          ? '<label class="idg-field">Password for @' + esc(p.targetId) + '<input id="chif-unlock-pw" type="password" autocomplete="current-password" value="' + esc(p.pwDraft || "") + '" placeholder="Enter your ID password" ' + (p.busy ? 'disabled' : '') + '></label>'
             + '<button type="button" class="btn" style="margin-top:8px" data-chifauth="do-unlock-pw" ' + (p.busy ? 'disabled' : '') + '>' + (p.busy ? 'Verifying…' : '🔓 Unlock &amp; Sign In') + '</button>'
           : '')
         + (gOn && (gOnly || p.authMethod !== "password")
@@ -280,7 +280,7 @@
   }
 
   function openPasswordPrompt(targetId, authMethod, onVerified){
-    _pwPrompt = { targetId: normId(targetId), authMethod: authMethod || "password", onVerified, err: "", busy: false };
+    _pwPrompt = { targetId: normId(targetId), authMethod: authMethod || "password", onVerified, err: "", busy: false, pwDraft: "" };
     renderPwPrompt();
   }
 
@@ -330,7 +330,8 @@
     }
 
     if(act === "do-unlock-pw" && _pwPrompt){
-      const pw = document.getElementById("chif-unlock-pw")?.value || "";
+      const pw = document.getElementById("chif-unlock-pw")?.value || _pwPrompt.pwDraft || "";
+      _pwPrompt.pwDraft = pw;
       if(!pw){ _pwPrompt.err = "Please enter your password."; renderPwPrompt(); return; }
       _pwPrompt.busy = true; _pwPrompt.err = ""; renderPwPrompt();
       try {
@@ -373,6 +374,9 @@
       document.querySelector('[data-chifauth="do-unlock-pw"]')?.click();
     } else if(id === "chif-sec-pw2"){
       document.querySelector('[data-chifauth="do-sec-pw"]')?.click();
+    } else if(id === "ob-ex-id" || id === "ob-ex-pw"){
+      e.preventDefault();
+      document.querySelector('[data-chifob="submit-ex"]')?.click();
     }
   });
 
