@@ -17,12 +17,11 @@ export function initGame(H){
     chifSaveLocalAcct, chifSaveLocalClaims, chifSetGameOrient, chifShowFamilyBlockedToast,
     chifSmartDirectJoin, chifStatsTrackRoom, chifUidJitterMs, clearSession, doStopAll,
     ek2TriggerFx, ekShuf, ekStopAll, ekUid, fsButtonsHtml, fsExit, getProfile, indStopAll,
-    jhStopAll, profileFieldHtml, qgAwardLocalQuickGame, queueDraw, renderToApp,
+    profileFieldHtml, qgAwardLocalQuickGame, queueDraw, renderToApp,
     rkAutoRecordNamedWinner, rkOpenModal, rkRowsFor, saveSession, stopPresence, trackPresence,
     tvGroupSeats, tvLiveToggleBtnHtml, tvLobbyControlsHtml, tvPartyApplyClasses,
     tvPartyClearClasses, tvPartyCtrlBarHtml, tvPartyLobbyCardHtml, tvPartyLobbyRowHtml,
-    tvPartySlotCardHtml, tvPartyTopbarHtml, tvResolveSides
-  } = H;
+    tvPartySlotCardHtml, tvPartyTopbarHtml, tvResolveSides} = H;
 
 // ============================================================================
 // JOKING HAZARD — 3-PANEL COMIC STRIP PARTY GAME (OFFLINE, SOLO BOTS & ONLINE)

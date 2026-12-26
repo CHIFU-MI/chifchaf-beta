@@ -279,11 +279,11 @@
   register("casino",        { path: "./games/casino.js?v=238",        kind: "cas", title: "Casino Royale" });
   register("spyfall",       { path: "./games/spyfall.js?v=238",       kind: "sf",  title: "Spyfall" });
   register("guesswho",      { path: "./games/guesswho.js?v=238",      kind: "gw",  title: "Guess Who?" });
-  register("cah",           { path: "./games/cah.js?v=238",           kind: "cah", title: "Cards Against Humanity" });
-  register("imnotdrunk",    { path: "./games/imnotdrunk.js?v=238",    kind: "ind", title: "I’m NOT Drunk" });
+  register("cah",           { path: "./games/cah.js?v=238b",           kind: "cah", title: "Cards Against Humanity" });
+  register("imnotdrunk",    { path: "./games/imnotdrunk.js?v=238b",    kind: "ind", title: "I’m NOT Drunk" });
   register("mafia",         { path: "./games/mafia.js?v=238",         kind: "maf", title: "Mafia" });
-  register("explodingkittens",{ path: "./games/explodingkittens.js?v=238", kind: "ek", title: "Exploding Kittens" });
-  register("jokinghazard",  { path: "./games/jokinghazard.js?v=238",  kind: "jh",  title: "Joking Hazard" });
+  register("explodingkittens",{ path: "./games/explodingkittens.js?v=238b", kind: "ek", title: "Exploding Kittens" });
+  register("jokinghazard",  { path: "./games/jokinghazard.js?v=238b",  kind: "jh",  title: "Joking Hazard" });
   register("hotseat",       { path: "./games/hotseat.js?v=238",       kind: "hs",  title: "Hot Seat" });
   register("detectiveclub", { path: "./games/detectiveclub.js?v=238", kind: "dc",  title: "Detective Club" });
 

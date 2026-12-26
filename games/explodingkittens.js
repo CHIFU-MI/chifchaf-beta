@@ -16,13 +16,12 @@ export function initGame(H){
     chifQrLobbyCardHtml, chifRewardFromMafia, chifRewardFromScoreMap, chifRewardFromScores,
     chifSaveLocalAcct, chifSaveLocalClaims, chifSetGameOrient, chifShowFamilyBlockedToast,
     chifSmartDirectJoin, chifStatsTrackRoom, chifUidJitterMs, clearSession, doStopAll,
-    ek2TriggerFx, ekShuf, ekStopAll, ekUid, fsButtonsHtml, fsExit, getProfile, indStopAll,
+    ek2TriggerFx, ekShuf, ekUid, fsButtonsHtml, fsExit, getProfile, indStopAll,
     jhStopAll, profileFieldHtml, qgAwardLocalQuickGame, queueDraw, renderToApp,
     rkAutoRecordNamedWinner, rkOpenModal, rkRowsFor, saveSession, stopPresence, trackPresence,
     tvGroupSeats, tvLiveToggleBtnHtml, tvLobbyControlsHtml, tvPartyApplyClasses,
     tvPartyClearClasses, tvPartyCtrlBarHtml, tvPartyLobbyCardHtml, tvPartyLobbyRowHtml,
-    tvPartySlotCardHtml, tvPartyTopbarHtml, tvResolveSides
-  } = H;
+    tvPartySlotCardHtml, tvPartyTopbarHtml, tvResolveSides} = H;
 
 // ============================================================================
 // EXPLODING KITTENS — FULL ORIGINAL + PARTY EXPANSION (AI · PASS · ONLINE)

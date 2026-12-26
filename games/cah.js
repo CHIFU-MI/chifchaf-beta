@@ -7,7 +7,7 @@ export function initGame(H){
   const {
     db, ref, get, set, update, remove, onValue, BUILD, app, esc,
     CHIF_AVATARS, UNO_AV_COLORS, admGetVisibleSectionItems, admRenderHubButtonsHtml, admRenderModal,
-    bgClearAnim, bgEsc, bgRecordWin, bgStopAi, cahStopAll, catShowToast,
+    bgClearAnim, bgEsc, bgRecordWin, bgStopAi, catShowToast,
     cgFlushFlights, cgHideRemoteDragDom, cgQueueFlight, cgStop, cgSyncRemoteDragDom,
     chifAcctAddCoins, chifAcctPersist, chifActivePlayersMap, chifApplyGameModeClasses,
     chifAvatarDataUrl, chifAwardMatchCoins, chifCoinSvg, chifFailoverRun, chifGetEcon,
@@ -21,8 +21,7 @@ export function initGame(H){
     rkAutoRecordNamedWinner, rkOpenModal, rkRowsFor, saveSession, stopPresence, trackPresence,
     tvGroupSeats, tvLiveToggleBtnHtml, tvLobbyControlsHtml, tvPartyApplyClasses,
     tvPartyClearClasses, tvPartyCtrlBarHtml, tvPartyLobbyCardHtml, tvPartyLobbyRowHtml,
-    tvPartySlotCardHtml, tvPartyTopbarHtml, tvResolveSides
-  } = H;
+    tvPartySlotCardHtml, tvPartyTopbarHtml, tvResolveSides} = H;
 
 // ============================================================================
 // CARD TABLE: CARDS AGAINST HUMANITY (ONLINE MULTIPLAYER · 3–10 PLAYERS) v89

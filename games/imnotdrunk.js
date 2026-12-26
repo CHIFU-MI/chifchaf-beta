@@ -16,13 +16,11 @@ export function initGame(H){
     chifQrLobbyCardHtml, chifRewardFromMafia, chifRewardFromScoreMap, chifRewardFromScores,
     chifSaveLocalAcct, chifSaveLocalClaims, chifSetGameOrient, chifShowFamilyBlockedToast,
     chifSmartDirectJoin, chifStatsTrackRoom, chifUidJitterMs, clearSession, doStopAll,
-    ek2TriggerFx, ekShuf, ekStopAll, ekUid, fsButtonsHtml, fsExit, getProfile, indStopAll,
-    jhStopAll, profileFieldHtml, qgAwardLocalQuickGame, queueDraw, renderToApp,
+    ek2TriggerFx, ekShuf, ekStopAll, ekUid, fsButtonsHtml, fsExit, getProfile, jhStopAll, profileFieldHtml, qgAwardLocalQuickGame, queueDraw, renderToApp,
     rkAutoRecordNamedWinner, rkOpenModal, rkRowsFor, saveSession, stopPresence, trackPresence,
     tvGroupSeats, tvLiveToggleBtnHtml, tvLobbyControlsHtml, tvPartyApplyClasses,
     tvPartyClearClasses, tvPartyCtrlBarHtml, tvPartyLobbyCardHtml, tvPartyLobbyRowHtml,
-    tvPartySlotCardHtml, tvPartyTopbarHtml, tvResolveSides
-  } = H;
+    tvPartySlotCardHtml, tvPartyTopbarHtml, tvResolveSides} = H;
 
 // ============================================================================
 // CARD TABLE: "I'M NOT DRUNK" — PARTY CARD GAME (OFFLINE & ONLINE · 2–12P) v90
