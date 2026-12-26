@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — jokinghazard (Phase 12 · v238)
+   CHIFCHAF Lazy Game Module — jokinghazard (Phase 12 · v239)
    Loaded on demand via CHIF.loader.load('jokinghazard')
    ============================================================================ */
 export function initGame(H){
@@ -1319,7 +1319,7 @@ function jhMount(body,title="🤣 Joking Hazard",allowFs=false){
     +(jhGalleryOpen?jhGalleryModalHtml(history,customCards):"")
     +(jhMakerOpen?jhMakerModalHtml():"")
     +jhZoomModalHtml()
-    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#4ade80">v238</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#4ade80">v239</b> · '+BUILD+'</p>'
   );
 }
 

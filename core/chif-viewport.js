@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Base OS — Unified Viewport, TV, Zoom Lock & PC Swipe (Phase 6 · v238)
+   CHIFCHAF Base OS — Unified Viewport, TV, Zoom Lock & PC Swipe (Phase 6 · v239)
    Merges all 4 fullscreen/TV/orientation layers + iOS pinch-zoom lockout +
    universal desktop mouse drag-to-scroll & wheel horizontal scrolling.
    Exposes:

@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Base OS — Lazy Game Module Loader (Phase 10 · v238)
+   CHIFCHAF Base OS — Lazy Game Module Loader (Phase 10 · v239)
    Dynamically imports /games/<id>.js on first launch, Quick Join, or Session
    Restore so heavy flagship engines cost zero parse/memory overhead at boot.
    Head-safe (never touches document.body on load).
@@ -64,7 +64,14 @@
       title: String(spec.title || key)
     };
     _specs.set(key, entry);
+    _specs.set(key.toLowerCase(), entry);
     if(entry.kind) _byKind.set(entry.kind, key);
+    if(Array.isArray(spec.aliases)){
+      spec.aliases.forEach(al => {
+        const a = String(al || "").trim();
+        if(a){ _byKind.set(a, key); _byKind.set(a.toLowerCase(), key); }
+      });
+    }
     return true;
   }
 
@@ -269,23 +276,32 @@
     return false;
   }
 
-  register("flip7",         { path: "./games/flip7.js?v=238",         kind: "f7",  title: "Flip 7" });
-  register("bombbusters",   { path: "./games/bombbusters.js?v=238",   kind: "bb",  title: "Bomb Busters" });
-  register("trapquest",     { path: "./games/trapquest.js?v=238",     kind: "trq", title: "Trap Quest" });
-  register("chiftrapsruns", { path: "./games/chiftrapsruns.js?v=238", kind: "ctr", title: "Chif Traps Runs" });
-  register("monopoly",      { path: "./games/monopoly.js?v=238",      kind: "mn",  title: "Chifopoly" });
-  register("dixit",         { path: "./games/dixit.js?v=238",         kind: "dx",  title: "Dixit" });
-  register("pokemontcg",    { path: "./games/pokemontcg.js?v=238",    kind: "pk",  title: "Pokémon TCG" });
-  register("casino",        { path: "./games/casino.js?v=238",        kind: "cas", title: "Casino Royale" });
-  register("spyfall",       { path: "./games/spyfall.js?v=238",       kind: "sf",  title: "Spyfall" });
-  register("guesswho",      { path: "./games/guesswho.js?v=238",      kind: "gw",  title: "Guess Who?" });
-  register("cah",           { path: "./games/cah.js?v=238b",           kind: "cah", title: "Cards Against Humanity" });
-  register("imnotdrunk",    { path: "./games/imnotdrunk.js?v=238b",    kind: "ind", title: "I’m NOT Drunk" });
-  register("mafia",         { path: "./games/mafia.js?v=238",         kind: "maf", title: "Mafia" });
-  register("explodingkittens",{ path: "./games/explodingkittens.js?v=238b", kind: "ek", title: "Exploding Kittens" });
-  register("jokinghazard",  { path: "./games/jokinghazard.js?v=238b",  kind: "jh",  title: "Joking Hazard" });
-  register("hotseat",       { path: "./games/hotseat.js?v=238",       kind: "hs",  title: "Hot Seat" });
-  register("detectiveclub", { path: "./games/detectiveclub.js?v=238", kind: "dc",  title: "Detective Club" });
+  register("flip7",         { path: "./games/flip7.js?v=239",         kind: "f7",  title: "Flip 7" });
+  register("bombbusters",   { path: "./games/bombbusters.js?v=239",   kind: "bb",  title: "Bomb Busters" });
+  register("trapquest",     { path: "./games/trapquest.js?v=239",     kind: "trq", title: "Trap Quest" });
+  register("chiftrapsruns", { path: "./games/chiftrapsruns.js?v=239", kind: "ctr", title: "Chif Traps Runs" });
+  register("monopoly",      { path: "./games/monopoly.js?v=239",      kind: "mn",  title: "Chifopoly" });
+  register("dixit",         { path: "./games/dixit.js?v=239",         kind: "dx",  title: "Dixit" });
+  register("pokemontcg",    { path: "./games/pokemontcg.js?v=239",    kind: "pk",  title: "Pokémon TCG" });
+  register("casino",        { path: "./games/casino.js?v=239",        kind: "cas", title: "Casino Royale" });
+  register("spyfall",       { path: "./games/spyfall.js?v=239",       kind: "sf",  title: "Spyfall" });
+  register("guesswho",      { path: "./games/guesswho.js?v=239",      kind: "gw",  title: "Guess Who?" });
+  register("cah",           { path: "./games/cah.js?v=239",           kind: "cah", title: "Cards Against Humanity" });
+  register("imnotdrunk",    { path: "./games/imnotdrunk.js?v=239",    kind: "ind", title: "I’m NOT Drunk" });
+  register("mafia",         { path: "./games/mafia.js?v=239",         kind: "maf", title: "Mafia" });
+  register("explodingkittens",{ path: "./games/explodingkittens.js?v=239", kind: "ek", title: "Exploding Kittens" });
+  register("jokinghazard",  { path: "./games/jokinghazard.js?v=239",  kind: "jh",  title: "Joking Hazard" });
+  register("hotseat",       { path: "./games/hotseat.js?v=239",       kind: "hs",  title: "Hot Seat" });
+  register("detectiveclub", { path: "./games/detectiveclub.js?v=239", kind: "dc",  title: "Detective Club" });
+  register("truthOrDare",   { path: "./games/truthordare.js?v=239",   kind: "tod", title: "Truth or Dare", aliases: ["truthordare", "todOnline"] });
+  register("wouldYouRather",{ path: "./games/wouldyourather.js?v=239",kind: "wyr", title: "Would You Rather", aliases: ["wouldyourather", "wyrOnline"] });
+  register("drunkopoly",    { path: "./games/drunkopoly.js?v=239",    kind: "do",  title: "Drunk-Opoly" });
+  register("guessing",      { path: "./games/guessing.js?v=239",      kind: "gg",  title: "World Guessing" });
+  register("whoami",        { path: "./games/whoami.js?v=239",        kind: "wai", title: "Who Am I?" });
+  register("huescues",      { path: "./games/huescues.js?v=239",      kind: "hc",  title: "Hues & Cues" });
+  register("liarsdice",     { path: "./games/liarsdice.js?v=239",     kind: "ld",  title: "Liar’s Dice" });
+  register("taboo",         { path: "./games/taboo.js?v=239",         kind: "tb",  title: "Taboo" });
+  register("codenames",     { path: "./games/codenames.js?v=239",     kind: "cn",  title: "Codenames" });
 
   const loaderApi = {
     register,
@@ -308,7 +324,7 @@
     onOrientChange,
     stats(){
       return {
-        registered: Array.from(_specs.keys()),
+        registered: Array.from(new Set(Array.from(_specs.values()).map(s => s.id))),
         loaded: Array.from(_loaded.keys()),
         pending: Array.from(_pending.keys())
       };

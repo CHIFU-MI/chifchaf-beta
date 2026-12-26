@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Base OS — Unified Online & TV Room Kernel (Phase 8 · v238)
+   CHIFCHAF Base OS — Unified Online & TV Room Kernel (Phase 8 · v239)
    Centralizes Firebase room allocation, session persistence, iOS-safe room
    presence, host failover timers, canonical player caps, and TV device state.
    Exposes:
