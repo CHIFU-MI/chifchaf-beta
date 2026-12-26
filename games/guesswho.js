@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — guesswho (Phase 11 · v237)
+   CHIFCHAF Lazy Game Module — guesswho (Phase 11 · v238)
    Loaded on demand via CHIF.loader.load('guesswho')
    ============================================================================ */
 export function initGame(H){

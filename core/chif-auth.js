@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Base OS — 3-Tier Auth & Security Kernel (Phase 3 · v237)
+   CHIFCHAF Base OS — 3-Tier Auth & Security Kernel (Phase 3 · v238)
    1) Quick Special ID (default, zero friction, optional security reminder)
    2) Optional Special ID Password Lock (Firebase Email/Password — 0 passwords in RTDB)
    3) Optional Google/Gmail Sign-In (Admin-toggled, OFF by default)

@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Base OS — Glassy Dialog & Confirm Engine (Phase 4.5A · v237)
+   CHIFCHAF Base OS — Glassy Dialog & Confirm Engine (Phase 4.5A · v238)
    Replaces ugly browser confirm()/alert() with smooth centered dark-glass modals
    Exposes:
      - CHIF.ui.confirm(message, opts?) -> Promise<boolean>

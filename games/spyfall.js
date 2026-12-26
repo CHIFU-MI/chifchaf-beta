@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — spyfall (Phase 11 · v237)
+   CHIFCHAF Lazy Game Module — spyfall (Phase 11 · v238)
    Loaded on demand via CHIF.loader.load('spyfall')
    ============================================================================ */
 export function initGame(H){
@@ -378,7 +378,7 @@ function sfMount(body,extraModal=""){
     +(sfTacOpen?sfTacModalHtml():"")
     +extraModal
     +(sfErr?'<div class="idg-error">'+bgEsc(sfErr)+'</div>':'')
-    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#4ade80">v237</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#4ade80">v238</b> · '+BUILD+'</p>'
   );
 }
 
