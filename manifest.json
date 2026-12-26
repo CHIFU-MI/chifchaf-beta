@@ -1,0 +1,37 @@
+{
+  "name": "CHIFCHAF",
+  "short_name": "CHIFCHAF",
+  "description": "CHIFCHAF \u2014 Party, Card, Board & Social Games Studio",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#16122e",
+  "theme_color": "#16122e",
+  "icons": [
+    {
+      "src": "icon-192.png?v=222",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png?v=222",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon-512.png?v=222",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png?v=222",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
