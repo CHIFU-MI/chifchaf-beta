@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Base OS — Unified Online & TV Room Kernel (Phase 8 · v233a)
+   CHIFCHAF Base OS — Unified Online & TV Room Kernel (Phase 8 · v234)
    Centralizes Firebase room allocation, session persistence, iOS-safe room
    presence, host failover timers, canonical player caps, and TV device state.
    Exposes:
@@ -91,9 +91,13 @@
       }));
     } catch(_){}
     try { global.CHIF?.state?.set?.({ room: c }); } catch(_){}
-    try { _ctx?.hooks?.pushPresence?.(); } catch(_){}
-    try { if(c && global.ChifGlobalChat) global.ChifGlobalChat.attach(c, game); } catch(_){}
-    try { global.CHIF?.events?.emit?.("net:session", { game, room: c, host: Boolean(isHost) }); } catch(_){}
+    if(global.CHIF?.services?.stats?.().initialized){
+      try { global.CHIF?.events?.emit?.("net:session", { game, room: c, host: Boolean(isHost) }); } catch(_){}
+    } else {
+      try { _ctx?.hooks?.pushPresence?.(); } catch(_){}
+      try { if(c && global.ChifGlobalChat) global.ChifGlobalChat.attach(c, game); } catch(_){}
+      try { global.CHIF?.events?.emit?.("net:session", { game, room: c, host: Boolean(isHost) }); } catch(_){}
+    }
   }
 
   function loadSession(){
@@ -108,9 +112,13 @@
     _activeRoom = "";
     try { localStorage.removeItem(SESSION_KEY); } catch(_){}
     try { global.CHIF?.state?.set?.({ room: "" }); } catch(_){}
-    try { _ctx?.hooks?.pushPresence?.(); } catch(_){}
-    try { if(global.ChifGlobalChat) global.ChifGlobalChat.detach(); } catch(_){}
-    try { global.CHIF?.events?.emit?.("net:session-clear", {}); } catch(_){}
+    if(global.CHIF?.services?.stats?.().initialized){
+      try { global.CHIF?.events?.emit?.("net:session-clear", {}); } catch(_){}
+    } else {
+      try { _ctx?.hooks?.pushPresence?.(); } catch(_){}
+      try { if(global.ChifGlobalChat) global.ChifGlobalChat.detach(); } catch(_){}
+      try { global.CHIF?.events?.emit?.("net:session-clear", {}); } catch(_){}
+    }
   }
 
   // --- Presence & Active Players ---
