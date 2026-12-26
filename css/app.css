@@ -22315,7 +22315,7 @@ body.gm-on.gm-land .bb-btn{padding:8px 12px;font-size:12.5px;width:100%;min-widt
 
 
 /* ============================================================================
-   v226: TRAP QUEST — 3D ISOMETRIC TACTICAL ARENA x PARTY BOX TRAPS
+   v227: TRAP QUEST — 3D ISOMETRIC TACTICAL ARENA x PARTY BOX TRAPS
    ============================================================================ */
 .m-trq{background:linear-gradient(135deg,#2e6b34 0%,#15803d 48%,#713f12 100%)!important;border-color:#fde04788!important;color:#fff!important}
 .trq-hero{display:flex;align-items:center;gap:14px;padding:14px;border-radius:20px;background:linear-gradient(135deg,#183a24 0%,#1e293b 62%,#451a03 100%);border:1.5px solid rgba(250,204,21,.45);box-shadow:0 12px 30px rgba(0,0,0,.35);margin-bottom:12px}
@@ -22411,7 +22411,7 @@ body.gm-on.gm-land .bb-btn{padding:8px 12px;font-size:12.5px;width:100%;min-widt
 
 
 /* ============================================================================
-   v226: CHIF TRAPS RUNS (PART 3) — 8 STAGES · 8 MASCOTS + HATS · CREATIVE MODE
+   v227: CHIF TRAPS RUNS (PART 3) — 8 STAGES · 8 MASCOTS + HATS · CREATIVE MODE
    ============================================================================ */
 .m-ctr{background:linear-gradient(135deg,#0284c7 0%,#15803d 52%,#ea580c 100%)!important;border-color:#fde04799!important;color:#fff!important}
 .ctr-hero{display:flex;align-items:center;gap:14px;padding:14px;border-radius:20px;background:linear-gradient(135deg,#0c4a6e 0%,#14532d 55%,#7c2d12 100%);border:2px solid rgba(253,224,71,.58);box-shadow:0 12px 30px rgba(0,0,0,.38);margin-bottom:12px}
@@ -22600,7 +22600,7 @@ body.gm-on.gm-port .ctr-gamepad-shell .ctr-diamond{width:min(45vw,182px);height:
 .ctr-rank-bar small{display:block;font-size:11.5px;color:#cbd5e1}
 
 
-/* v226 Drop 1: Strict iOS Touch Selection Lockout + UCH Parchment Grading Sheet */
+/* v227 Drop 1: Strict iOS Touch Selection Lockout + UCH Parchment Grading Sheet */
 .ctr-stage,.ctr-stage *,.ctr-gamepad-shell,.ctr-gamepad-shell *{
   -webkit-touch-callout:none!important;
   -webkit-user-select:none!important;
@@ -22660,7 +22660,7 @@ body.gm-on.gm-port .ctr-gamepad-shell .ctr-diamond{width:min(45vw,182px);height:
 .ctr-grade-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px;flex-wrap:wrap}
 
 
-/* v226 Drop 2: Creative Category Tabs + Jetpack/Slow-Mo Badges */
+/* v227 Drop 2: Creative Category Tabs + Jetpack/Slow-Mo Badges */
 .ctr-wcat-row{position:absolute;left:50%;transform:translateX(-50%);top:max(50px,calc(env(safe-area-inset-top) + 46px));display:flex;gap:4px;z-index:27;pointer-events:auto;max-width:calc(100vw - 24px);overflow-x:auto;scrollbar-width:none}
 .ctr-wcat-row::-webkit-scrollbar{display:none}
 .ctr-wcat{padding:3px 9px;border-radius:999px;background:rgba(15,23,42,.88);border:1.5px solid rgba(148,163,184,.4);color:#cbd5e1;font-size:10.5px;font-weight:900;cursor:pointer;white-space:nowrap}
@@ -22668,7 +22668,7 @@ body.gm-on.gm-port .ctr-gamepad-shell .ctr-diamond{width:min(45vw,182px);height:
 .ctr-wheel.with-cats{top:max(80px,calc(env(safe-area-inset-top) + 76px))}
 
 
-/* v226 Drop 3: Interactive Treehouse Hub Lobby HUD & Quick Rules Drawer */
+/* v227 Drop 3: Interactive Treehouse Hub Lobby HUD & Quick Rules Drawer */
 .ctr-th-bar{display:inline-flex;align-items:center;gap:6px;pointer-events:auto;flex-wrap:nowrap}
 .ctr-th-btn{padding:6px 12px;border-radius:999px;border:2px solid #fef08a;background:linear-gradient(180deg,#22c55e,#15803d);color:#fff;font-size:12px;font-weight:950;cursor:pointer;white-space:nowrap;box-shadow:0 4px 12px rgba(0,0,0,.45)}
 .ctr-th-btn.wood{background:linear-gradient(180deg,#b45309,#78350f);border-color:#fde047;color:#fef3c7}
@@ -22688,7 +22688,7 @@ body.gm-on.gm-port .ctr-gamepad-shell .ctr-diamond{width:min(45vw,182px);height:
 .ctr-drawer-box{width:min(540px,100%);max-height:88dvh;overflow-y:auto;padding:16px;border-radius:22px;background:linear-gradient(180deg,#1e293b 0%,#0f172a 100%);border:2.5px solid #facc15;box-shadow:0 20px 52px rgba(0,0,0,.72);color:#f8fafc}
 
 
-/* v226: Landscape Grading Fit + Anti-Zoom Touch Lock */
+/* v227: Landscape Grading Fit + Anti-Zoom Touch Lock */
 html,body{touch-action:manipulation}
 .ctr-grade-box.parchment{padding:12px 15px!important;max-height:92dvh!important}
 .ctr-grade-box.parchment .ctr-grade-head{margin-bottom:6px!important}
@@ -22702,7 +22702,7 @@ html,body{touch-action:manipulation}
 .ctr-grade-foot{margin-top:6px!important}
 
 
-/* v226: Hard iOS Zero-Zoom Lock + Console Pro-Controller Party Box Deck */
+/* v227: Hard iOS Zero-Zoom Lock + Console Pro-Controller Party Box Deck */
 html.ctr-live-html,body.ctr-live,body.ctr-live #app{
   touch-action:none!important;
   overscroll-behavior:none!important;
@@ -22748,7 +22748,7 @@ body.gm-on.gm-port .ctr-gp-wing{border-radius:22px}
 #ctr-hud-slot,#ctr-wheel-slot,#ctr-ov-slot{display:contents}
 
 
-/* v226: Fix Top Buttons in Landscape + Compact UCH Mobile Controls + Modal Stacking */
+/* v227: Fix Top Buttons in Landscape + Compact UCH Mobile Controls + Modal Stacking */
 .ctr-hud-top{z-index:45!important}
 .ctr-hud-top button,.ctr-bgm-btn,.ctr-skip-btn,.ctr-th-btn,.ctr-sb-btn,.gm-fab-btn{
   touch-action:manipulation!important;
@@ -22802,7 +22802,7 @@ body.gm-on.gm-port .ctr-gp-wing{border-radius:22px}
 
 
 /* ============================================================================
-   v226: CHIFOPOLY (PART 1) — LUXURY TV BOARD + CINEMATIC PHONE CONTROLLERS
+   v227: CHIFOPOLY (PART 1) — LUXURY TV BOARD + CINEMATIC PHONE CONTROLLERS
    ============================================================================ */
 .m-mn{background:linear-gradient(135deg,#15803d 0%,#dc2626 58%,#7c2d12 100%)!important;border-color:#fde04799!important;color:#fff!important}
 .mn-hero{display:flex;align-items:center;gap:14px;padding:14px;border-radius:20px;background:linear-gradient(135deg,#14532d 0%,#1e293b 52%,#7f1d1d 100%);border:2px solid rgba(253,224,71,.62);box-shadow:0 12px 30px rgba(0,0,0,.42);margin-bottom:12px}
@@ -22962,7 +22962,7 @@ body.gm-on.gm-port .mn-action-drawer{top:auto;right:8px;bottom:8px;width:50vw;ma
 
 
 /* ============================================================================
-   v226: CHIFOPOLY PART 2 — EVEN-BUILD, MORTGAGES, LIVE AUCTIONS & TRADE DESK
+   v227: CHIFOPOLY PART 2 — EVEN-BUILD, MORTGAGES, LIVE AUCTIONS & TRADE DESK
    ============================================================================ */
 .mn-deed{position:relative}
 .mn-deed.mortgaged{opacity:.88;filter:saturate(.55)}
@@ -23013,7 +23013,7 @@ body.gm-on.gm-port .mn-action-drawer{top:auto;right:8px;bottom:8px;width:50vw;ma
 
 
 /* ============================================================================
-   v226: CHIFOPOLY PART 3 — MOCKUP-GRADE LUXURY CONTROLLER + FOLEY + HOUSE RULES
+   v227: CHIFOPOLY PART 3 — MOCKUP-GRADE LUXURY CONTROLLER + FOLEY + HOUSE RULES
    ============================================================================ */
 .mn-wallet{
   width:clamp(132px,20.5vw,176px)!important;
@@ -23118,7 +23118,7 @@ body.gm-on.gm-port .mn-action-drawer{top:auto;right:8px;bottom:8px;width:50vw;ma
 
 
 /* ============================================================================
-   v226: CHIFOPOLY PART 4 — WEALTH GRAPH, TURN TIMER, INSPECTOR & RANK BOARD
+   v227: CHIFOPOLY PART 4 — WEALTH GRAPH, TURN TIMER, INSPECTOR & RANK BOARD
    ============================================================================ */
 .mn-rank-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 14px;border-radius:16px;margin-bottom:10px;background:linear-gradient(135deg,rgba(20,83,45,.55),rgba(15,23,42,.95));border:1.5px solid rgba(250,204,21,.55);color:#f8fafc}
 .mn-rank-bar b{display:block;font-size:13.5px;color:#fef08a}
@@ -23148,7 +23148,7 @@ body.gm-on.gm-port .mn-action-drawer{top:auto;right:8px;bottom:8px;width:50vw;ma
 .mn-peek-hint{position:absolute;bottom:max(12px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);padding:4px 12px;border-radius:999px;background:rgba(15,23,42,.88);border:1.5px solid rgba(125,211,252,.55);color:#bae6fd;font-size:11px;font-weight:900;pointer-events:none;z-index:28;white-space:nowrap}
 
 
-/* v226: Flip 7 Restart/Bust/Shield-Break Cinema & TV Controller Polish */
+/* v227: Flip 7 Restart/Bust/Shield-Break Cinema & TV Controller Polish */
 body.gm-on #app .f7-cinema-layer{position:absolute!important}
 .f7-cinema-layer.t-shield-break .f7-cinema-vignette{
   background:radial-gradient(circle at 50% 50%,transparent 34%,rgba(245,158,11,.52) 74%,rgba(220,38,38,.74) 100%);
@@ -23186,7 +23186,7 @@ body.gm-on #app .f7-cinema-layer{position:absolute!important}
 
 
 /* ============================================================================
-   v226: CHIFOPOLY LUXURY OVERHAUL — AUTHENTIC BANKNOTES, PEWTER PIECES,
+   v227: CHIFOPOLY LUXURY OVERHAUL — AUTHENTIC BANKNOTES, PEWTER PIECES,
          WALNUT TV TABLETOP, BALANCED CAMERA, LIVE STYLE TOGGLES & TRADE DESK
    ============================================================================ */
 .mn-stage{background:radial-gradient(ellipse at 50% 45%,#4b2e1e 0%,#2d190f 58%,#190d07 100%)!important}
@@ -23354,7 +23354,7 @@ body.gm-on #app .f7-cinema-layer{position:absolute!important}
 
 
 /* ============================================================================
-   v226: ADMIN GAME NOTICES & STATUS RIBBONS (Beta / Alpha / Works Good / Best)
+   v227: ADMIN GAME NOTICES & STATUS RIBBONS (Beta / Alpha / Works Good / Best)
    ============================================================================ */
 .chif-ribbon{
   position:absolute;top:6px;left:6px;z-index:8;pointer-events:none;
@@ -23446,7 +23446,7 @@ body.gm-on #app .f7-cinema-layer{position:absolute!important}
 .adm-nt-pre{padding:3px 7px;border-radius:8px;border:1px solid rgba(250,204,21,.35);background:rgba(30,41,59,.88);color:#fde68a;font-size:10px;font-weight:850;cursor:pointer}
 
 
-/* v226 Phase 1: Tournament Backup Safety Bar in Admin Studio */
+/* v227 Phase 1: Tournament Backup Safety Bar in Admin Studio */
 .adm-bk-bar{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:8px 10px;border-radius:12px;margin:8px 0 6px;background:rgba(15,23,42,.72);border:1.5px solid rgba(56,189,248,.38)}
 .adm-bk-bar span{font-size:11.5px;font-weight:850;color:#bae6fd;flex:1;min-width:130px}
 .adm-bk-btn{padding:6px 10px;border-radius:9px;border:1.5px solid rgba(125,211,252,.55);background:rgba(30,41,59,.92);color:#e0f2fe;font-size:11.5px;font-weight:900;cursor:pointer;white-space:nowrap}
@@ -23454,7 +23454,7 @@ body.gm-on #app .f7-cinema-layer{position:absolute!important}
 
 
 /* ============================================================================
-   v226 Phase 3: 3-Tier Auth Badges, Security Modals & Admin Auth Control Bar
+   v227 Phase 3: 3-Tier Auth Badges, Security Modals & Admin Auth Control Bar
    ============================================================================ */
 .chif-sec-badge{
   display:inline-flex;align-items:center;gap:3px;padding:3px 8px;border-radius:999px;
@@ -23485,7 +23485,7 @@ body.gm-on #app .f7-cinema-layer{position:absolute!important}
 .adm-auth-row{display:flex;align-items:center;gap:10px}
 
 
-/* v226: Nova Studio Pass Tab Security Button & Nudge Strip */
+/* v227: Nova Studio Pass Tab Security Button & Nudge Strip */
 .nv-hbtn.nv-sec-warn{border-color:rgba(251,191,36,.65)!important;background:linear-gradient(180deg,rgba(180,83,9,.36),rgba(120,53,15,.48))!important;color:#fef08a!important}
 .nv-hbtn.nv-sec-ok{border-color:rgba(74,222,128,.6)!important;background:linear-gradient(180deg,rgba(21,128,61,.32),rgba(20,83,45,.45))!important;color:#bbf7d0!important}
 .nv-sec-nudge{
@@ -23496,7 +23496,7 @@ body.gm-on #app .f7-cinema-layer{position:absolute!important}
 }
 
 
-/* v226: Auth Modal Layering + Seamless Inline Sign-In Password Reveal */
+/* v227: Auth Modal Layering + Seamless Inline Sign-In Password Reveal */
 #chif-auth-sec-root .idg-modal,#chif-auth-pw-root .idg-modal{z-index:1550!important}
 .ob-pw-reveal{
   display:flex;flex-direction:column;gap:8px;margin-top:4px;padding-top:10px;
@@ -23515,7 +23515,7 @@ body.gm-on #app .f7-cinema-layer{position:absolute!important}
 
 
 /* ============================================================================
-   v226 Phase 4: Global Runtime Crash Boundary Recovery Overlay
+   v227 Phase 4: Global Runtime Crash Boundary Recovery Overlay
    ============================================================================ */
 .chif-crash-ov{
   position:fixed;inset:0;z-index:2200;display:grid;place-items:center;padding:18px;
@@ -23537,3 +23537,76 @@ body.gm-on #app .f7-cinema-layer{position:absolute!important}
   max-height:120px;overflow-y:auto;font-family:ui-monospace,monospace;
 }
 .chif-crash-acts .btn{margin:0;width:100%}
+
+
+/* ============================================================================
+   v227 Phase 4.5A: Glassy Centered Confirm / Alert Dialog (CHIF.ui)
+   ============================================================================ */
+.chif-dlg-ov{
+  position:fixed;inset:0;z-index:2150;display:grid;place-items:center;padding:20px;
+  background:rgba(7,5,20,.76);
+  backdrop-filter:blur(12px) saturate(135%);-webkit-backdrop-filter:blur(12px) saturate(135%);
+  animation:chifDlgFade .16s ease-out;
+}
+.chif-dlg-box{
+  width:min(390px,100%);padding:22px 20px 18px;border-radius:24px;text-align:center;
+  background:linear-gradient(180deg,rgba(32,27,62,.94) 0%,rgba(16,14,34,.96) 100%);
+  border:1.5px solid rgba(255,255,255,.16);
+  box-shadow:0 26px 64px rgba(0,0,0,.72),inset 0 1px 0 rgba(255,255,255,.22);
+  color:#f8fafc;
+  animation:chifDlgPop .2s cubic-bezier(.18,.95,.32,1.15);
+}
+.chif-dlg-box.tone-danger{
+  border-color:rgba(251,113,133,.52);
+  box-shadow:0 26px 64px rgba(0,0,0,.75),0 0 32px rgba(244,63,94,.22),inset 0 1px 0 rgba(255,255,255,.2);
+}
+.chif-dlg-box.tone-warn{
+  border-color:rgba(251,191,36,.48);
+  box-shadow:0 26px 64px rgba(0,0,0,.75),0 0 28px rgba(245,158,11,.18),inset 0 1px 0 rgba(255,255,255,.2);
+}
+.chif-dlg-badge{
+  display:inline-block;padding:3px 10px;border-radius:999px;margin-bottom:8px;
+  font-size:10px;font-weight:1000;letter-spacing:.9px;text-transform:uppercase;
+  background:rgba(244,63,94,.22);border:1px solid rgba(251,113,133,.55);color:#fecdd3;
+}
+.chif-dlg-ico{
+  width:52px;height:52px;margin:0 auto 10px;border-radius:16px;
+  display:grid;place-items:center;font-size:26px;line-height:1;
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);
+  box-shadow:inset 0 1px rgba(255,255,255,.18);
+}
+.chif-dlg-box.tone-danger .chif-dlg-ico{background:rgba(244,63,94,.16);border-color:rgba(251,113,133,.4)}
+.chif-dlg-box.tone-warn .chif-dlg-ico{background:rgba(245,158,11,.16);border-color:rgba(251,191,36,.4)}
+.chif-dlg-title{margin:0 0 7px;font-size:19px;font-weight:950;letter-spacing:-.2px;color:#fff}
+.chif-dlg-msg{
+  margin:0 0 18px;font-size:14px;line-height:1.45;color:#cbd5e1;
+  max-height:42vh;overflow-y:auto;word-break:break-word;
+}
+.chif-dlg-acts{display:flex;gap:10px;align-items:center}
+.chif-dlg-btn{
+  flex:1;min-height:46px;padding:10px 14px;border-radius:14px;font-size:14.5px;font-weight:950;
+  cursor:pointer;border:1.5px solid transparent;transition:transform .12s ease,filter .14s ease;
+  touch-action:manipulation;
+}
+.chif-dlg-btn:active{transform:scale(.965)}
+.chif-dlg-btn.cancel{
+  background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.16);color:#e2e8f0;
+}
+.chif-dlg-btn.cancel:hover{background:rgba(255,255,255,.13)}
+.chif-dlg-btn.ok.tone-danger{
+  background:linear-gradient(135deg,#fb7185 0%,#e11d48 100%);
+  border-color:rgba(254,205,211,.45);color:#fff;
+  box-shadow:0 8px 22px rgba(225,29,72,.38);
+}
+.chif-dlg-btn.ok.tone-warn{
+  background:linear-gradient(135deg,#fde047 0%,#f59e0b 100%);
+  border-color:rgba(254,249,195,.55);color:#231300;
+  box-shadow:0 8px 22px rgba(245,158,11,.34);
+}
+.chif-dlg-btn.ok.tone-accent{
+  background:linear-gradient(135deg,#38bdf8 0%,#6366f1 100%);
+  border-color:rgba(186,230,253,.45);color:#fff;
+  box-shadow:0 8px 22px rgba(99,102,241,.36);
+}
+@keyframes chifDlgFade{from{opacity:0}to{opacity:1}}
+@keyframes chifDlgPop{from{opacity:0;transform:scale(.9) translateY(10px)}to{opacity:1;transform:scale(1) translateY(0)}}

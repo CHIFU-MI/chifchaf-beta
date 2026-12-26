@@ -1,4 +1,4 @@
-const C="chifchaf-beta-v226",PREFIX="chifchaf-beta-",F=["./","index.html","css/app.css?v=226","core/chif-core.js?v=226","core/chif-auth.js?v=226","core/chif-nav.js?v=226","manifest.json","manifest.json?v=226","icon-180.png","icon-180.png?v=226","icon-192.png","icon-192.png?v=226","icon-512.png","icon-512.png?v=226"];
+const C="chifchaf-beta-v227",PREFIX="chifchaf-beta-",F=["./","index.html","css/app.css?v=227","core/chif-core.js?v=227","core/chif-auth.js?v=227","core/chif-nav.js?v=227","core/chif-ui.js?v=227","manifest.json","manifest.json?v=227","icon-180.png","icon-180.png?v=227","icon-192.png","icon-192.png?v=227","icon-512.png","icon-512.png?v=227"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(F)));self.skipWaiting()});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith(PREFIX)&&x!==C).map(x=>caches.delete(x)))));self.clients.claim()});
 self.addEventListener("fetch",e=>{

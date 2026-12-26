@@ -10,22 +10,23 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="CHIFCHAF">
-<link id="chif-manifest-link" rel="manifest" href="manifest.json?v=226">
-<link id="chif-favicon" rel="icon" type="image/png" href="icon-192.png?v=226">
-<link id="chif-apple-icon" rel="apple-touch-icon" href="icon-180.png?v=226">
+<link id="chif-manifest-link" rel="manifest" href="manifest.json?v=227">
+<link id="chif-favicon" rel="icon" type="image/png" href="icon-192.png?v=227">
+<link id="chif-apple-icon" rel="apple-touch-icon" href="icon-180.png?v=227">
 <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://chifchaf-d6fc7-default-rtdb.europe-west1.firebasedatabase.app" crossorigin>
 <link rel="preconnect" href="https://identitytoolkit.googleapis.com" crossorigin>
 <link rel="modulepreload" href="https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js" crossorigin>
 <link rel="modulepreload" href="https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js" crossorigin>
 <link rel="modulepreload" href="https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js" crossorigin>
-<link rel="stylesheet" href="css/app.css?v=226">
-<script src="core/chif-core.js?v=226"></script>
-<script src="core/chif-auth.js?v=226"></script>
-<script src="core/chif-nav.js?v=226"></script>
+<link rel="stylesheet" href="css/app.css?v=227">
+<script src="core/chif-core.js?v=227"></script>
+<script src="core/chif-auth.js?v=227"></script>
+<script src="core/chif-nav.js?v=227"></script>
+<script src="core/chif-ui.js?v=227"></script>
 </head>
 <body class="chif-booting">
-<div id="chif-boot-splash" aria-hidden="true"><img id="chif-bs-icon" class="chif-bs-icon" src="icon-192.png?v=226" alt=""><div class="chif-bs-logo">CHIFCHAF</div><div class="chif-bs-sub">Party &amp; Social Studio</div><div class="chif-bs-bar"><i></i></div></div>
+<div id="chif-boot-splash" aria-hidden="true"><img id="chif-bs-icon" class="chif-bs-icon" src="icon-192.png?v=227" alt=""><div class="chif-bs-logo">CHIFCHAF</div><div class="chif-bs-sub">Party &amp; Social Studio</div><div class="chif-bs-bar"><i></i></div></div>
 <div id="app"></div>
 <script>
 
@@ -33,20 +34,10 @@
 // === v150: PRE-PAINT BOOT SPLASH CONTROLLER (ZERO IMPOSTOR/GRID FLASH) ===
 (function(){
   try{
-    var modes=["classic","nova"];
     var adm=JSON.parse(localStorage.getItem("chif_admin_ui_v1")||"null");
-    var admDef=(adm&&modes.indexOf(adm.defaultUiMode)>=0)?adm.defaultUiMode:"nova";
-    var userPicked=localStorage.getItem("chif_ui_user_picked_v1")==="1";
-    var savedUi=localStorage.getItem("chif_ui_layout_v1");
-    var eff=(userPicked&&modes.indexOf(savedUi)>=0)?savedUi:admDef;
-    window.__CHIF_EARLY_UI=eff;
+    window.__CHIF_EARLY_UI="nova";
     var sp=document.getElementById("chif-boot-splash");
-    if(eff==="nova"){
-      document.body.classList.add("nova-ui-on");
-    }else if(sp&&adm&&adm.theme&&adm.theme.bg){
-      sp.style.backgroundColor=adm.theme.bg;
-      document.body.style.background=adm.theme.bg;
-    }
+    document.body.classList.add("nova-ui-on");
     if(sp&&adm&&typeof adm.heroTitle==="string"&&adm.heroTitle.trim()){
       var lg=sp.querySelector(".chif-bs-logo");
       if(lg)lg.textContent=adm.heroTitle.trim();
@@ -1063,7 +1054,7 @@ window.CHIF_ART=(()=>{
     penPaper:"art-penpaper",scattergories:"art-scattergories",sc:"art-scattergories",hangman:"art-hangman",hm:"art-hangman",warships:"art-warships",ws:"art-warships",dotsboxes:"art-dotsboxes",dbx:"art-dotsboxes",twentyq:"art-twentyq",tq:"art-twentyq",flip7:"art-flip7",f7:"art-flip7",explodingkittens:"art-explodingkittens",ek:"art-explodingkittens",pokemontcg:"art-pokemontcg",pk:"art-pokemontcg",
     tournaments:"art-tournaments",quickGames:"art-quickgames",quickgames:"art-quickgames",stoptimer:"art-stoptimer",wavelength:"art-wavelength",highlow:"art-highlow",hotseat:"art-hotseat",hs:"art-hotseat",spyfall:"art-spyfall",sf:"art-spyfall",detectiveclub:"art-detectiveclub",dc:"art-detectiveclub",guessing:"art-guessing",guessflag:"art-guessflag",guesscountry:"art-guesscountry",guesslang:"art-guesslang",guessplace:"art-guessplace",whoami:"art-whoami",wai:"art-whoami",liarsdice:"art-liarsdice",ld:"art-liarsdice",taboo:"art-taboo",tb:"art-taboo",codenames:"art-codenames",cn:"art-codenames",bombbusters:"art-bombbusters",bb:"art-bombbusters",trapquest:"art-trapquest",trq:"art-trapquest",chiftrapsruns:"art-chiftrapsruns",ctr:"art-chiftrapsruns",monopoly:"art-monopoly",mn:"art-monopoly"
   };
-  const FILES={"art-monopoly":"assets/icons/art-monopoly.svg?v=226","art-chiftrapsruns":"assets/icons/art-chiftrapsruns.svg?v=226","art-trapquest":"assets/icons/art-trapquest.svg?v=226","art-bombbusters":"assets/icons/art-bombbusters.svg?v=226","art-flip7":"assets/icons/art-flip7.svg?v=226","art-liarsdice":"assets/icons/art-liarsdice.svg?v=226","art-taboo":"assets/icons/art-taboo.svg?v=226","art-codenames":"assets/icons/art-codenames.svg?v=226","art-huescues":"assets/icons/art-huescues.webp?v=226","art-uno":"assets/icons/art-uno.webp?v=226","art-wyr":"assets/icons/art-wyr.webp?v=226","art-tod":"assets/icons/art-tod.webp?v=226","art-impostor":"assets/icons/art-impostor.webp?v=226","art-spoon":"assets/icons/art-spoon.webp?v=226","art-rof":"assets/icons/art-rof.webp?v=226","art-nhie":"assets/icons/art-nhie.webp?v=226","art-bingo":"assets/icons/art-bingo.webp?v=226","art-classicbingo":"assets/icons/art-classicbingo.webp?v=226","art-blind20":"assets/icons/art-blind20.webp?v=226","art-idgame":"assets/icons/art-idgame.webp?v=226","art-cheat":"assets/icons/art-cheat.webp?v=226","art-crazy8":"assets/icons/art-crazy8.webp?v=226","art-blackjack":"assets/icons/art-blackjack.webp?v=226","art-gofish":"assets/icons/art-gofish.webp?v=226","art-snakes":"assets/icons/art-snakes.webp?v=226","art-ludo":"assets/icons/art-ludo.webp?v=226","art-chess":"assets/icons/art-chess.webp?v=226","art-draughts":"assets/icons/art-draughts.webp?v=226","art-connect4":"assets/icons/art-connect4.webp?v=226","art-ttt":"assets/icons/art-ttt.webp?v=226","art-cards":"assets/icons/art-cards.webp?v=226","art-boardgames":"assets/icons/art-boardgames.webp?v=226","art-penpaper":"assets/icons/art-penpaper.webp?v=226","art-scattergories":"assets/icons/art-scattergories.webp?v=226","art-hangman":"assets/icons/art-hangman.svg?v=226","art-dotsboxes":"assets/icons/art-dotsboxes.svg?v=226","art-twentyq":"assets/icons/art-twentyq.svg?v=226","art-mafia":"assets/icons/art-mafia.svg?v=226","art-imnotdrunk":"assets/icons/art-imnotdrunk.svg?v=226","art-cah":"assets/icons/art-cah.svg?v=226","art-dixit":"assets/icons/art-dixit.svg?v=226","art-warships":"assets/icons/art-warships.svg?v=226","art-explodingkittens":"assets/icons/art-explodingkittens.svg?v=226","art-pokemontcg":"assets/icons/art-pokemontcg.svg?v=226","art-tournaments":"assets/icons/art-tournaments.webp?v=226","art-quickgames":"assets/icons/art-quickgames.webp?v=226","art-stoptimer":"assets/icons/art-stoptimer.webp?v=226","art-wavelength":"assets/icons/art-wavelength.webp?v=226","art-highlow":"assets/icons/art-highlow.webp?v=226","art-jokinghazard":"assets/icons/art-jokinghazard.svg?v=226","art-drunkopoly":"assets/icons/art-drunkopoly.svg?v=226","art-casino":"assets/icons/art-casino.svg?v=226","art-roulette":"assets/icons/art-roulette.svg?v=226","art-slots":"assets/icons/art-slots.svg?v=226","art-ridethebus":"assets/icons/art-ridethebus.svg?v=226","art-crash":"assets/icons/art-crash.svg?v=226","art-hotseat":"assets/icons/art-hotseat.svg?v=226","art-spyfall":"assets/icons/art-spyfall.svg?v=226","art-detectiveclub":"assets/icons/art-detectiveclub.svg?v=226","art-guesswho":"assets/icons/art-guesswho.svg?v=226","art-guessing":"assets/icons/art-guessing.webp?v=226","art-guessflag":"assets/icons/art-guessflag.webp?v=226","art-guesscountry":"assets/icons/art-guesscountry.webp?v=226","art-guesslang":"assets/icons/art-guesslang.webp?v=226","art-guessplace":"assets/icons/art-guessplace.webp?v=226","art-whoami":"assets/icons/art-whoami.webp?v=226","art-unoflip":"assets/icons/art-unoflip.svg?v=226"};
+  const FILES={"art-monopoly":"assets/icons/art-monopoly.svg?v=227","art-chiftrapsruns":"assets/icons/art-chiftrapsruns.svg?v=227","art-trapquest":"assets/icons/art-trapquest.svg?v=227","art-bombbusters":"assets/icons/art-bombbusters.svg?v=227","art-flip7":"assets/icons/art-flip7.svg?v=227","art-liarsdice":"assets/icons/art-liarsdice.svg?v=227","art-taboo":"assets/icons/art-taboo.svg?v=227","art-codenames":"assets/icons/art-codenames.svg?v=227","art-huescues":"assets/icons/art-huescues.webp?v=227","art-uno":"assets/icons/art-uno.webp?v=227","art-wyr":"assets/icons/art-wyr.webp?v=227","art-tod":"assets/icons/art-tod.webp?v=227","art-impostor":"assets/icons/art-impostor.webp?v=227","art-spoon":"assets/icons/art-spoon.webp?v=227","art-rof":"assets/icons/art-rof.webp?v=227","art-nhie":"assets/icons/art-nhie.webp?v=227","art-bingo":"assets/icons/art-bingo.webp?v=227","art-classicbingo":"assets/icons/art-classicbingo.webp?v=227","art-blind20":"assets/icons/art-blind20.webp?v=227","art-idgame":"assets/icons/art-idgame.webp?v=227","art-cheat":"assets/icons/art-cheat.webp?v=227","art-crazy8":"assets/icons/art-crazy8.webp?v=227","art-blackjack":"assets/icons/art-blackjack.webp?v=227","art-gofish":"assets/icons/art-gofish.webp?v=227","art-snakes":"assets/icons/art-snakes.webp?v=227","art-ludo":"assets/icons/art-ludo.webp?v=227","art-chess":"assets/icons/art-chess.webp?v=227","art-draughts":"assets/icons/art-draughts.webp?v=227","art-connect4":"assets/icons/art-connect4.webp?v=227","art-ttt":"assets/icons/art-ttt.webp?v=227","art-cards":"assets/icons/art-cards.webp?v=227","art-boardgames":"assets/icons/art-boardgames.webp?v=227","art-penpaper":"assets/icons/art-penpaper.webp?v=227","art-scattergories":"assets/icons/art-scattergories.webp?v=227","art-hangman":"assets/icons/art-hangman.svg?v=227","art-dotsboxes":"assets/icons/art-dotsboxes.svg?v=227","art-twentyq":"assets/icons/art-twentyq.svg?v=227","art-mafia":"assets/icons/art-mafia.svg?v=227","art-imnotdrunk":"assets/icons/art-imnotdrunk.svg?v=227","art-cah":"assets/icons/art-cah.svg?v=227","art-dixit":"assets/icons/art-dixit.svg?v=227","art-warships":"assets/icons/art-warships.svg?v=227","art-explodingkittens":"assets/icons/art-explodingkittens.svg?v=227","art-pokemontcg":"assets/icons/art-pokemontcg.svg?v=227","art-tournaments":"assets/icons/art-tournaments.webp?v=227","art-quickgames":"assets/icons/art-quickgames.webp?v=227","art-stoptimer":"assets/icons/art-stoptimer.webp?v=227","art-wavelength":"assets/icons/art-wavelength.webp?v=227","art-highlow":"assets/icons/art-highlow.webp?v=227","art-jokinghazard":"assets/icons/art-jokinghazard.svg?v=227","art-drunkopoly":"assets/icons/art-drunkopoly.svg?v=227","art-casino":"assets/icons/art-casino.svg?v=227","art-roulette":"assets/icons/art-roulette.svg?v=227","art-slots":"assets/icons/art-slots.svg?v=227","art-ridethebus":"assets/icons/art-ridethebus.svg?v=227","art-crash":"assets/icons/art-crash.svg?v=227","art-hotseat":"assets/icons/art-hotseat.svg?v=227","art-spyfall":"assets/icons/art-spyfall.svg?v=227","art-detectiveclub":"assets/icons/art-detectiveclub.svg?v=227","art-guesswho":"assets/icons/art-guesswho.svg?v=227","art-guessing":"assets/icons/art-guessing.webp?v=227","art-guessflag":"assets/icons/art-guessflag.webp?v=227","art-guesscountry":"assets/icons/art-guesscountry.webp?v=227","art-guesslang":"assets/icons/art-guesslang.webp?v=227","art-guessplace":"assets/icons/art-guessplace.webp?v=227","art-whoami":"assets/icons/art-whoami.webp?v=227","art-unoflip":"assets/icons/art-unoflip.svg?v=227"};
   function nameFor(key){return MAP[key]||""}
   function srcFor(key){const n=nameFor(key);return n?(FILES[n]||""):""}
   function isReady(key){const n=nameFor(key);return Boolean(n&&FILES[n])}
@@ -1243,7 +1234,7 @@ home(){
   <div class="game-grid">
   <button class="card game-tile impostor-tile" data-a="setup"><span class="tile-icon">🕵️</span><span class="tile-copy"><b>Impostor</b><small>Pass &amp; Play on 1 phone or Online Multiplayer with secret roles &amp; voting.</small></span><span class="tile-tag">PASS &amp; PLAY · ONLINE</span><span class="tile-arrow">↗</span></button>
   <div class="card soft game-tile placeholder-tile id-placeholder">ID Game</div><div class="card soft game-tile placeholder-tile bingo-placeholder">Bingo</div><div class="card soft game-tile placeholder-tile classic-bingo-placeholder">Classic Bingo</div><div class="card soft game-tile placeholder-tile nhie-placeholder">Never Have I Ever</div><div class="card soft game-tile placeholder-tile b20-placeholder">Blind 20</div><div class="card soft game-tile placeholder-tile rof-offline-placeholder">Ring of Fire</div><div class="card soft game-tile placeholder-tile tod-placeholder">Truth or Dare</div><div class="card soft game-tile placeholder-tile wyr-placeholder">Would You Rather</div><div class="card soft game-tile placeholder-tile sr-placeholder">Spoon Roulette</div><div class="card soft game-tile placeholder-tile cards-placeholder">Cards</div><div class="card soft game-tile placeholder-tile bg-placeholder">Board Games</div><div class="card soft game-tile placeholder-tile pp-placeholder">Pen &amp; Paper</div>
-  </div><p class="home-footer">Made for friends, family, and questionable decisions. · <b style="color:var(--ac)">v226</b></p>`;
+  </div><p class="home-footer">Made for friends, family, and questionable decisions. · <b style="color:var(--ac)">v227</b></p>`;
 },
 setup(){
   const n=S.players.length;S.imp=Math.min(S.imp,mx());
@@ -1371,7 +1362,7 @@ setTimeout(function(){
   d.id="chif-boot-warn";
   d.style.cssText="margin:12px 0;padding:12px 14px;border-radius:16px;background:#45122b;border:1.5px solid #ff5c76;color:#ffe4e6;font-size:13px;line-height:1.4;text-align:center";
   var msg=window.__CHIF_BOOT_ERRS.length?window.__CHIF_BOOT_ERRS[0]:"Still loading online modules (check internet or tap Refresh below).";
-  d.innerHTML="<b>⚠️ CHIFCHAF v226 Boot Notice</b><div style=\"margin:5px 0 8px;opacity:.9;word-break:break-word\">"+msg.replace(/</g,"&lt;")+"</div><button type=\"button\" style=\"padding:8px 14px;border-radius:10px;border:0;background:#ffd54a;color:#211400;font-weight:900;cursor:pointer\" onclick=\"(async()=>{try{if('caches'in window){const ks=await caches.keys();await Promise.all(ks.map(k=>caches.delete(k)))}if(navigator.serviceWorker){const rs=await navigator.serviceWorker.getRegistrations();await Promise.all(rs.map(r=>r.unregister()))}}catch(_){}location.reload()})()\">🔄 Clear Cache &amp; Reload</button>";
+  d.innerHTML="<b>⚠️ CHIFCHAF v227 Boot Notice</b><div style=\"margin:5px 0 8px;opacity:.9;word-break:break-word\">"+msg.replace(/</g,"&lt;")+"</div><button type=\"button\" style=\"padding:8px 14px;border-radius:10px;border:0;background:#ffd54a;color:#211400;font-weight:900;cursor:pointer\" onclick=\"(async()=>{try{if('caches'in window){const ks=await caches.keys();await Promise.all(ks.map(k=>caches.delete(k)))}if(navigator.serviceWorker){const rs=await navigator.serviceWorker.getRegistrations();await Promise.all(rs.map(r=>r.unregister()))}}catch(_){}location.reload()})()\">🔄 Clear Cache &amp; Reload</button>";
   grid.before(d);
 },4500);
 
@@ -1381,7 +1372,7 @@ setTimeout(function(){
 import {initializeApp} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
 import {getAuth,signInAnonymously,onAuthStateChanged,EmailAuthProvider,GoogleAuthProvider,signInWithEmailAndPassword,createUserWithEmailAndPassword,linkWithCredential,linkWithPopup,signInWithPopup,signOut} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
 import {getDatabase,ref,set,get,update,onValue,remove,onDisconnect,serverTimestamp,increment} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js";
-const BUILD="2026-12-26-chif-nav-v226";console.log("CHIFCHAF build",BUILD);
+const BUILD="2026-12-26-chif-ui-v227";console.log("CHIFCHAF build",BUILD);
 const Q=["most likely to be the loudest during sex","most likely to cheat","most vanilla","most likely to be a failure in life","most likely to make you cum","most likely to enjoy anal","most likely to commit","most likely to get pegged/peg someone","most likely to have a sex change","best at head","best kisser","most ripped","biggest arsehole (figuratively)","biggest simp","most likely to OD","most likely to spark a member of the public","most likely to get stood up","smelliest breath","if you could be in someone’s body for 24 hours who would you choose","most likely to get with someone of the same sex","the member of the group nobody would care if they left","biggest slag","most likely to remain single forever","most likely to get a face tattoo","most likely to become famous","most likely to live the longest","most likely to get kicked out a club","most likely to marry a celeb","most likely to have plastic surgery","most likely to join a cult","most likely to date two people at once","most likely to forget the name of someone they hooked up with","most likely to have a threesome","most likely to masturbate at school","most likely to get with someone over the age of 60","most likely to give money to a homeless person and then take it back","most likely to make a sex tape","most likely to murder someone","most likely to become a terrorist","imagine we’re all pornstars - rank us best to worst","most annoying voice","most to least likely to become emotionally dependent on a SO","best to worst music taste","most likely to get with a teacher","best to worst person to introduce to your parents","rank us all by most ballsy to least ballsy","biggest pussy","most likely to be a dealer","most likely to start an OF","most likely to get sectioned","most likely to live on benefits","most likely to turn be an influencer","most likely to die alone with 10 cats","you get to choose one of us to be your sibling, what order you ranking us?","best to worst chef","best to worse dress sense","most likely to murder their SO","best to worst at parenting","most likely to do a hit n run","most likely to become a sugar daddy/sugar mummy","most likely to get preggers/get someone preggers","most likely to have a gay one night stand","poshest to chaviest voice","biggest to smallest glow up","most likely to become a child molester","most likely to join the mafia","most to least molestable","most to least bossy","best to worst hair at this point in time","most likely to get a divorce","most to least like to fuck their boss for a raise","most to least likely to drop out of uni","most to least likely to get a bbl/boob job/penis enlargement","most likely to still be living with their parents when their 30","most likely to kill themselves after a breakup","most likely to be a milf/dilf","most to least likely to be pushed around in a relationship","most to least likely to get hurt by this game","most to least likely to end up in prison","best to worst side profile","best to worst teeth","best looks without makeup/fresh trim","most likely to have a red room in their house when they’re older","cutest to least cutest baby face","who’s punching most to least","best to worse taste in boys/girls","most to least ‘pick me’ energy","best to worst personality","who you want to 69 the most","most likely to self harm for attention","who you want to get with for the shits and giggles","best to worst nudes","who you want to back you in a fight the most","most to least likely to bark at a cat caller/fight back","who would you most want to be your partner in crime","most to least likely to scam an old person","most to least likely to shit themselves","biggest wet wipe","who seeks validation from others the most","most likely to be killed first in a horror film","most likely to get caught having sex in public","most to least likely to suck toes","most likely to own the most sex toys","most to least likely to be late to everything","most likely to be a gambling addict","most likely become celibate","most insecure","most likely to chat shit/gossip","most likely to be sick on themselves","most likely bug out on drugs","Realest to fakest ass","most to least likely to be a people please","most likely to accidentally send a screenshot to the person they’re gossiping about","most likely to get lost despite using maps","best to worst at keeping a secret","most likely to become a terrible flatmate","most likely to win a pub quiz","most likely to forget why they walked into a room","most likely to adopt a pet on impulse","most likely to have the worst sleep schedule","most likely to spend their whole student loan in one weekend","most likely to get caught lying about being on the way","most likely to become the group’s unofficial therapist","most likely to cause a group chat argument","most likely to survive longest without their phone","most likely to befriend a stranger on a night out","most likely to lose their keys before leaving the house","most likely to be the first on the dance floor","most likely to leave the party without saying goodbye","most likely to order the same thing every time","most likely to be caught talking to themselves","most likely to get everyone home safely","most likely to make a simple plan complicated","most likely to take 100 photos and post none","most likely to become a millionaire by accident","most likely to laugh at the wrong moment","most likely to argue with a parking meter","most likely to bring snacks for everyone","most likely to volunteer someone else for karaoke","most likely to be late to their own birthday","most likely to know a weirdly specific fact","most likely to start a new hobby and buy all the gear","most likely to get emotional at a film","most likely to try to fix something and make it worse","most likely to befriend a dog before its owner","most likely to have the most tabs open","most likely to go viral for something embarrassing","most likely to hold a grudge over a board game","most likely to make friends in a queue","most likely to bring a plus one nobody knows","most likely to ask for one bite and eat half","most likely to be the designated playlist DJ","most likely to make a terrible first impression and a great second one","most likely to forget an important date but remember every lyric","most likely to get caught sneaking food into a cinema","most likely to suggest a holiday and be last to book it","most likely to become a local legend","most likely to have a strong opinion about a tiny inconvenience","most likely to be the best person to call at 2am","most likely to send a voice note that should have been a text","most likely to accidentally double-book themselves","most likely to become a regular somewhere after one visit","most likely to leave their drink somewhere and find it later","most likely to overpack for one night away","most likely to ask a question everyone else was afraid to ask","most likely to start a chant","most likely to be the calm one in a crisis","most likely to turn a quick story into a 20-minute story","most likely to discover a song and play it on repeat","most likely to make friends with the bouncer","most likely to have the most chaotic camera roll","most likely to get competitive over a silly game","most likely to make the group laugh when everyone is tired","most likely to be chosen to speak for the group","most likely to lose a game and demand a rematch","best to worst at choosing a takeaway","most likely to forget their own password","most likely to start a group tradition","most likely to have an oddly organised notes app","most likely to befriend the neighbours first","most likely to turn up with the exact thing everyone needs","most likely to book a trip at midnight","most likely to get a song stuck in everyone’s head","most likely to know the best cheap place to eat","most likely to turn a small win into a victory speech","most likely to accidentally match outfits with someone","most likely to become the group’s unofficial photographer","most likely to remember everyone’s coffee order","most likely to turn a five-minute errand into an adventure","most likely to make a spreadsheet for a night out","most likely to be the first to suggest dessert","most likely to bring the wrong charger but the right adapter","most likely to become obsessed with a new TV show","most likely to make the best toast at a celebration"];
 const fb=initializeApp({apiKey:"AIzaSyCr7hBohnmUimEH532LtI-4Y4zh6TT_ueI",authDomain:"chifchaf-d6fc7.firebaseapp.com",databaseURL:"https://chifchaf-d6fc7-default-rtdb.europe-west1.firebasedatabase.app",projectId:"chifchaf-d6fc7",storageBucket:"chifchaf-d6fc7.firebasestorage.app",messagingSenderId:"592566451568",appId:"1:592566451568:web:516a6a2840c7c4e876a3b5"});
 const auth=getAuth(fb),db=getDatabase(fb),app=document.getElementById("app");
@@ -2937,10 +2928,10 @@ async function lockRanking(){let seconds=+meta.voteTimer||0;await update(ref(db,
 async function sendVote(){if(pub.until&&Date.now()>=pub.until)throw Error("Voting time is up. This round will count as incorrect.");if(pick==null)throw Error("Choose a question first.");let b="rooms/"+room+"/rounds/"+state.round,choice=+pick,now=Date.now();votes={...votes,[uid]:{no:choice}};vstat={...vstat,[uid]:{no:choice,at:now}};render();await set(ref(db,b+"/votes/"+uid),{no:choice});try{await set(ref(db,b+"/status/"+uid),{no:choice,at:now})}catch(e){try{await set(ref(db,b+"/status/"+uid),now)}catch(e2){console.warn("CHIFCHAF status write (update the database rules)",e2)}}try{await set(ref(db,b+"/public/liveVotes/"+uid),choice)}catch(_){}}
 async function reveal(){if(state.rankerUid!==uid||!secret.no)throw Error("Your private question is still loading.");await update(ref(db,"rooms/"+room+"/rounds/"+state.round+"/public"),{phase:"reveal",until:0,answerNo:secret.no,answerText:secret.question,revealedAt:Date.now()})}
 async function recordRoundScore(){if(state.rankerUid!==uid||pub.phase!=="reveal")return;let r=ref(db,"rooms/"+room+"/scores/"+state.round);if((await get(r)).exists())return;let data={};ids().filter(id=>id!==state.rankerUid).forEach(id=>data[id]=Number(liveVoteNo(id))===Number(pub.answerNo)?1:0);await set(r,data)}
-async function next(){await recordRoundScore();let snap=await get(R("state")),cur=snap.val()||state,o=(cur.order||ids()).filter(id=>players[id]),played=+cur.sessionRound||+cur.round||1;if(!o.length)throw Error("No players are in the room.");if(+meta.roundLimit>0&&played>=+meta.roundLimit){await update(R("state"),{phase:"finished",finishedAt:Date.now()});return}let i=o.indexOf(cur.rankerUid),nextUid=o[(i<0?0:i+1)%o.length];await update(R("state"),{phase:"playing",round:(+cur.round||0)+1,sessionRound:played+1,rankerUid:nextUid})}async function returnToLobby(){if(!host)throw Error("Only the host can return everyone to the lobby.");await update(R("state"),{phase:"lobby",sessionRound:0,rankerUid:null,order:null});await remove(R("scores"))}async function exitRoom(toMain){if(room){if(host){if(!confirm("Leaving as host will close this room for everyone. Continue?"))return false;clearSession();stopPresence();await remove(ref(db,"rooms/"+room))}else{clearSession();stopPresence();await remove(ref(db,"rooms/"+room+"/players/"+uid))}}else{clearSession();stopPresence()}clearSubs();idSusDone="";idSusFinalDone="";room="";host=false;state={};players={};pub={};secret={};votes={};vstat={};scoreData={};scoreOpen=false;err="";screen=toMain?"home":"start";if(toMain)CHIF.nav.goHome();else render();return true}
+async function next(){await recordRoundScore();let snap=await get(R("state")),cur=snap.val()||state,o=(cur.order||ids()).filter(id=>players[id]),played=+cur.sessionRound||+cur.round||1;if(!o.length)throw Error("No players are in the room.");if(+meta.roundLimit>0&&played>=+meta.roundLimit){await update(R("state"),{phase:"finished",finishedAt:Date.now()});return}let i=o.indexOf(cur.rankerUid),nextUid=o[(i<0?0:i+1)%o.length];await update(R("state"),{phase:"playing",round:(+cur.round||0)+1,sessionRound:played+1,rankerUid:nextUid})}async function returnToLobby(){if(!host)throw Error("Only the host can return everyone to the lobby.");await update(R("state"),{phase:"lobby",sessionRound:0,rankerUid:null,order:null});await remove(R("scores"))}async function exitRoom(toMain){if(room){if(host){if(!(await CHIF.ui.confirm("Leaving as host will close this room for everyone. Continue?")))return false;clearSession();stopPresence();await remove(ref(db,"rooms/"+room))}else{clearSession();stopPresence();await remove(ref(db,"rooms/"+room+"/players/"+uid))}}else{clearSession();stopPresence()}clearSubs();idSusDone="";idSusFinalDone="";room="";host=false;state={};players={};pub={};secret={};votes={};vstat={};scoreData={};scoreOpen=false;err="";screen=toMain?"home":"start";if(toMain)CHIF.nav.goHome();else render();return true}
 async function goMainMenu(){await exitRoom(true)}
 function roomUnavailable(){clearSession();stopPresence();clearSubs();idSusDone="";idSusFinalDone="";room="";host=false;state={};players={};pub={};secret={};votes={};vstat={};scoreData={};scoreOpen=false;screen="home";location.reload()}
-async function close(){if(!host||!confirm("Close the room and delete player cards and selfies?"))return;clearSession();stopPresence();await remove(ref(db,"rooms/"+room));clearSubs();room="";state={};players={};screen="home";render()}
+async function close(){if(!host||!(await CHIF.ui.confirm("Close the room and delete player cards and selfies?")))return;clearSession();stopPresence();await remove(ref(db,"rooms/"+room));clearSubs();room="";state={};players={};screen="home";render()}
 async function leave(){await exitRoom(false)}
 
 // BINGO GAME: isolated state/listeners so it cannot interfere with ID Game.
@@ -3307,7 +3298,7 @@ function bPlaySound(name){if(!name)return;bLastSoundFile=name;try{if(window.CHIF
 async function bCall(){if(!bRoom||bState.phase!=="playing")return;let claimAt=Date.now(),soundId=bMeta.sound?bChooseSound():null;if(soundId){bLastSoundClaim=claimAt;bPlaySound(soundId)}await update(ref(db,"rooms/"+bRoom+"/bingoState"),{phase:"claim",claimUid:uid,claimAt,soundId})}
 async function bAccept(){let t=Date.now(),soundId=bMeta.sound?"victoryscreech.mp3":null;bLastOutcomeSound=t;if(soundId)bPlaySound(soundId);await update(ref(db,"rooms/"+bRoom+"/bingoState"),{phase:"finished",winnerUid:bState.claimUid,outcomeSoundId:soundId,outcomeSoundAt:t})}
 async function bReject(){let t=Date.now(),soundId=bMeta.sound?"loser.mp3":null;bLastOutcomeSound=t;if(soundId)bPlaySound(soundId);await update(ref(db,"rooms/"+bRoom+"/bingoState"),{phase:"penalty",lastClaimName:bPlayers[bState.claimUid]?.name||"Player",outcomeSoundId:soundId,outcomeSoundAt:t});setTimeout(async()=>{if(bRoom){let s=await get(ref(db,"rooms/"+bRoom+"/bingoState"));if(s.val()?.phase==="penalty")await update(ref(db,"rooms/"+bRoom+"/bingoState"),{phase:"playing",claimUid:null,lastClaimName:null})}},4000)}
-document.addEventListener("click",async e=>{let home=e.target.closest("[data-bhome]");if(home){e.preventDefault();e.stopImmediatePropagation();bScreen="gate";bErr="";bRender();return}let x=e.target.closest("[data-b]");if(!x)return;e.preventDefault();e.stopImmediatePropagation();let a=x.dataset.b;bErr="";try{if(a==="main"||a==="leave"){if(bRoom){if(bHost)await update(ref(db,"rooms/"+bRoom+"/bingoState"),{phase:"closed"});stopPresence();await remove(ref(db,"rooms/"+bRoom+"/players/"+uid))}bMain();return}if(a==="back"){if(bRoom&&bHost&&bScreen==="library"){bScreen="lobby";bRender()}else if(bRoom){bErr="Leave the room to return to Bingo setup.";bRender()}else bMain();return}if(a==="joinform"){photo=null;inlineDraftPhoto="";inlineDraftName="";inlineProfileEdit=false;bScreen="join";bRender();return}if(a==="unlock"){if(!CHIF.auth?.isAdmin?.()){const em=document.getElementById("b-email")?.value||"",pw=document.getElementById("b-pass")?.value||"";try{await CHIF.auth.signInAdmin(em,pw);}catch(e){throw Error(CHIF.auth.friendlyErr(e));}}if(!uid)throw Error("Firebase is still signing in. Try again in a moment.");photo=null;inlineDraftPhoto="";inlineDraftName="";inlineProfileEdit=false;await bLoadLib();bScreen="library";bRender();return}if(a==="addperson"){let inp=document.getElementById("b-person-new"),n=(inp?.value||"").trim();if(!n)throw Error("Enter a person or category name.");if(bLib[n])throw Error("That category already exists.");bLib[n]=[];bEnabled[n]=true;await set(ref(db,"bingoLibrary/"+uid),bLib);if(inp)inp.value="";bRender();return}if(a==="addword"){let inp=document.getElementById("b-word-new"),w=(inp?.value||"").trim(),cat=document.getElementById("b-word-cat")?.value;if(!w)throw Error("Enter a Bingo phrase.");if(!Array.isArray(bLib[cat]))bLib[cat]=[];if(!bLib[cat].includes(w))bLib[cat].push(w);await set(ref(db,"bingoLibrary/"+uid),bLib);if(inp)inp.value="";bRender();return}if(a==="resetpack"){if(!confirm("Replace starter categories with the latest curated Bingo pack?"))return;const seed=bSeed();for(const n of Object.keys(seed)){bLib[n]=[...seed[n]];bEnabled[n]=true}await set(ref(db,"bingoLibrary/"+uid),bLib);try{localStorage.setItem(B_PACK_KEY,"1")}catch(_){}bRender();return}if(a==="delcat"){let n=x.dataset.cat;if(B_NAMES.includes(n))throw Error("Starter categories stay available; remove custom categories here.");if(!confirm("Remove "+n+" and all its saved phrases?"))return;delete bLib[n];delete bEnabled[n];await set(ref(db,"bingoLibrary/"+uid),bLib);bRender();return}if(a==="delword"){bLib[x.dataset.cat].splice(+x.dataset.i,1);await set(ref(db,"bingoLibrary/"+uid),bLib);bRender();return}if(a==="size"){bSize=+x.dataset.v;bRender();return}if(a==="create"){await bCreate();return}if(a==="joinform"){bScreen="join";bRender();return}if(a==="join"){await bJoin();return}if(a==="roomsize"){if(!bHost)throw Error("Only the host can choose card size.");bMeta.size=+x.dataset.v;await update(ref(db,"rooms/"+bRoom+"/meta"),{size:bMeta.size});await update(ref(db,"rooms/"+bRoom+"/bingoState"),{size:bMeta.size});bRender();return}if(a==="start"||a==="again"){if(!bHost)throw Error("Only the host can start another round.");await bStart();return}if(a==="returnlobby"){await bReturnLobby();bRender();return}if(a==="edit-settings"){if(!bHost)throw Error("Only the host can edit settings.");await bLoadLib();let chosen=new Set(Array.isArray(bMeta.enabled)?bMeta.enabled:[]);Object.keys(bLib).forEach(n=>bEnabled[n]=chosen.has(n));bSize=+bMeta.size||5;bSound=!!bMeta.sound;bScreen="library";bRender();return}if(a==="save-settings"){await bSaveSettings();bRender();return}if(a==="mark"){await bToggle(+x.dataset.i);return}if(a==="call"){await bCall();return}if(a==="soundtest"){bPlaySound(bChooseSound());return}if(a==="accept"){if(bHost)await bAccept();return}if(a==="reject"){if(bHost)await bReject();return}if(a==="close"){if(bHost)await update(ref(db,"rooms/"+bRoom+"/bingoState"),{phase:"closed"});bMain();return}}catch(q){bErr=q.message||"Bingo could not be updated.";bRender()}},true);
+document.addEventListener("click",async e=>{let home=e.target.closest("[data-bhome]");if(home){e.preventDefault();e.stopImmediatePropagation();bScreen="gate";bErr="";bRender();return}let x=e.target.closest("[data-b]");if(!x)return;e.preventDefault();e.stopImmediatePropagation();let a=x.dataset.b;bErr="";try{if(a==="main"||a==="leave"){if(bRoom){if(bHost)await update(ref(db,"rooms/"+bRoom+"/bingoState"),{phase:"closed"});stopPresence();await remove(ref(db,"rooms/"+bRoom+"/players/"+uid))}bMain();return}if(a==="back"){if(bRoom&&bHost&&bScreen==="library"){bScreen="lobby";bRender()}else if(bRoom){bErr="Leave the room to return to Bingo setup.";bRender()}else bMain();return}if(a==="joinform"){photo=null;inlineDraftPhoto="";inlineDraftName="";inlineProfileEdit=false;bScreen="join";bRender();return}if(a==="unlock"){if(!CHIF.auth?.isAdmin?.()){const em=document.getElementById("b-email")?.value||"",pw=document.getElementById("b-pass")?.value||"";try{await CHIF.auth.signInAdmin(em,pw);}catch(e){throw Error(CHIF.auth.friendlyErr(e));}}if(!uid)throw Error("Firebase is still signing in. Try again in a moment.");photo=null;inlineDraftPhoto="";inlineDraftName="";inlineProfileEdit=false;await bLoadLib();bScreen="library";bRender();return}if(a==="addperson"){let inp=document.getElementById("b-person-new"),n=(inp?.value||"").trim();if(!n)throw Error("Enter a person or category name.");if(bLib[n])throw Error("That category already exists.");bLib[n]=[];bEnabled[n]=true;await set(ref(db,"bingoLibrary/"+uid),bLib);if(inp)inp.value="";bRender();return}if(a==="addword"){let inp=document.getElementById("b-word-new"),w=(inp?.value||"").trim(),cat=document.getElementById("b-word-cat")?.value;if(!w)throw Error("Enter a Bingo phrase.");if(!Array.isArray(bLib[cat]))bLib[cat]=[];if(!bLib[cat].includes(w))bLib[cat].push(w);await set(ref(db,"bingoLibrary/"+uid),bLib);if(inp)inp.value="";bRender();return}if(a==="resetpack"){if(!(await CHIF.ui.confirm("Replace starter categories with the latest curated Bingo pack?")))return;const seed=bSeed();for(const n of Object.keys(seed)){bLib[n]=[...seed[n]];bEnabled[n]=true}await set(ref(db,"bingoLibrary/"+uid),bLib);try{localStorage.setItem(B_PACK_KEY,"1")}catch(_){}bRender();return}if(a==="delcat"){let n=x.dataset.cat;if(B_NAMES.includes(n))throw Error("Starter categories stay available; remove custom categories here.");if(!(await CHIF.ui.confirm("Remove "+n+" and all its saved phrases?")))return;delete bLib[n];delete bEnabled[n];await set(ref(db,"bingoLibrary/"+uid),bLib);bRender();return}if(a==="delword"){bLib[x.dataset.cat].splice(+x.dataset.i,1);await set(ref(db,"bingoLibrary/"+uid),bLib);bRender();return}if(a==="size"){bSize=+x.dataset.v;bRender();return}if(a==="create"){await bCreate();return}if(a==="joinform"){bScreen="join";bRender();return}if(a==="join"){await bJoin();return}if(a==="roomsize"){if(!bHost)throw Error("Only the host can choose card size.");bMeta.size=+x.dataset.v;await update(ref(db,"rooms/"+bRoom+"/meta"),{size:bMeta.size});await update(ref(db,"rooms/"+bRoom+"/bingoState"),{size:bMeta.size});bRender();return}if(a==="start"||a==="again"){if(!bHost)throw Error("Only the host can start another round.");await bStart();return}if(a==="returnlobby"){await bReturnLobby();bRender();return}if(a==="edit-settings"){if(!bHost)throw Error("Only the host can edit settings.");await bLoadLib();let chosen=new Set(Array.isArray(bMeta.enabled)?bMeta.enabled:[]);Object.keys(bLib).forEach(n=>bEnabled[n]=chosen.has(n));bSize=+bMeta.size||5;bSound=!!bMeta.sound;bScreen="library";bRender();return}if(a==="save-settings"){await bSaveSettings();bRender();return}if(a==="mark"){await bToggle(+x.dataset.i);return}if(a==="call"){await bCall();return}if(a==="soundtest"){bPlaySound(bChooseSound());return}if(a==="accept"){if(bHost)await bAccept();return}if(a==="reject"){if(bHost)await bReject();return}if(a==="close"){if(bHost)await update(ref(db,"rooms/"+bRoom+"/bingoState"),{phase:"closed"});bMain();return}}catch(q){bErr=q.message||"Bingo could not be updated.";bRender()}},true);
 document.addEventListener("change",async e=>{if(e.target.id==="b-who-select"){bPickWho(e.target.value).catch(q=>{bErr=q.message||"Could not save your selection.";bRender()});return}if(e.target.dataset.bcat){bEnabled[e.target.dataset.bcat]=e.target.checked;bRender();return}if(e.target.id==="b-sound")bSound=e.target.checked;if(e.target.id==="b-room-sound"&&bRoom&&bHost){bMeta.sound=e.target.checked;update(ref(db,"rooms/"+bRoom+"/meta"),{sound:bMeta.sound}).catch(q=>{bErr=q.message;bRender()})}},true);
 document.addEventListener("keydown",e=>{if(e.key!=="Enter"||bScreen!=="library")return;if(e.target.id==="b-word-new"){e.preventDefault();document.querySelector("[data-b='addword']")?.click()}else if(e.target.id==="b-person-new"){e.preventDefault();document.querySelector("[data-b='addperson']")?.click()}},true);
 // The entry screen offers create and join; setup is password-gated for hosts.
@@ -3515,7 +3506,7 @@ async function cbCheckClaim(){if(!cbHost||cbState.phase!=="claim")return;let id=
 async function cbAdvance(){if(!cbHost||cbState.phase!=="award")throw Error("Only the host can advance the round.");await cbUpdate({phase:"playing",round:Math.min(3,(+cbState.round||1)+1),claimUid:null,claimCard:null,claimAt:null})}
 async function cbReturnLobby(){if(!cbHost)throw Error("Only the host can return everyone to the lobby.");await cbUpdate({phase:"waiting",round:1,roundWinners:[],calls:[],claimUid:null,claimCard:null,winnerUid:null,winnerCard:null,lastClaimUid:null,outcomeSoundId:null,outcomeSoundAt:null})}
 async function cbLeave(){if(cbRoom){if(cbHost)await cbUpdate({phase:"closed"});stopPresence();await remove(ref(db,"rooms/"+cbRoom+"/players/"+uid))}cbMain()}
-document.addEventListener("click",async e=>{let home=e.target.closest("[data-cbhome]");if(home){e.preventDefault();e.stopImmediatePropagation();cbScreen="start";cbErr="";cbRender();return}let x=e.target.closest("[data-cb]");if(!x)return;e.preventDefault();e.stopImmediatePropagation();let a=x.dataset.cb;cbErr="";try{if(a==="main"){if(cbRoom&&!confirm(cbHost?"Leave and close this room for everyone?":"Leave this room?"))return;await cbLeave();return}if(a==="back"){if(cbScreen==="hostform"||cbScreen==="joinform"){cbScreen="start";cbRender();return}if(cbRoom){if(confirm(cbHost?"Leave and close this room for everyone?":"Leave this room?"))await cbLeave();return}cbMain();return}if(a==="hostform"){photo=null;inlineDraftPhoto="";inlineDraftName="";inlineProfileEdit=false;cbName="";cbMode="british";cbCardCount=1;cbScreen="hostform";cbRender();return}if(a==="joinform"){photo=null;inlineDraftPhoto="";inlineDraftName="";inlineProfileEdit=false;cbName="";cbJoinCode="";cbCardCount=1;cbScreen="joinform";cbRender();return}if(a==="mode"){cbMode=x.dataset.v;cbRender();return}if(a==="create"){cbVoice=document.getElementById("cb-voice")?.checked??true;cbSounds=document.getElementById("cb-sounds")?.checked??true;cbAutoMark=document.getElementById("cb-auto")?.checked??true;cbAutoCall=document.getElementById("cb-auto-call")?.checked??true;cbCallPause=+(document.getElementById("cb-pause")?.value||5);await cbCreate();return}if(a==="join"){await cbJoin();return}if(a==="count"){if(cbRoom)await cbSetCount(+x.dataset.d);else{cbCardCount=Math.max(1,Math.min(4,cbCardCount+(+x.dataset.d)));cbRender()}return}if(a==="setmode"){if(!cbHost)throw Error("Only the host can select the Bingo mode.");cbMeta.classicMode=x.dataset.v;await update(ref(db,"rooms/"+cbRoom+"/meta"),{classicMode:cbMeta.classicMode});await cbUpdate({mode:cbMeta.classicMode});cbRender();return}if(a==="start"){if(!cbHost)throw Error("Only the host can start the game.");await cbStart();return}if(a==="next"){if(!cbHost)throw Error("Only the host calls the numbers.");await cbDraw();return}if(a==="mark"){await cbMark(+x.dataset.card,+x.dataset.cell);return}if(a==="bingo"){await cbCallBingo(+x.dataset.card);return}if(a==="check"){await cbCheckClaim();return}if(a==="advance"){await cbAdvance();return}if(a==="layout"){cbGridMode=x.dataset.v==="grid2"?"grid2":"stack";try{localStorage.setItem("cb_grid_mode_v1",cbGridMode)}catch(_){}cbRender();return}if(a==="sticky-tog"){cbStickyCalls=!cbStickyCalls;cbRender();return}if(a==="poss-tog"){cbShowPoss=!cbShowPoss;try{localStorage.setItem("cb_show_poss_v1",cbShowPoss?"1":"0")}catch(_){}cbRender();return}if(a==="left-tog"){cbShowLeft=!cbShowLeft;try{localStorage.setItem("cb_show_left_v1",cbShowLeft?"1":"0")}catch(_){}cbRender();return}if(a==="returnlobby"){await cbReturnLobby();return}}catch(q){cbErr=q.message||"Classic Bingo could not be updated.";cbRender()}},true);
+document.addEventListener("click",async e=>{let home=e.target.closest("[data-cbhome]");if(home){e.preventDefault();e.stopImmediatePropagation();cbScreen="start";cbErr="";cbRender();return}let x=e.target.closest("[data-cb]");if(!x)return;e.preventDefault();e.stopImmediatePropagation();let a=x.dataset.cb;cbErr="";try{if(a==="main"){if(cbRoom&&!(await CHIF.ui.confirm(cbHost?"Leave and close this room for everyone?":"Leave this room?")))return;await cbLeave();return}if(a==="back"){if(cbScreen==="hostform"||cbScreen==="joinform"){cbScreen="start";cbRender();return}if(cbRoom){if((await CHIF.ui.confirm(cbHost?"Leave and close this room for everyone?":"Leave this room?")))await cbLeave();return}cbMain();return}if(a==="hostform"){photo=null;inlineDraftPhoto="";inlineDraftName="";inlineProfileEdit=false;cbName="";cbMode="british";cbCardCount=1;cbScreen="hostform";cbRender();return}if(a==="joinform"){photo=null;inlineDraftPhoto="";inlineDraftName="";inlineProfileEdit=false;cbName="";cbJoinCode="";cbCardCount=1;cbScreen="joinform";cbRender();return}if(a==="mode"){cbMode=x.dataset.v;cbRender();return}if(a==="create"){cbVoice=document.getElementById("cb-voice")?.checked??true;cbSounds=document.getElementById("cb-sounds")?.checked??true;cbAutoMark=document.getElementById("cb-auto")?.checked??true;cbAutoCall=document.getElementById("cb-auto-call")?.checked??true;cbCallPause=+(document.getElementById("cb-pause")?.value||5);await cbCreate();return}if(a==="join"){await cbJoin();return}if(a==="count"){if(cbRoom)await cbSetCount(+x.dataset.d);else{cbCardCount=Math.max(1,Math.min(4,cbCardCount+(+x.dataset.d)));cbRender()}return}if(a==="setmode"){if(!cbHost)throw Error("Only the host can select the Bingo mode.");cbMeta.classicMode=x.dataset.v;await update(ref(db,"rooms/"+cbRoom+"/meta"),{classicMode:cbMeta.classicMode});await cbUpdate({mode:cbMeta.classicMode});cbRender();return}if(a==="start"){if(!cbHost)throw Error("Only the host can start the game.");await cbStart();return}if(a==="next"){if(!cbHost)throw Error("Only the host calls the numbers.");await cbDraw();return}if(a==="mark"){await cbMark(+x.dataset.card,+x.dataset.cell);return}if(a==="bingo"){await cbCallBingo(+x.dataset.card);return}if(a==="check"){await cbCheckClaim();return}if(a==="advance"){await cbAdvance();return}if(a==="layout"){cbGridMode=x.dataset.v==="grid2"?"grid2":"stack";try{localStorage.setItem("cb_grid_mode_v1",cbGridMode)}catch(_){}cbRender();return}if(a==="sticky-tog"){cbStickyCalls=!cbStickyCalls;cbRender();return}if(a==="poss-tog"){cbShowPoss=!cbShowPoss;try{localStorage.setItem("cb_show_poss_v1",cbShowPoss?"1":"0")}catch(_){}cbRender();return}if(a==="left-tog"){cbShowLeft=!cbShowLeft;try{localStorage.setItem("cb_show_left_v1",cbShowLeft?"1":"0")}catch(_){}cbRender();return}if(a==="returnlobby"){await cbReturnLobby();return}}catch(q){cbErr=q.message||"Classic Bingo could not be updated.";cbRender()}},true);
 document.addEventListener("input",e=>{if(e.target.id==="id-name"&&(cbScreen==="hostform"||cbScreen==="joinform"))cbName=e.target.value;if(e.target.id==="cb-code"&&cbScreen==="joinform")cbJoinCode=e.target.value},true);
 document.addEventListener("change",e=>{if(e.target.id==="cb-opt-poss"){cbShowPoss=e.target.checked;try{localStorage.setItem("cb_show_poss_v1",cbShowPoss?"1":"0")}catch(_){}return}if(e.target.id==="cb-opt-left"){cbShowLeft=e.target.checked;try{localStorage.setItem("cb_show_left_v1",cbShowLeft?"1":"0")}catch(_){}return}if(e.target.id==="cb-voice")cbVoice=e.target.checked;if(e.target.id==="cb-sounds")cbSounds=e.target.checked;if(e.target.id==="cb-room-voice"&&cbHost){cbMeta.classicVoice=e.target.checked;update(ref(db,"rooms/"+cbRoom+"/meta"),{classicVoice:cbMeta.classicVoice}).catch(q=>{cbErr=q.message;cbRender()})}if(e.target.id==="cb-room-sounds"&&cbHost){cbMeta.classicSounds=e.target.checked;update(ref(db,"rooms/"+cbRoom+"/meta"),{classicSounds:cbMeta.classicSounds}).catch(q=>{cbErr=q.message;cbRender()})}if(e.target.id==="cb-auto")cbAutoMark=e.target.checked;if(e.target.id==="cb-room-auto"&&cbHost){cbMeta.classicAutoMark=e.target.checked;update(ref(db,"rooms/"+cbRoom+"/meta"),{classicAutoMark:cbMeta.classicAutoMark}).catch(q=>{cbErr=q.message;cbRender()})}if(e.target.id==="cb-auto-call")cbAutoCall=e.target.checked;if(e.target.id==="cb-room-auto-call"&&cbHost){cbMeta.classicAutoCall=e.target.checked;update(ref(db,"rooms/"+cbRoom+"/meta"),{classicAutoCall:cbMeta.classicAutoCall}).then(cbScheduleAuto).catch(q=>{cbErr=q.message;cbRender()})}if(e.target.id==="cb-pause")cbCallPause=+e.target.value;if(e.target.id==="cb-room-pause"&&cbHost){cbMeta.classicCallPause=+e.target.value;update(ref(db,"rooms/"+cbRoom+"/meta"),{classicCallPause:cbMeta.classicCallPause}).then(cbScheduleAuto).catch(q=>{cbErr=q.message;cbRender()})}},true);
 
@@ -3940,10 +3931,10 @@ document.addEventListener("click",async e=>{
   e.preventDefault();e.stopImmediatePropagation();
   let a=x.dataset.nhie;nhieErr="";
   try{
-    if(a==="main"){if(nhieRoom&&!confirm(nhieHost?"Leave and close this room for everyone?":"Leave this room?"))return;await nhieLeave();return}
+    if(a==="main"){if(nhieRoom&&!(await CHIF.ui.confirm(nhieHost?"Leave and close this room for everyone?":"Leave this room?")))return;await nhieLeave();return}
     if(a==="back"){
       if(nhieScreen==="create"||nhieScreen==="join"){nhieScreen="start";nhieRender();return}
-      if(nhieRoom){if(confirm(nhieHost?"Leave and close this room for everyone?":"Leave this room?"))await nhieLeave();return}
+      if(nhieRoom){if((await CHIF.ui.confirm(nhieHost?"Leave and close this room for everyone?":"Leave this room?")))await nhieLeave();return}
       nhieMain();return;
     }
     if(a==="hostform"){photo=null;inlineDraftPhoto="";inlineDraftName="";inlineProfileEdit=false;nhieScreen="create";nhieRender();return}
@@ -3957,10 +3948,10 @@ document.addEventListener("click",async e=>{
     if(a==="reveal"){await nhieReveal();return}
     if(a==="next"){await nhieStartReprompt();return}
     if(a==="skip-reprompt"){if(nhieHost)await nhieLaunchCountdown((+nhieState.round||1)+1,"Now for the next confession…");return}
-    if(a==="endgame"){if(confirm("End the game now and show the final results?"))await nhieEndGame();return}
+    if(a==="endgame"){if((await CHIF.ui.confirm("End the game now and show the final results?")))await nhieEndGame();return}
     if(a==="returnlobby"){await nhieReturnLobby();return}
-    if(a==="close"){if(nhieHost&&confirm("Close this room for everyone?"))await nhieLeave();return}
-    if(a==="leave"){if(!nhieRoom||confirm(nhieHost?"Leave and close this room for everyone?":"Leave this room?"))await nhieLeave();return}
+    if(a==="close"){if(nhieHost&&(await CHIF.ui.confirm("Close this room for everyone?")))await nhieLeave();return}
+    if(a==="leave"){if(!nhieRoom||(await CHIF.ui.confirm(nhieHost?"Leave and close this room for everyone?":"Leave this room?")))await nhieLeave();return}
     if(a==="scoreboard"){nhieScoreOpen=true;nhieRender();return}
     if(a==="scoreboard-close"){if(e.target===x){nhieScoreOpen=false;nhieRender()}return}
   }catch(q){
@@ -4615,11 +4606,11 @@ document.addEventListener("click",async e=>{
   e.preventDefault();e.stopImmediatePropagation();
   let a=x.dataset.imp;impErr="";
   try{
-    if(a==="main"){if(impRoom&&!confirm(impHost?"Leave and close this room for everyone?":"Leave this room?"))return;await impLeave();return}
+    if(a==="main"){if(impRoom&&!(await CHIF.ui.confirm(impHost?"Leave and close this room for everyone?":"Leave this room?")))return;await impLeave();return}
     if(a==="back"){
       if(impScreen==="create"||impScreen==="join"){impScreen="start";impRender();return}
       if(impScreen==="start"&&uiFromHub==="impostor"){impScreen="";uiOpenHub("impostor");return}
-      if(impRoom){if(confirm(impHost?"Leave and close this room for everyone?":"Leave this room?"))await impLeave();return}
+      if(impRoom){if((await CHIF.ui.confirm(impHost?"Leave and close this room for everyone?":"Leave this room?")))await impLeave();return}
       impMain();return;
     }
     if(a==="hostform"){photo=null;inlineDraftPhoto="";inlineDraftName="";inlineProfileEdit=false;impScreen="create";impRender();return}
@@ -4663,10 +4654,10 @@ document.addEventListener("click",async e=>{
     if(a==="vclear"){impPickImps=[];impPickJester="";impVoteMsg="";impRender();return}
     if(a==="submit-vote"){await impSubmitVote();return}
     if(a==="force-reveal"){await impLaunchCountdown(+impState.round||1);return}
-    if(a==="endgame"){if(confirm("End the game now and show the winners & losers?"))await impEndGame();return}
+    if(a==="endgame"){if((await CHIF.ui.confirm("End the game now and show the winners & losers?")))await impEndGame();return}
     if(a==="returnlobby"){await impReturnLobby();return}
-    if(a==="close"){if(impHost&&confirm("Close this room for everyone?"))await impLeave();return}
-    if(a==="leave"){if(!impRoom||confirm(impHost?"Leave and close this room for everyone?":"Leave this room?"))await impLeave();return}
+    if(a==="close"){if(impHost&&(await CHIF.ui.confirm("Close this room for everyone?")))await impLeave();return}
+    if(a==="leave"){if(!impRoom||(await CHIF.ui.confirm(impHost?"Leave and close this room for everyone?":"Leave this room?")))await impLeave();return}
     if(a==="scoreboard"){impScoreOpen=true;impRender();return}
     if(a==="scoreboard-close"){if(e.target===x){impScoreOpen=false;impRender()}return}
   }catch(q){
@@ -5356,44 +5347,44 @@ document.addEventListener("click",async e=>{
   if(a==="leave"){
     chifGmMenuOpen=false;
     if(c.kind==="f7"){
-      if(f7Room){if(!confirm(f7Host?"Close this Flip 7 room for everyone?":"Leave this room?"))return;await f7OnLeave();return}
+      if(f7Room){if(!(await CHIF.ui.confirm(f7Host?"Close this Flip 7 room for everyone?":"Leave this room?")))return;await f7OnLeave();return}
       f7StopTimers();chifApplyGameModeClasses(false,false);f7Off=null;f7Screen="off-setup";f7Render();return;
     }
     if(c.kind==="bb"){
-      if(bbRoom){if(!confirm(bbHost?"Close this Bomb Busters room for everyone?":"Leave this room?"))return;await bbOnLeave();return}
+      if(bbRoom){if(!(await CHIF.ui.confirm(bbHost?"Close this Bomb Busters room for everyone?":"Leave this room?")))return;await bbOnLeave();return}
       bbStopTimers();chifApplyGameModeClasses(false,false);bbOff=null;bbScreen="off-setup";bbRender();return;
     }
     if(c.kind==="trq"){
-      if(trqRoom){if(!confirm(trqHost?"Close this Trap Quest room for everyone?":"Leave this room?"))return;await trqOnLeave();return}
+      if(trqRoom){if(!(await CHIF.ui.confirm(trqHost?"Close this Trap Quest room for everyone?":"Leave this room?")))return;await trqOnLeave();return}
       trqStopTimers();trqStopCanvas();chifApplyGameModeClasses(false,false);trqOff=null;trqScreen="off-setup";trqRender();return;
     }
     if(c.kind==="ctr"){
-      if(ctrRoom){if(!confirm(ctrHost?"Close this Chif Traps Runs room for everyone?":"Leave this room?"))return;await ctrOnLeave();return}
+      if(ctrRoom){if(!(await CHIF.ui.confirm(ctrHost?"Close this Chif Traps Runs room for everyone?":"Leave this room?")))return;await ctrOnLeave();return}
       ctrStopLoop();chifApplyGameModeClasses(false,false);ctrState=null;ctrScreen="off-setup";ctrRender();return;
     }
     if(c.kind==="mn"){
-      if(mnRoom){if(!confirm(mnHost?"Close this Chifopoly table for everyone?":"Leave this table?"))return;await mnOnLeave();return}
+      if(mnRoom){if(!(await CHIF.ui.confirm(mnHost?"Close this Chifopoly table for everyone?":"Leave this table?")))return;await mnOnLeave();return}
       mnStopAll();mnScreen="off-setup";mnRender();return;
     }
     if(c.kind==="ek"){
-      if(ekRoom){if(!confirm(ekHost?"Close this Exploding Kittens room for everyone?":"Leave this room?"))return;await ekOnLeave();return}
+      if(ekRoom){if(!(await CHIF.ui.confirm(ekHost?"Close this Exploding Kittens room for everyone?":"Leave this room?")))return;await ekOnLeave();return}
       ekStopTimers();ek2ClearClasses();chifApplyGameModeClasses(false,false);ekOff=null;ekModal=null;ekScreen="off-setup";ekRender();return;
     }
     if(c.kind==="cg"){
-      if(cgRoom){if(!confirm(cgHost?"Close this Card Table room?":"Leave this room?"))return;await cgLeave();return}
+      if(cgRoom){if(!(await CHIF.ui.confirm(cgHost?"Close this Card Table room?":"Leave this room?")))return;await cgLeave();return}
       chifApplyGameModeClasses(false,false);cgScreen="uno-off-setup";cgRender();return;
     }
     return;
   }
   if(a==="home"){
     chifGmMenuOpen=false;
-    if(c.kind==="f7"){if(f7Room&&!confirm(f7Host?"Close this room for everyone?":"Leave this room?"))return;if(f7Room){await f7OnLeave();return}f7StopAll();if(window.CHIF_OPEN_HOME)window.CHIF_OPEN_HOME();return}
-    if(c.kind==="bb"){if(bbRoom&&!confirm(bbHost?"Close this room for everyone?":"Leave this room?"))return;if(bbRoom){await bbOnLeave();return}bbStopAll();if(window.CHIF_OPEN_HOME)window.CHIF_OPEN_HOME();return}
-    if(c.kind==="trq"){if(trqRoom&&!confirm(trqHost?"Close this room for everyone?":"Leave this room?"))return;if(trqRoom){await trqOnLeave();return}trqStopAll();if(window.CHIF_OPEN_HOME)window.CHIF_OPEN_HOME();return}
-    if(c.kind==="ctr"){if(ctrRoom&&!confirm(ctrHost?"Close this room for everyone?":"Leave this room?"))return;if(ctrRoom){await ctrOnLeave();return}ctrStopAll();if(window.CHIF_OPEN_HOME)window.CHIF_OPEN_HOME();return}
-    if(c.kind==="mn"){if(mnRoom&&!confirm(mnHost?"Close this table for everyone?":"Leave this table?"))return;if(mnRoom){await mnOnLeave();return}mnStopAll();if(window.CHIF_OPEN_HOME)window.CHIF_OPEN_HOME();return}
-    if(c.kind==="ek"){if(ekRoom&&!confirm(ekHost?"Close this room for everyone?":"Leave this room?"))return;if(ekRoom){await ekOnLeave();return}ekStopAll();if(window.CHIF_OPEN_HOME)window.CHIF_OPEN_HOME();return}
-    if(c.kind==="cg"){if(cgRoom&&!confirm(cgHost?"Close this room for everyone?":"Leave this room?"))return;if(cgRoom){await cgLeave();return}cgMain();return}
+    if(c.kind==="f7"){if(f7Room&&!(await CHIF.ui.confirm(f7Host?"Close this room for everyone?":"Leave this room?")))return;if(f7Room){await f7OnLeave();return}f7StopAll();if(window.CHIF_OPEN_HOME)window.CHIF_OPEN_HOME();return}
+    if(c.kind==="bb"){if(bbRoom&&!(await CHIF.ui.confirm(bbHost?"Close this room for everyone?":"Leave this room?")))return;if(bbRoom){await bbOnLeave();return}bbStopAll();if(window.CHIF_OPEN_HOME)window.CHIF_OPEN_HOME();return}
+    if(c.kind==="trq"){if(trqRoom&&!(await CHIF.ui.confirm(trqHost?"Close this room for everyone?":"Leave this room?")))return;if(trqRoom){await trqOnLeave();return}trqStopAll();if(window.CHIF_OPEN_HOME)window.CHIF_OPEN_HOME();return}
+    if(c.kind==="ctr"){if(ctrRoom&&!(await CHIF.ui.confirm(ctrHost?"Close this room for everyone?":"Leave this room?")))return;if(ctrRoom){await ctrOnLeave();return}ctrStopAll();if(window.CHIF_OPEN_HOME)window.CHIF_OPEN_HOME();return}
+    if(c.kind==="mn"){if(mnRoom&&!(await CHIF.ui.confirm(mnHost?"Close this table for everyone?":"Leave this table?")))return;if(mnRoom){await mnOnLeave();return}mnStopAll();if(window.CHIF_OPEN_HOME)window.CHIF_OPEN_HOME();return}
+    if(c.kind==="ek"){if(ekRoom&&!(await CHIF.ui.confirm(ekHost?"Close this room for everyone?":"Leave this room?")))return;if(ekRoom){await ekOnLeave();return}ekStopAll();if(window.CHIF_OPEN_HOME)window.CHIF_OPEN_HOME();return}
+    if(c.kind==="cg"){if(cgRoom&&!(await CHIF.ui.confirm(cgHost?"Close this room for everyone?":"Leave this room?")))return;if(cgRoom){await cgLeave();return}cgMain();return}
   }
 },true);
 
@@ -8201,16 +8192,16 @@ document.addEventListener("click",async e=>{
   e.preventDefault();e.stopImmediatePropagation();
   let a=x.dataset.cg;cgErr="";
   try{
-    if(a==="main"){if(cgRoom&&!confirm(cgHost?"Leave and close this card table for everyone?":"Leave this card table?"))return;await cgLeave();return}
+    if(a==="main"){if(cgRoom&&!(await CHIF.ui.confirm(cgHost?"Leave and close this card table for everyone?":"Leave this card table?")))return;await cgLeave();return}
     if(a==="back"){
       if(cgScreen==="create"||cgScreen==="join"){cgScreen=cgMode==="uno"?"uno-on-start":"start";cgRender();return}
       if(cgScreen==="uno-on-start"||cgScreen==="uno-off-setup"){unoStopAiTimer();cgScreen="start";cgRender();return}
       if(cgScreen==="uno-off-game"||cgScreen==="uno-off-over"){
-        if(cgScreen==="uno-off-game"&&!confirm("Leave this UNO match and go back to setup?"))return;
+        if(cgScreen==="uno-off-game"&&!(await CHIF.ui.confirm("Leave this UNO match and go back to setup?")))return;
         unoStopAiTimer();if(fsActive)fsExit(true);document.body.classList.remove("uno-wide","tv-screen-on","tv-ctrl-on","tv-ctrl-land");document.documentElement.classList.remove("tv-ctrl-land-html");cgScoreOpen=false;unoWildPick=null;unoSwapPick=null;cgScreen="uno-off-setup";cgRender();return;
       }
       if(cgScreen==="start"){cgScreen="hub";cgRender();return}
-      if(cgRoom){if(confirm(cgHost?"Leave and close this card table for everyone?":"Leave this card table?"))await cgLeave();return}
+      if(cgRoom){if((await CHIF.ui.confirm(cgHost?"Leave and close this card table for everyone?":"Leave this card table?")))await cgLeave();return}
       cgMain();return;
     }
     if(a==="mode"){if(x.dataset.v==="blackjack"){casOpenGame("blackjack");return}if(x.dataset.v==="pokemontcg"){pkOpenGame();return}if(x.dataset.v==="flip7"){f7OpenGame();return}if(x.dataset.v==="explodingkittens"){ekOpenGame();return}if(x.dataset.v==="jokinghazard"){jhOpenGame();return}if(x.dataset.v==="cah"){cahOpenGame();return}if(x.dataset.v==="imnotdrunk"){indOpenGame();return}cgMode=x.dataset.v||"gofish";cgScreen="start";cgRender();return}
@@ -8435,10 +8426,10 @@ document.addEventListener("click",async e=>{
     if(a==="gf-respond"){await cgSendGoFishRespond();return}
     if(a==="scores"){cgScoreOpen=true;cgRender();return}
     if(a==="scores-close"){if(e.target===x){cgScoreOpen=false;cgRender()}return}
-    if(a==="endgame"){if(confirm("End the card game now and show the results?"))await cgEndGame();return}
+    if(a==="endgame"){if((await CHIF.ui.confirm("End the card game now and show the results?")))await cgEndGame();return}
     if(a==="returnlobby"){await cgReturnLobby();return}
-    if(a==="close"){if(cgHost&&confirm("Close this room for everyone?"))await cgLeave();return}
-    if(a==="leave"){if(!cgRoom||confirm(cgHost?"Leave and close this room for everyone?":"Leave this room?"))await cgLeave();return}
+    if(a==="close"){if(cgHost&&(await CHIF.ui.confirm("Close this room for everyone?")))await cgLeave();return}
+    if(a==="leave"){if(!cgRoom||(await CHIF.ui.confirm(cgHost?"Leave and close this room for everyone?":"Leave this room?")))await cgLeave();return}
   }catch(q){
     cgErr=q.message||"Card game could not be updated.";
     cgRender();
@@ -11328,13 +11319,13 @@ document.addEventListener("click",async e=>{
   let a=x.dataset.rof;rofErr="";
   try{
     if(a==="main"){
-      if(rofRoom&&!confirm(rofHost?"Leave and close this room for everyone?":"Leave this room?"))return;
+      if(rofRoom&&!(await CHIF.ui.confirm(rofHost?"Leave and close this room for everyone?":"Leave this room?")))return;
       await rofLeave();return;
     }
     if(a==="back"){
       if(rofScreen==="create"||rofScreen==="join"){rofScreen="start";rofRender();return}
       if((rofScreen==="start"||rofScreen==="offline")&&uiFromHub==="rof"){rofScreen="";uiOpenHub("rof");return}
-      if(rofRoom){if(confirm(rofHost?"Leave and close this room for everyone?":"Leave this room?"))await rofLeave();return}
+      if(rofRoom){if((await CHIF.ui.confirm(rofHost?"Leave and close this room for everyone?":"Leave this room?")))await rofLeave();return}
       rofMain();return;
     }
     if(a==="hostform"){photo=null;inlineDraftPhoto="";inlineDraftName="";inlineProfileEdit=false;rofScreen="create";rofRender();return}
@@ -11375,10 +11366,10 @@ document.addEventListener("click",async e=>{
     }
     if(a==="restart"){
       if(rofScreen==="offline"){
-        if(!rofOff||rofOff.finished||rofOff.modal?.isFinalKing||confirm("Shuffle and start a new Ring of Fire?")){rofNewOfflineGame();rofRender()}
+        if(!rofOff||rofOff.finished||rofOff.modal?.isFinalKing||(await CHIF.ui.confirm("Shuffle and start a new Ring of Fire?"))){rofNewOfflineGame();rofRender()}
       }else{
         if(!rofHost)return;
-        if(rofState.phase==="finished"||rofState.activeDraw?.isFinalKing||confirm("Deal a fresh Ring of Fire for everyone?"))await rofDealOnline();
+        if(rofState.phase==="finished"||rofState.activeDraw?.isFinalKing||(await CHIF.ui.confirm("Deal a fresh Ring of Fire for everyone?")))await rofDealOnline();
       }
       return;
     }
@@ -11388,8 +11379,8 @@ document.addEventListener("click",async e=>{
     if(a==="rules"){rofRulesOpen=true;rofRender();return}
     if(a==="rules-close"){if(e.target===x){rofRulesOpen=false;rofRender()}return}
     if(a==="returnlobby"){await rofReturnLobby();return}
-    if(a==="close"){if(rofHost&&confirm("Close this room for everyone?"))await rofLeave();return}
-    if(a==="leave"){if(!rofRoom||confirm(rofHost?"Leave and close this room for everyone?":"Leave this room?"))await rofLeave();return}
+    if(a==="close"){if(rofHost&&(await CHIF.ui.confirm("Close this room for everyone?")))await rofLeave();return}
+    if(a==="leave"){if(!rofRoom||(await CHIF.ui.confirm(rofHost?"Leave and close this room for everyone?":"Leave this room?")))await rofLeave();return}
   }catch(q){
     rofErr=q.message||"Ring of Fire could not be updated.";
     rofRender();
@@ -11577,7 +11568,7 @@ async function bgResetRanks(){
     try{await CHIF.auth.signInAdmin(em,pw);}
     catch(err){bgResetErr=CHIF.auth.friendlyErr(err);bgRender();return;}
   }
-  if(!confirm("Reset all Board Games & Chess ELO ranks permanently?"))return;
+  if(!(await CHIF.ui.confirm("Reset all Board Games & Chess ELO ranks permanently?")))return;
   bgRanks={};
   bgSaveLocalRanks({});
   bgResetPromptOpen=false;bgResetPwDraft="";bgResetErr="";
@@ -12999,10 +12990,10 @@ function bgChClickOffline(sqIdx){
   }
   if(legal.some(m=>m.from===sqIdx)){bgChSel=bgChSel===sqIdx?-1:sqIdx;bgRender()}
 }
-function bgChResignOffline(){
+async function bgChResignOffline(){
   const g=bgOff;if(!g||g.game!=="chess"||g.winnerIdx!=null||g.draw)return;
   const resignSide=g.isAi?g.humanSide:g.turnIdx;
-  if(!confirm(g.players[resignSide].name+", resign this Chess game?"))return;
+  if(!(await CHIF.ui.confirm(g.players[resignSide].name+", resign this Chess game?")))return;
   bgStopAi();
   const winSide=1-resignSide;
   g.winnerIdx=winSide;g.endReason="resign";
@@ -14020,13 +14011,13 @@ document.addEventListener("click",async e=>{
   e.preventDefault();e.stopImmediatePropagation();
   let a=x.dataset.bg;bgErr="";
   try{
-    if(a==="main"){if(bgRoom&&!confirm(bgHost?"Leave and close this board game room for everyone?":"Leave this room?"))return;await bgLeave();return}
+    if(a==="main"){if(bgRoom&&!(await CHIF.ui.confirm(bgHost?"Leave and close this board game room for everyone?":"Leave this room?")))return;await bgLeave();return}
     if(a==="back"){
       if(bgScreen==="create"||bgScreen==="join"){bgScreen="on-start";bgRender();return}
       if(bgScreen==="on-start"||bgScreen==="off-setup"){bgScreen="game-mode";bgRender();return}
-      if(bgScreen==="off-play"){if(confirm("Exit this game?")){bgScreen="off-setup";bgClearAnim();bgStopAi();bgResetChEnd();bgChSel=-1;bgChPromo=null;bgRender()}return}
+      if(bgScreen==="off-play"){if((await CHIF.ui.confirm("Exit this game?"))){bgScreen="off-setup";bgClearAnim();bgStopAi();bgResetChEnd();bgChSel=-1;bgChPromo=null;bgRender()}return}
       if(bgScreen==="game-mode"){bgScreen="hub";bgRender();return}
-      if(bgRoom){if(confirm(bgHost?"Leave and close this room for everyone?":"Leave this room?"))await bgLeave();return}
+      if(bgRoom){if((await CHIF.ui.confirm(bgHost?"Leave and close this room for everyone?":"Leave this room?")))await bgLeave();return}
       bgMain();return;
     }
     if(a==="pick-game"){if(x.dataset.v==="monopoly"){mnOpenGame();return}if(x.dataset.v==="chiftrapsruns"){ctrOpenGame();return}if(x.dataset.v==="trapquest"){trqOpenGame();return}if(x.dataset.v==="bombbusters"){bbOpenGame();return}if(x.dataset.v==="liarsdice"){ldOpenGame();return}if(x.dataset.v==="codenames"){cnOpenGame();return}if(x.dataset.v==="huescues"){hcOpenGame();return}if(x.dataset.v==="guesswho"){gwOpenGame();return}if(x.dataset.v==="dixit"){dxOpenGame();return}if(x.dataset.v==="drunkopoly"){doOpenGame();return}bgGame=x.dataset.v||"snakes";bgScreen="game-mode";bgRender();return}
@@ -14071,8 +14062,8 @@ document.addEventListener("click",async e=>{
       return;
     }
     if(a==="ch-resign"){
-      if(bgScreen==="off-play")bgChResignOffline();
-      else if(bgState.turnUid===uid&&confirm("Resign this online Chess match?"))await bgSendAction({type:"chResign"});
+      if(bgScreen==="off-play")await bgChResignOffline();
+      else if(bgState.turnUid===uid&&(await CHIF.ui.confirm("Resign this online Chess match?")))await bgSendAction({type:"chResign"});
       return;
     }
     if(a==="ch-end-next"){
@@ -14089,8 +14080,8 @@ document.addEventListener("click",async e=>{
     if(a==="reset-ranks-cancel"){bgResetPromptOpen=false;bgResetPwDraft="";bgResetErr="";bgRender();return}
     if(a==="reset-ranks-confirm"||a==="reset-ranks"){await bgResetRanks();return}
     if(a==="returnlobby"){await bgReturnLobby();return}
-    if(a==="close"){if(bgHost&&confirm("Close this room for everyone?"))await bgLeave();return}
-    if(a==="leave"){if(!bgRoom||confirm(bgHost?"Leave and close this room for everyone?":"Leave this room?"))await bgLeave();return}
+    if(a==="close"){if(bgHost&&(await CHIF.ui.confirm("Close this room for everyone?")))await bgLeave();return}
+    if(a==="leave"){if(!bgRoom||(await CHIF.ui.confirm(bgHost?"Leave and close this room for everyone?":"Leave this room?")))await bgLeave();return}
   }catch(q){
     bgErr=q.message||"Board game could not be updated.";
     bgRender();
@@ -14799,15 +14790,15 @@ document.addEventListener("click",async e=>{
   e.preventDefault();e.stopImmediatePropagation();
   const a=x.dataset.b20;b20Err="";
   try{
-    if(a==="main"){if(b20Room&&!confirm(b20Host?"Leave and close this Blind 20 room for everyone?":"Leave this room?"))return;if(b20Room)await b20LeaveOnline();else b20Main();return}
+    if(a==="main"){if(b20Room&&!(await CHIF.ui.confirm(b20Host?"Leave and close this Blind 20 room for everyone?":"Leave this room?")))return;if(b20Room)await b20LeaveOnline();else b20Main();return}
     if(a==="back"){
       if(b20Screen==="off-setup"||b20Screen==="on-start"){b20Screen="hub";b20Render();return}
       if(b20Screen==="on-create"||b20Screen==="on-join"){b20Screen="on-start";b20Render();return}
       if(b20Screen==="off-play"||b20Screen==="off-results"){
-        if(b20Screen==="off-play"&&b20Match&&!b20Match.finished&&!confirm("Leave this match?"))return;
+        if(b20Screen==="off-play"&&b20Match&&!b20Match.finished&&!(await CHIF.ui.confirm("Leave this match?")))return;
         b20StopTimer();b20Screen="off-setup";b20Render();return;
       }
-      if(b20Room){if(confirm(b20Host?"Leave and close this room for everyone?":"Leave this room?"))await b20LeaveOnline();return}
+      if(b20Room){if((await CHIF.ui.confirm(b20Host?"Leave and close this room for everyone?":"Leave this room?")))await b20LeaveOnline();return}
       b20Main();return;
     }
     if(a==="mode"){
@@ -14826,7 +14817,7 @@ document.addEventListener("click",async e=>{
     if(a==="timer"){b20Cfg.timerSec=+x.dataset.v||0;b20Render();return}
     if(a==="to-off-setup"){b20StopTimer();b20Screen="off-setup";b20Render();return}
     if(a==="off-start"){b20StartOffline();return}
-    if(a==="off-restart"){if(confirm("Restart this match from 0?"))b20StartOffline();return}
+    if(a==="off-restart"){if((await CHIF.ui.confirm("Restart this match from 0?")))b20StartOffline();return}
     if(a==="handoff-ready"){b20Handoff=false;b20PrepareOfflineTurn(b20Match.curIdx);b20Render();return}
     if(a==="off-next"){b20AdvanceOfflineTurn();return}
     if(a==="place"){
@@ -14844,10 +14835,10 @@ document.addEventListener("click",async e=>{
     if(a==="on-pool"){if(b20Host&&b20Room)await update(b20R("meta"),{poolMode:x.dataset.v==="private"?"private":"shared"});return}
     if(a==="on-timer"){if(b20Host&&b20Room)await update(b20R("meta"),{timerSec:+x.dataset.v||0});return}
     if(a==="on-start-game"){await b20StartOnline();return}
-    if(a==="on-end"){if(b20Host&&confirm("End the match now and show the scoreboard?"))await update(b20R("b20State"),{phase:"finished",finishedAt:Date.now()});return}
+    if(a==="on-end"){if(b20Host&&(await CHIF.ui.confirm("End the match now and show the scoreboard?")))await update(b20R("b20State"),{phase:"finished",finishedAt:Date.now()});return}
     if(a==="on-returnlobby"){await b20ReturnOnlineLobby();return}
-    if(a==="on-close"){if(b20Host&&confirm("Close this room for everyone?"))await b20LeaveOnline();return}
-    if(a==="on-leave"){if(!b20Room||confirm(b20Host?"Leave and close this room for everyone?":"Leave this room?"))await b20LeaveOnline();return}
+    if(a==="on-close"){if(b20Host&&(await CHIF.ui.confirm("Close this room for everyone?")))await b20LeaveOnline();return}
+    if(a==="on-leave"){if(!b20Room||(await CHIF.ui.confirm(b20Host?"Leave and close this room for everyone?":"Leave this room?")))await b20LeaveOnline();return}
   }catch(q){
     b20Err=q.message||"Blind 20 could not be updated.";
     b20Render();
@@ -15325,7 +15316,7 @@ function chifMakeMinimalCcSvg(bg,fg,santa){
   return "data:image/svg+xml;charset=utf-8,"+encodeURIComponent(svg);
 }
 const CHIF_LOGO_PRESETS=[
-  {id:"festive",name:"🎄 Festive CC",src:"icon-192.png?v=226",hiSrc:"icon-512.png?v=185",isStaticDefault:true},
+  {id:"festive",name:"🎄 Festive CC",src:"icon-192.png?v=227",hiSrc:"icon-512.png?v=185",isStaticDefault:true},
   {id:"classic",name:"✨ Classic CC",src:chifMakeMinimalCcSvg("#16122e","#ffd54a",false)},
   {id:"santa",name:"🎅 Simple Santa",src:chifMakeMinimalCcSvg("#16122e","#ffd54a",true)},
   {id:"crimson",name:"🔴 Crimson CC",src:chifMakeMinimalCcSvg("#4a0e22","#ffd54a",false)},
@@ -15355,14 +15346,14 @@ function chifApplyAppLogo(){
   const fav=document.getElementById("chif-favicon")||document.querySelector('link[rel="icon"]');
   if(fav)fav.href=cur.src;
   const apl=document.getElementById("chif-apple-icon")||document.querySelector('link[rel="apple-touch-icon"]');
-  if(apl)apl.href=cur.isStaticDefault?"icon-180.png?v=226":cur.src;
+  if(apl)apl.href=cur.isStaticDefault?"icon-180.png?v=227":cur.src;
   const bsi=document.getElementById("chif-bs-icon");
   if(bsi)bsi.src=cur.src;
   const man=document.getElementById("chif-manifest-link")||document.querySelector('link[rel="manifest"]');
   if(man){
     if(cur.isStaticDefault){
       if(_chifManifestBlobUrl){try{URL.revokeObjectURL(_chifManifestBlobUrl)}catch(_){}_chifManifestBlobUrl=null}
-      man.href="manifest.json?v=226";
+      man.href="manifest.json?v=227";
     }else{
       try{
         const bg=(admCfg?.theme?.bg)||"#16122e";
@@ -16574,11 +16565,7 @@ function admRenderModal(){
       +'</div>'
       +'<div class="adm-flt-subrow" style="margin:0"><span>✨ Show mini logo next to CHIFCHAF title</span><button type="button" class="adm-flt-mini-tog '+(showHdrLogo?'on':'off')+'" data-adm="logo-toggle-hdr">'+(showHdrLogo?'ON':'OFF')+'</button></div>'
       +'</div>';
-    bodyHtml=logoSecHtml+'<div class="adm-sec"><h4><span>🖥️ Default Home UI (All Players)</span><span style="color:#a7f3d0">'+esc(defUi.toUpperCase())+'</span></h4>'
-      +'<p class="idg-small" style="margin:0 0 8px">Choose which UI opens by default for everyone (unless a player switches personally). Tap Save &amp; Sync to push live!</p>'
-      +'<div class="adm-uidef-grid">'
-      +uiChoices.map(([k,lbl,desc])=>'<button type="button" class="adm-uidef-btn '+(defUi===k?'on':'')+'" data-adm="default-ui" data-v="'+k+'"><b>'+lbl+'</b><small>'+desc+'</small></button>').join("")
-      +'</div></div>'
+    bodyHtml=logoSecHtml
       +'<div class="adm-sec"><h4>Quick Theme Presets</h4><div class="adm-preset-grid">'
       +ADM_PRESETS.map((p,i)=>'<button type="button" class="adm-preset" data-adm="preset" data-v="'+i+'"><span class="adm-swatch-pair"><i style="background:'+p.bg+'"></i><i style="background:'+p.ac+'"></i></span><span>'+esc(p.name)+'</span></button>').join('')
       +'</div></div>'
@@ -16633,7 +16620,7 @@ function admRenderModal(){
       +'<div class="row" style="margin:0;gap:6px"><input id="adm-badword-inp" value="'+esc(chifAdmBadWordDraft||"")+'" placeholder="Add custom word to censor…" maxlength="24" style="min-height:36px;padding:6px 10px;font-size:12.5px"><button type="button" class="chip on" style="padding:5px 10px;font-size:11.5px;white-space:nowrap" data-adm="add-badword">+ Censor</button></div>'
       +((admCfg.customBadWords&&admCfg.customBadWords.length)?('<div class="adm-flt-words">'+admCfg.customBadWords.map(w=>'<span class="adm-flt-wchip">'+esc(w)+' <button type="button" data-adm="del-badword" data-v="'+esc(w)+'" aria-label="Remove">×</button></span>').join("")+'</div>'):'')
     +'</div>'
-    +'<div class="adm-tabs"><button type="button" class="chip '+(admTab==="nova"?'on':'')+'" data-adm="tab" data-v="nova">🌌 Nova UI</button><button type="button" class="chip '+(admTab==="games"?'on':'')+'" data-adm="tab" data-v="games">🎮 Legacy</button><button type="button" class="chip '+(admTab==="featured"?'on':'')+'" data-adm="tab" data-v="featured">⭐ Featured</button><button type="button" class="chip '+(admTab==="theme"?'on':'')+'" data-adm="tab" data-v="theme">🎨 Theme</button><button type="button" class="chip '+(admTab==="people"?'on':'')+'" data-adm="tab" data-v="people">👥 People</button><button type="button" class="chip '+(admTab==="stats"?'on':'')+'" data-adm="tab" data-v="stats">📊 Stats</button><button type="button" class="chip '+(admTab==="coins"?'on':'')+'" data-adm="tab" data-v="coins"><span class="cc-coin-in">'+(typeof chifCoinSvg==='function'?chifCoinSvg(14):'CC')+'Coins</span></button><button type="button" class="chip '+(admTab==="economy"?'on':'')+'" data-adm="tab" data-v="economy">💰 Economy</button><button type="button" class="chip '+(admTab==="casino"?'on':'')+'" data-adm="tab" data-v="casino">🎰 Casino</button><button type="button" class="chip '+(admTab==="notices"?'on':'')+'" data-adm="tab" data-v="notices">📢 Notices</button><button type="button" class="chip '+(admTab==="ranks"?'on':'')+'" data-adm="tab" data-v="ranks">🏆 Ranks</button></div>'
+    +'<div class="adm-tabs"><button type="button" class="chip '+(admTab==="nova"?'on':'')+'" data-adm="tab" data-v="nova">🌌 Nova UI</button><button type="button" class="chip '+(admTab==="games"?'on':'')+'" data-adm="tab" data-v="games">📂 Sections</button><button type="button" class="chip '+(admTab==="featured"?'on':'')+'" data-adm="tab" data-v="featured">⭐ Featured</button><button type="button" class="chip '+(admTab==="theme"?'on':'')+'" data-adm="tab" data-v="theme">🎨 Theme</button><button type="button" class="chip '+(admTab==="people"?'on':'')+'" data-adm="tab" data-v="people">👥 People</button><button type="button" class="chip '+(admTab==="stats"?'on':'')+'" data-adm="tab" data-v="stats">📊 Stats</button><button type="button" class="chip '+(admTab==="coins"?'on':'')+'" data-adm="tab" data-v="coins"><span class="cc-coin-in">'+(typeof chifCoinSvg==='function'?chifCoinSvg(14):'CC')+'Coins</span></button><button type="button" class="chip '+(admTab==="economy"?'on':'')+'" data-adm="tab" data-v="economy">💰 Economy</button><button type="button" class="chip '+(admTab==="casino"?'on':'')+'" data-adm="tab" data-v="casino">🎰 Casino</button><button type="button" class="chip '+(admTab==="notices"?'on':'')+'" data-adm="tab" data-v="notices">📢 Notices</button><button type="button" class="chip '+(admTab==="ranks"?'on':'')+'" data-adm="tab" data-v="ranks">🏆 Ranks</button></div>'
     +(admTab==="notices"&&typeof chifAdmNoticesTabHtml==="function"?chifAdmNoticesTabHtml():(admTab==="people"&&typeof chifAdmPeopleTabHtml==="function"?chifAdmPeopleTabHtml():(admTab==="stats"&&typeof chifAdmStatsTabHtml==="function"?chifAdmStatsTabHtml():(admTab==="coins"&&typeof chifAdmCoinsTabHtml==="function"?chifAdmCoinsTabHtml():(admTab==="economy"&&typeof chifAdmEconomyTabHtml==="function"?chifAdmEconomyTabHtml():(admTab==="casino"&&typeof casAdmTabHtml==="function"?casAdmTabHtml():(admTab==="ranks"&&typeof rkAdmTabHtml==="function"?rkAdmTabHtml():bodyHtml)))))))
     +(admMsg?'<div class="adm-status '+admMsgType+'">'+esc(admMsg)+'</div>':'')
     +((admTab==="coins"||admTab==="people"||admTab==="stats")?'':'<button type="button" class="btn" data-adm="save">💾 Save &amp; Sync to All Phones</button>')
@@ -16817,7 +16804,7 @@ document.addEventListener("click",async e=>{
     admSecSearch="";admEditTile="";admRenderModal();return;
   }
   if(act==="reset-secs"){
-    if(!confirm("Reset all sections & game order back to default (Hot Seat under Cards)?"))return;
+    if(!(await CHIF.ui.confirm("Reset all sections & game order back to default (Hot Seat under Cards)?")))return;
     admDirty=true;
     admCfg.sections=admCloneDefaultSections();
     admCfg.order=[...admCfg.sections.main];
@@ -16927,7 +16914,7 @@ document.addEventListener("click",async e=>{
         try{
           const d=JSON.parse(await f.text());
           if(!d||d.app!=="CHIFCHAF"||!Array.isArray(d.saved))throw Error("Not a valid CHIFCHAF tournament backup file.");
-          if(!confirm("Restore "+d.saved.length+" saved tournament(s) from this backup? Existing local tournament slots will be replaced."))return;
+          if(!(await CHIF.ui.confirm("Restore "+d.saved.length+" saved tournament(s) from this backup? Existing local tournament slots will be replaced.")))return;
           const K=CHIF.store.KEYS;
           CHIF.store.setJSON(K.TOURNAMENT_SAVES,d.saved.slice(0,30));
           if(d.active)CHIF.store.setJSON(K.TOURNAMENT_ACTIVE,d.active);
@@ -16947,7 +16934,7 @@ document.addEventListener("click",async e=>{
     const msg=onBeta
       ?"⚠️ You are on CHIFCHAF BETA, which shares Firebase appConfig/ui with Live! Really reset ALL colours, notices, and layout for everyone?"
       :"Reset all colours, fonts, button styles, featured shelf, and game order to default?";
-    if(!confirm(msg))return;
+    if(!(await CHIF.ui.confirm(msg)))return;
     admCfg=admDefaultCfg();admEditTile="";admFeatQuery="";admFeatCat="all";
     await admSave(true);return;
   }
@@ -17048,7 +17035,7 @@ document.addEventListener("click",e=>{
 // ============================================================================
 
 // Admin Studio -> Nova Studio Customiser Listeners
-document.addEventListener("click",e=>{
+document.addEventListener("click",async e=>{
   const nb=e.target.closest("[data-admnv]");
   if(!nb||!admUnlocked)return;
   e.preventDefault();e.stopImmediatePropagation();
@@ -17227,7 +17214,7 @@ document.addEventListener("click",e=>{
     syncLive();return;
   }
   if(a==="reset-nova"){
-    if(!confirm("Reset Nova Studio layout, vibes, quick pills, dock, library order & rotation back to defaults?"))return;
+    if(!(await CHIF.ui.confirm("Reset Nova Studio layout, vibes, quick pills, dock, library order & rotation back to defaults?")))return;
     admCfg.nova=admDefaultNovaCfg();admNovaEdit="";admNovaGameQ="";
     window.CHIF_SFX?.play("click");syncLive();return;
   }
@@ -17409,7 +17396,7 @@ function pwInjectHomeControls(){
       const bar=document.createElement("section");
       bar.className="pw-install-bar";
       bar.dataset.pwBar="1";
-      bar.innerHTML='<div class="pw-install-ico"><img data-chif-live-logo="1" src="'+esc(typeof chifResolveAppLogo==="function"?chifResolveAppLogo(false).src:"icon-192.png?v=226")+'" alt=""></div>'
+      bar.innerHTML='<div class="pw-install-ico"><img data-chif-live-logo="1" src="'+esc(typeof chifResolveAppLogo==="function"?chifResolveAppLogo(false).src:"icon-192.png?v=227")+'" alt=""></div>'
         +'<div class="pw-install-copy"><b>Add CHIFCHAF to Home Screen</b><small>'+(pwDeferredPrompt?'1-tap install — play full-screen like a real app.':'Save as a phone app shortcut (plus Lock Screen tip).')+'</small></div>'
         +'<button type="button" class="pw-install-go" data-pw="'+(pwDeferredPrompt?'native-install':'open-install')+'">'+(pwDeferredPrompt?'Install':'How')+'</button>'
         +'<button type="button" class="pw-install-x" data-pw="dismiss-bar" aria-label="Dismiss">✕</button>';
@@ -17468,7 +17455,7 @@ function pwRenderModal(){
       : '<p class="idg-small" style="margin:0 0 8px">On Android, install the app to your Home Screen first, then go to <b>Settings → Lock Screen → Shortcuts</b> (or use a Lock Screen widget) to assign CHIFCHAF.</p>')
     +'<div class="pw-url-row"><input id="pw-share-url" readonly value="'+esc(cleanUrl)+'"><button type="button" class="chip" style="padding:8px 12px;white-space:nowrap" data-pw="copy-url">'+(pwCopied?'✓ Copied!':'Copy link')+'</button></div>'
     +'</div>';
-  const pwLogoSrc=typeof chifResolveAppLogo==="function"?chifResolveAppLogo(false).src:"icon-192.png?v=226";
+  const pwLogoSrc=typeof chifResolveAppLogo==="function"?chifResolveAppLogo(false).src:"icon-192.png?v=227";
   const pwLogoName=typeof chifResolveAppLogo==="function"?chifResolveAppLogo(false).name:"CHIFCHAF";
   root.innerHTML='<div class="adm-modal" data-pw="close-modal"><div class="adm-box">'
     +'<div class="row"><h2>📲 App Shortcut</h2><span style="flex:1"></span><button type="button" class="chip" data-pw="close-modal">Close</button></div>'
@@ -17750,25 +17737,12 @@ document.addEventListener("click",async e=>{
 // ============================================================================
 const UI_LAYOUT_KEY="chif_ui_layout_v1";
 const UI_USER_PICKED_KEY="chif_ui_user_picked_v1";
-const UI_MODES=["classic","nova"];
+const UI_MODES=["nova"];
 let uiLayout="nova",uiHub="",uiFromHub="",catApplying=false,catToastTimer=null;
-try{
-  const userPicked=localStorage.getItem(UI_USER_PICKED_KEY)==="1";
-  const savedUi=localStorage.getItem(UI_LAYOUT_KEY);
-  const admDef=(typeof admCfg!=="undefined"&&UI_MODES.includes(admCfg?.defaultUiMode))?admCfg.defaultUiMode:"nova";
-  if(userPicked&&UI_MODES.includes(savedUi))uiLayout=savedUi;
-  else if(UI_MODES.includes(admDef))uiLayout=admDef;
-  else uiLayout="nova";
-}catch(_){}
+try{localStorage.setItem(UI_LAYOUT_KEY,"nova");}catch(_){}
 function nvApplyAdminDefaultUi(forcePreview=false){
-  const admDef=(typeof admCfg!=="undefined"&&UI_MODES.includes(admCfg?.defaultUiMode))?admCfg.defaultUiMode:"nova";
-  const userPicked=localStorage.getItem(UI_USER_PICKED_KEY)==="1";
-  if(forcePreview||!userPicked){
-    const changed=uiLayout!==admDef;
-    uiLayout=admDef;
-    if(!forcePreview){try{localStorage.setItem(UI_LAYOUT_KEY,admDef)}catch(_){}}
-    if(typeof catApplyHomeUi==="function"&&(changed||forcePreview))catApplyHomeUi(true);
-  }
+  uiLayout="nova";
+  if(typeof catApplyHomeUi==="function"&&forcePreview)catApplyHomeUi(true);
 }
 
 window.CHIF_OPEN_HUB=which=>uiOpenHub(which);
@@ -18016,7 +17990,7 @@ function nvHeaderHtml(){
       +'<div class="nv-brand-row">'
         +(admCfg?.appLogo?.showInHeader&&typeof chifResolveAppLogo==="function"?'<img class="nv-logo-badge" data-chif-live-logo="1" src="'+esc(chifResolveAppLogo(false).src)+'" alt="">':'')
         +'<span class="nv-wordmark">'+esc(title)+'</span>'
-        +'<span class="nv-ver">v226</span>'
+        +'<span class="nv-ver">v227</span>'
         +(typeof chifIsTvDevice==="function"&&chifIsTvDevice()?'<span class="nv-tv-tag">📺 TV</span>':'')
       +'</div>'
       +'<span class="nv-subcredit">Party &amp; Social Studio · <b>by Sohrab</b></span>'
@@ -18024,7 +17998,6 @@ function nvHeaderHtml(){
     +'<div class="nv-head-acts">'
       +safeIcoHtml
       +'<button type="button" class="nv-hbtn ico" data-nv="go-search" aria-label="Search games" title="Search all games (/)">🔍</button>'
-      +'<button type="button" class="nv-hbtn ui-pill" data-nv="open-uiswitch" aria-label="Change UI layout" title="Switch UI Style">✦ UI</button>'
       +'<button type="button" class="nv-av-pill" data-nv="tab" data-v="pass" aria-label="Player Pass & Settings">'
         +'<span class="nv-av-dot-wrap">'
           +(myPhoto?'<img class="nv-av-img" src="'+esc(myPhoto)+'" alt="">':'<span class="nv-av-init">'+esc(myName.slice(0,1).toUpperCase())+'</span>')
@@ -18423,12 +18396,6 @@ function nvPassTabHtml(){
         +'</div>'
       ))
       +profileEditHtml
-    +'</div>'
-    +'<div class="nv-panel">'
-      +'<div class="nv-panel-head"><b>✦ Interface Style</b><small>Switch anytime</small></div>'
-      +'<div class="nv-ui-grid">'
-        +uiList.map(([k,lbl,desc])=>'<button type="button" class="nv-ui-opt '+(uiLayout===k?'on':'')+'" data-nv="pick-ui" data-v="'+k+'"><b>'+lbl+'</b><small>'+desc+'</small>'+(admDef===k?'<span class="nv-def-tag">App Default</span>':'')+'</button>').join("")
-      +'</div>'
     +'</div>'
     +'<div class="nv-panel">'
       +'<div class="nv-panel-head"><b>⚙️ App &amp; Controls</b></div>'
@@ -21348,7 +21315,7 @@ document.addEventListener("click",async e=>{
     if(a==="on-join"){await todOnJoin();return}
     if(a==="on-leave"){
       if(todRoom){
-        if(confirm(todHost?"Leave and close this Truth or Dare room for everyone?":"Leave this Truth or Dare room?"))await todOnLeave();
+        if((await CHIF.ui.confirm(todHost?"Leave and close this Truth or Dare room for everyone?":"Leave this Truth or Dare room?")))await todOnLeave();
         return;
       }
       todScreen="hub";todRender();return;
@@ -22601,7 +22568,7 @@ document.addEventListener("click",async e=>{
     if(a==="on-join"){await wyrOnJoin();return}
     if(a==="on-leave"){
       if(wyrRoom){
-        if(confirm(wyrHost?"Leave and close this Would You Rather room for everyone?":"Leave this Would You Rather room?"))await wyrOnLeave();
+        if((await CHIF.ui.confirm(wyrHost?"Leave and close this Would You Rather room for everyone?":"Leave this Would You Rather room?")))await wyrOnLeave();
         return;
       }
       wyrScreen="hub";wyrRender();return;
@@ -23920,15 +23887,15 @@ document.addEventListener("click",async e=>{
   ppErr="";
   try{
     if(a==="home"){
-      if(scRoom&&!confirm(scHost?"Close this Scattergories room for everyone?":"Leave this Scattergories room?"))return;
+      if(scRoom&&!(await CHIF.ui.confirm(scHost?"Close this Scattergories room for everyone?":"Leave this Scattergories room?")))return;
       if(scRoom){await scOnLeave();return}
-      if(hmRoom&&!confirm(hmHost?"Close this Hangman room for everyone?":"Leave this Hangman room?"))return;
+      if(hmRoom&&!(await CHIF.ui.confirm(hmHost?"Close this Hangman room for everyone?":"Leave this Hangman room?")))return;
       if(hmRoom){await hmOnLeave();return}
-      if(wsRoom&&!confirm(wsHost?"Close this Warships room for everyone?":"Leave this Warships room?"))return;
+      if(wsRoom&&!(await CHIF.ui.confirm(wsHost?"Close this Warships room for everyone?":"Leave this Warships room?")))return;
       if(wsRoom){await wsOnLeave();return}
-      if(dbxRoom&&!confirm(dbxHost?"Close this Dots & Boxes room for everyone?":"Leave this Dots & Boxes room?"))return;
+      if(dbxRoom&&!(await CHIF.ui.confirm(dbxHost?"Close this Dots & Boxes room for everyone?":"Leave this Dots & Boxes room?")))return;
       if(dbxRoom){await dbxOnLeave();return}
-      if(tqRoom&&!confirm(tqHost?"Close this 20 Questions room for everyone?":"Leave this 20 Questions room?"))return;
+      if(tqRoom&&!(await CHIF.ui.confirm(tqHost?"Close this 20 Questions room for everyone?":"Leave this 20 Questions room?")))return;
       if(tqRoom){await tqOnLeave();return}
       ppMain();return;
     }
@@ -23938,11 +23905,11 @@ document.addEventListener("click",async e=>{
       if(ppScreen==="sc-off-setup"||ppScreen==="sc-on-start"){ppScreen="sc-start";ppRender();return}
       if(ppScreen==="sc-on-create"||ppScreen==="sc-on-join"){ppScreen="sc-on-start";ppRender();return}
       if(ppScreen==="sc-off-game"){
-        if(scOff&&scOff.phase!=="over"&&!confirm("Leave this Scattergories match and go back to setup?"))return;
+        if(scOff&&scOff.phase!=="over"&&!(await CHIF.ui.confirm("Leave this Scattergories match and go back to setup?")))return;
         scStopOffTimers();scOff=null;ppScreen="sc-off-setup";ppRender();return;
       }
       if(scRoom){
-        if(!confirm(scHost?"Close this Scattergories room for everyone?":"Leave this Scattergories room?"))return;
+        if(!(await CHIF.ui.confirm(scHost?"Close this Scattergories room for everyone?":"Leave this Scattergories room?")))return;
         await scOnLeave();return;
       }
       if(ppScreen.startsWith("hm-")){await hmHandleBack();return}
@@ -23989,7 +23956,7 @@ document.addEventListener("click",async e=>{
       return;
     }
     if(a==="clear-custom"){
-      if(!confirm("Remove all saved custom categories?"))return;
+      if(!(await CHIF.ui.confirm("Remove all saved custom categories?")))return;
       scCfg.customCats=[];scCfg.customOnly=false;scSaveCfg();ppRender();return;
     }
     if(a==="on-add-custom"){
@@ -25146,11 +25113,11 @@ async function hmHandleBack(){
   if(ppScreen==="hm-off-setup"||ppScreen==="hm-on-start"){ppScreen="hm-start";ppRender();return}
   if(ppScreen==="hm-on-create"||ppScreen==="hm-on-join"){ppScreen="hm-on-start";ppRender();return}
   if(ppScreen==="hm-off-game"){
-    if(hmOff&&hmOff.phase!=="over"&&!confirm("Leave this Hangman match and return to setup?"))return;
+    if(hmOff&&hmOff.phase!=="over"&&!(await CHIF.ui.confirm("Leave this Hangman match and return to setup?")))return;
     hmOff=null;ppScreen="hm-off-setup";ppRender();return;
   }
   if(hmRoom){
-    if(!confirm(hmHost?"Close this Hangman room for everyone?":"Leave this Hangman room?"))return;
+    if(!(await CHIF.ui.confirm(hmHost?"Close this Hangman room for everyone?":"Leave this Hangman room?")))return;
     await hmOnLeave();return;
   }
   ppScreen="hub";ppRender();
@@ -26135,11 +26102,11 @@ async function wsHandleBack(){
   if(ppScreen==="ws-off-setup"||ppScreen==="ws-on-start"){ppScreen="ws-start";ppRender();return}
   if(ppScreen==="ws-on-create"||ppScreen==="ws-on-join"){ppScreen="ws-on-start";ppRender();return}
   if(ppScreen==="ws-off-game"){
-    if(wsOff&&wsOff.phase!=="over"&&!confirm("Leave this Warships battle and return to setup?"))return;
+    if(wsOff&&wsOff.phase!=="over"&&!(await CHIF.ui.confirm("Leave this Warships battle and return to setup?")))return;
     wsStopAi();wsOff=null;ppScreen="ws-off-setup";ppRender();return;
   }
   if(wsRoom){
-    if(!confirm(wsHost?"Close this Warships room for everyone?":"Leave this Warships room?"))return;
+    if(!(await CHIF.ui.confirm(wsHost?"Close this Warships room for everyone?":"Leave this Warships room?")))return;
     await wsOnLeave();return;
   }
   ppScreen="hub";ppRender();
@@ -28819,7 +28786,7 @@ document.addEventListener("click",async e=>{
     }
     if(a==="zoom-close"){dxZoom=null;dxRender();return}
     if(a==="home"){
-      if(dxRoom&&!confirm(dxHost?"Close this Dixit room for everyone?":"Leave this Dixit room?"))return;
+      if(dxRoom&&!(await CHIF.ui.confirm(dxHost?"Close this Dixit room for everyone?":"Leave this Dixit room?")))return;
       if(dxRoom){await dxOnLeave();return}
       dxStopAll();
       if(window.CHIF_OPEN_HOME)window.CHIF_OPEN_HOME();else location.reload();
@@ -28830,11 +28797,11 @@ document.addEventListener("click",async e=>{
       if(dxScreen==="off-setup"||dxScreen==="on-start"){dxScreen="start";dxRender();return}
       if(dxScreen==="on-create"||dxScreen==="on-join"){dxScreen="on-start";dxRender();return}
       if(dxScreen==="off-game"){
-        if(dxOff&&dxOff.phase!=="over"&&!confirm("Leave this Dixit match and go back to setup?"))return;
+        if(dxOff&&dxOff.phase!=="over"&&!(await CHIF.ui.confirm("Leave this Dixit match and go back to setup?")))return;
         dxOff=null;dxScreen="off-setup";dxRender();return;
       }
       if(dxRoom){
-        if(!confirm(dxHost?"Close this Dixit room for everyone?":"Leave this Dixit room?"))return;
+        if(!(await CHIF.ui.confirm(dxHost?"Close this Dixit room for everyone?":"Leave this Dixit room?")))return;
         await dxOnLeave();return;
       }
       dxReturnBgHub();return;
@@ -30284,7 +30251,7 @@ document.addEventListener("click",async e=>{
     if(a==="on-del-custom"){if(cahRoom&&btn.dataset.v)await remove(cahR("scCustom/"+btn.dataset.v));return}
 
     if(a==="home"){
-      if(cahRoom&&!confirm(cahHost?"Close this CAH room for everyone?":"Leave this CAH room?"))return;
+      if(cahRoom&&!(await CHIF.ui.confirm(cahHost?"Close this CAH room for everyone?":"Leave this CAH room?")))return;
       if(cahRoom){await cahOnLeave();return}
       cahStopAll();
       if(window.CHIF_OPEN_HOME)window.CHIF_OPEN_HOME();else location.reload();
@@ -30294,7 +30261,7 @@ document.addEventListener("click",async e=>{
       if(cahScreen==="start"){cahReturnCardsHub();return}
       if(cahScreen==="on-create"||cahScreen==="on-join"){cahScreen="start";cahRender();return}
       if(cahRoom){
-        if(!confirm(cahHost?"Close this CAH room for everyone?":"Leave this CAH room?"))return;
+        if(!(await CHIF.ui.confirm(cahHost?"Close this CAH room for everyone?":"Leave this CAH room?")))return;
         await cahOnLeave();return;
       }
       cahReturnCardsHub();return;
@@ -31382,7 +31349,7 @@ document.addEventListener("click",async e=>{
     if(a==="on-del-custom"){if(indRoom&&btn.dataset.v)await remove(indR("scCustom/"+btn.dataset.v));return}
 
     if(a==="home"){
-      if(indRoom&&!confirm(indHost?"Close this I’m NOT Drunk room for everyone?":"Leave this room?"))return;
+      if(indRoom&&!(await CHIF.ui.confirm(indHost?"Close this I’m NOT Drunk room for everyone?":"Leave this room?")))return;
       if(indRoom){await indOnLeave();return}
       indStopAll();
       if(window.CHIF_OPEN_HOME)window.CHIF_OPEN_HOME();else location.reload();
@@ -31393,11 +31360,11 @@ document.addEventListener("click",async e=>{
       if(indScreen==="off-setup"||indScreen==="on-start"){indScreen="start";indRender();return}
       if(indScreen==="on-create"||indScreen==="on-join"){indScreen="on-start";indRender();return}
       if(indScreen==="off-game"){
-        if(indOff&&!confirm("Exit this I’m NOT Drunk session?"))return;
+        if(indOff&&!(await CHIF.ui.confirm("Exit this I’m NOT Drunk session?")))return;
         indStopTimer();indOff=null;indScreen="off-setup";indRender();return;
       }
       if(indRoom){
-        if(!confirm(indHost?"Close this I’m NOT Drunk room for everyone?":"Leave this room?"))return;
+        if(!(await CHIF.ui.confirm(indHost?"Close this I’m NOT Drunk room for everyone?":"Leave this room?")))return;
         await indOnLeave();return;
       }
       indReturnCardsHub();return;
@@ -32764,7 +32731,7 @@ document.addEventListener("click",async e=>{
     if(a==="rules-open"){mafRulesOpen=true;window.CHIF_SFX?.play("modal");mafRender();return}
     if(a==="rules-close"){mafRulesOpen=false;mafRender();return}
     if(a==="home"){
-      if(mafRoom&&!confirm(mafHost?"Close this Mafia room for everyone?":"Leave this Mafia room?"))return;
+      if(mafRoom&&!(await CHIF.ui.confirm(mafHost?"Close this Mafia room for everyone?":"Leave this Mafia room?")))return;
       if(mafRoom){await mafOnLeave();return}
       mafStopAll();
       if(window.CHIF_OPEN_HOME)window.CHIF_OPEN_HOME();else location.reload();
@@ -32774,7 +32741,7 @@ document.addEventListener("click",async e=>{
       if(mafScreen==="start"){mafStopAll();if(window.CHIF_OPEN_HOME)window.CHIF_OPEN_HOME();return}
       if(mafScreen==="create"||mafScreen==="join"){mafScreen="start";mafRender();return}
       if(mafRoom){
-        if(!confirm(mafHost?"Close this Mafia room for everyone?":"Leave this Mafia room?"))return;
+        if(!(await CHIF.ui.confirm(mafHost?"Close this Mafia room for everyone?":"Leave this Mafia room?")))return;
         await mafOnLeave();return;
       }
       mafStopAll();if(window.CHIF_OPEN_HOME)window.CHIF_OPEN_HOME();return;
@@ -33923,11 +33890,11 @@ async function dbxHandleBack(){
   if(ppScreen==="dbx-off-setup"||ppScreen==="dbx-on-start"){ppScreen="dbx-start";ppRender();return}
   if(ppScreen==="dbx-on-create"||ppScreen==="dbx-on-join"){ppScreen="dbx-on-start";ppRender();return}
   if(ppScreen==="dbx-off-game"){
-    if(dbxOff&&dbxOff.phase==="playing"&&!confirm("Exit this Dots & Boxes game?"))return;
+    if(dbxOff&&dbxOff.phase==="playing"&&!(await CHIF.ui.confirm("Exit this Dots & Boxes game?")))return;
     dbxStopAi();dbxOff=null;ppScreen="dbx-off-setup";ppRender();return;
   }
   if(dbxRoom){
-    if(!confirm(dbxHost?"Close this Dots & Boxes room for everyone?":"Leave this room?"))return;
+    if(!(await CHIF.ui.confirm(dbxHost?"Close this Dots & Boxes room for everyone?":"Leave this room?")))return;
     await dbxOnLeave();return;
   }
   ppOpenHub();
@@ -34489,7 +34456,7 @@ function tqRender(){
 async function tqHandleBack(){
   if(ppScreen==="tq-on-create"||ppScreen==="tq-on-join"){ppScreen="tq-start";ppRender();return}
   if(tqRoom){
-    if(!confirm(tqHost?"Close this 20 Questions room for everyone?":"Leave this room?"))return;
+    if(!(await CHIF.ui.confirm(tqHost?"Close this 20 Questions room for everyone?":"Leave this room?")))return;
     await tqOnLeave();return;
   }
   ppOpenHub();
@@ -34553,7 +34520,7 @@ async function tqHandleClick(a,btn){
   }
   if(a==="tq-dismiss"){await set(tqR("bgAction"),{type:"dismiss-q",byUid:uid,ts:Date.now()});return}
   if(a==="tq-giveup"){
-    if(!confirm("End this round and reveal the secret word?"))return;
+    if(!(await CHIF.ui.confirm("End this round and reveal the secret word?")))return;
     await set(tqR("bgAction"),{type:"reveal-giveup",byUid:uid,ts:Date.now()});
     return;
   }
@@ -37065,7 +37032,7 @@ document.addEventListener("click",async e=>{
     if(a==="modal-close"){ekModal=null;ekAlterDraft=null;ekSetActivity(null);ekRender();return}
     if(a==="home"){
       if((ekOff&&ekOff.phase!=="finished")||ekRoom){
-        if(!confirm(ekRoom?(ekHost?"Close this Exploding Kittens room for everyone?":"Leave this room?"):"Exit this Exploding Kittens game?"))return;
+        if(!(await CHIF.ui.confirm(ekRoom?(ekHost?"Close this Exploding Kittens room for everyone?":"Leave this room?"):"Exit this Exploding Kittens game?")))return;
       }
       if(ekRoom){await ekOnLeave();return}
       ekStopAll();
@@ -37076,12 +37043,12 @@ document.addEventListener("click",async e=>{
       if(ekScreen==="off-setup"||ekScreen==="on-start"){ekScreen="start";ekRender();return}
       if(ekScreen==="on-create"||ekScreen==="on-join"){ekScreen="on-start";ekRender();return}
       if(ekScreen==="off-game"){
-        if(ekOff&&ekOff.phase!=="finished"&&!confirm("Exit this Exploding Kittens match?"))return;
+        if(ekOff&&ekOff.phase!=="finished"&&!(await CHIF.ui.confirm("Exit this Exploding Kittens match?")))return;
         ekStopTimers();ek2ClearClasses();if(fsActive)fsExit(true);
         ekOff=null;ekModal=null;ekScreen="off-setup";ekRender();return;
       }
       if(ekRoom){
-        if(!confirm(ekHost?"Close this Exploding Kittens room for everyone?":"Leave this room?"))return;
+        if(!(await CHIF.ui.confirm(ekHost?"Close this Exploding Kittens room for everyone?":"Leave this room?")))return;
         await ekOnLeave();return;
       }
       ekReturnCardsHub();return;
@@ -38577,7 +38544,7 @@ document.addEventListener("click",async e=>{
       if(tid.length<3){admMsg="Enter a valid Special ID to delete.";admMsgType="err";admRenderModal();return}
       const rec=chifAdmAccounts?.[tid];
       const nm=rec?.lastName||"this account";
-      if(!confirm("⚠️ PERMANENTLY DELETE player ID \""+tid+"\" ("+nm+") from Firebase?\n\nThis completely removes the ID, coins, tokens, cards, friends & all account data. This cannot be undone!"))return;
+      if(!(await CHIF.ui.confirm("⚠️ PERMANENTLY DELETE player ID \""+tid+"\" ("+nm+") from Firebase?\n\nThis completely removes the ID, coins, tokens, cards, friends & all account data. This cannot be undone!")))return;
       try{
         await remove(ref(db,"chifAccounts/"+tid));
         const stubIds=Object.entries(chifAdmAccounts||{}).filter(([,v])=>chifNormId(v?.redirectedTo||"")===tid).map(([k])=>k);
@@ -38622,7 +38589,7 @@ document.addEventListener("click",async e=>{
         if(!oldSnap.exists()||oldSnap.val()?.redirectedTo){admMsg="Active account \""+oldId+"\" not found.";admMsgType="err";admRenderModal();return}
         const newSnap=await get(ref(db,"chifAccounts/"+newId));
         if(newSnap.exists()&&!newSnap.val()?.redirectedTo){admMsg="🚫 ID \""+newId+"\" is already taken by another account!";admMsgType="err";admRenderModal();return}
-        if(!confirm("Rename player ID \""+oldId+"\" → \""+newId+"\"?\n\nAll coins, tokens, cards & progress will move to "+newId+", and their device will automatically update and save "+newId+" when they open CHIFCHAF!"))return;
+        if(!(await CHIF.ui.confirm("Rename player ID \""+oldId+"\" → \""+newId+"\"?\n\nAll coins, tokens, cards & progress will move to "+newId+", and their device will automatically update and save "+newId+" when they open CHIFCHAF!")))return;
         const src=oldSnap.val()||{};
         const moved={...src,id:newId,renamedFrom:oldId,updatedAt:Date.now()};
         delete moved.redirectedTo;delete moved.redirectedAt;
@@ -38696,7 +38663,7 @@ document.addEventListener("click",async e=>{
     if(act==="reset-acct"||act==="reset-custom"){
       const tid=chifNormId(act==="reset-acct"?cb.dataset.ccId:(document.getElementById("adm-cc-id")?.value||chifAdmCustomId));
       if(tid.length<3){admMsg="Enter a valid Special ID to reset.";admMsgType="err";admRenderModal();return}
-      if(!confirm("Reset Special ID \""+tid+"\" back to factory default?\n\n• Coins → 5\n• Pokémon Collection → 0 cards\n• Battle Deck → Starter Deck\n• Stats → 0"))return;
+      if(!(await CHIF.ui.confirm("Reset Special ID \""+tid+"\" back to factory default?\n\n• Coins → 5\n• Pokémon Collection → 0 cards\n• Battle Deck → Starter Deck\n• Stats → 0")))return;
       try{
         const r=ref(db,"chifAccounts/"+tid);
         const s=await get(r);
@@ -40465,7 +40432,7 @@ function pkMount(body){
     +(pkRulesOpen?pkRulesModalHtml():"")
     +(pkRewardsOpen?pkRewardsModalHtml():"")
     +pkInspectModalHtml()
-    +'<p class="idg-small" style="text-align:center;margin-top:14px;opacity:.6">CHIFCHAF TCG <b style="color:#38bdf8">v226</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin-top:14px;opacity:.6">CHIFCHAF TCG <b style="color:#38bdf8">v227</b> · '+BUILD+'</p>'
   );
 }
 
@@ -41217,7 +41184,7 @@ document.addEventListener("click",async e=>{
       return;
     }
     if(a==="home"){
-      if(pkRoom&&!confirm(pkHost?"Close this Pokémon TCG room?":"Leave this battle room?"))return;
+      if(pkRoom&&!(await CHIF.ui.confirm(pkHost?"Close this Pokémon TCG room?":"Leave this battle room?")))return;
       if(pkRoom){await pkOnLeave();return}
       pkStopAll();
       if(window.CHIF_OPEN_HOME)window.CHIF_OPEN_HOME();else location.reload();
@@ -41227,13 +41194,13 @@ document.addEventListener("click",async e=>{
       if(pkScreen==="pack-pick"){pkCarouselSet=null;pkScreen="hub";pkTab="packs";pkRender();return}
       if(pkScreen==="rip"){pkRipState=null;pkScreen="hub";pkTab="packs";pkRender();return}
       if(pkScreen==="battle"){
-        if(pkBattle&&pkBattle.phase==="playing"&&!confirm("Exit this Pokémon TCG battle?"))return;
+        if(pkBattle&&pkBattle.phase==="playing"&&!(await CHIF.ui.confirm("Exit this Pokémon TCG battle?")))return;
         pkStopTimers();pkBattle=null;pkScreen="hub";pkTab="battle";pkRender();return;
       }
       if(pkScreen==="on-create"||pkScreen==="on-join"){pkScreen="hub";pkTab="battle";pkRender();return}
       if(pkScreen==="tr-create"||pkScreen==="tr-join"){pkScreen="hub";pkTab="trade";pkRender();return}
       if(pkRoom){
-        if(!confirm(pkHost?"Close this Pokémon TCG room?":"Leave this room?"))return;
+        if(!(await CHIF.ui.confirm(pkHost?"Close this Pokémon TCG room?":"Leave this room?")))return;
         await pkOnLeave();return;
       }
       pkStopAll();
@@ -42864,7 +42831,7 @@ function jhMount(body,title="🤣 Joking Hazard",allowFs=false){
     +(jhGalleryOpen?jhGalleryModalHtml(history,customCards):"")
     +(jhMakerOpen?jhMakerModalHtml():"")
     +jhZoomModalHtml()
-    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#4ade80">v226</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#4ade80">v227</b> · '+BUILD+'</p>'
   );
 }
 
@@ -43148,15 +43115,15 @@ document.addEventListener("click",async e=>{
     if(a==="zoom-close"){jhZoomCard=null;jhRender();return}
 
     if(a==="home"){
-      if(jhRoom&&!confirm(jhHost?"Close this Joking Hazard room?":"Leave this room?"))return;
+      if(jhRoom&&!(await CHIF.ui.confirm(jhHost?"Close this Joking Hazard room?":"Leave this room?")))return;
       if(jhRoom){await jhOnLeave();return}
       jhStopAll();
       if(window.CHIF_OPEN_HOME)window.CHIF_OPEN_HOME();else location.reload();
       return;
     }
     if(a==="back"){
-      if(jhRoom){if(!confirm(jhHost?"Close this Joking Hazard room?":"Leave this room?"))return;await jhOnLeave();return}
-      if(jhScreen==="local-play"){if(jhLocal&&jhLocal.phase!=="finished"&&!confirm("Exit this Joking Hazard match?"))return;jhLocal=null;jhScreen="start";jhRender();return}
+      if(jhRoom){if(!(await CHIF.ui.confirm(jhHost?"Close this Joking Hazard room?":"Leave this room?")))return;await jhOnLeave();return}
+      if(jhScreen==="local-play"){if(jhLocal&&jhLocal.phase!=="finished"&&!(await CHIF.ui.confirm("Exit this Joking Hazard match?")))return;jhLocal=null;jhScreen="start";jhRender();return}
       if(jhScreen==="local-setup"||jhScreen==="on-create"||jhScreen==="on-join"){jhScreen="start";jhRender();return}
       jhReturnCardsHub();return;
     }
@@ -44362,7 +44329,7 @@ function doMount(body,title="🍻 Drunk-Opoly 3D",allowFs=false){
     +(doRulesOpen?doRulesGuideHtml():"")
     +(doActiveRulesOpen?doActiveRulesModalHtml(rules):"")
     +doInspectTileModalHtml()
-    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#facc15">v226</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#facc15">v227</b> · '+BUILD+'</p>'
   );
 }
 
@@ -44506,15 +44473,15 @@ document.addEventListener("click",async e=>{
     if(a==="unpeek"){doPeekBoard=false;doRender();return}
 
     if(a==="home"){
-      if(doRoom&&!confirm(doHost?"Close this Drunk-Opoly room?":"Leave this room?"))return;
+      if(doRoom&&!(await CHIF.ui.confirm(doHost?"Close this Drunk-Opoly room?":"Leave this room?")))return;
       if(doRoom){await doOnLeave();return}
       doStopAll();
       if(window.CHIF_OPEN_HOME)window.CHIF_OPEN_HOME();else location.reload();
       return;
     }
     if(a==="back"){
-      if(doRoom){if(!confirm(doHost?"Close this Drunk-Opoly room?":"Leave this room?"))return;await doOnLeave();return}
-      if(doScreen==="local-play"){if(doLocal&&doLocal.phase!=="finished"&&!confirm("Exit this Drunk-Opoly game?"))return;doClearTimers();doLocal=null;doScreen="start";doRender();return}
+      if(doRoom){if(!(await CHIF.ui.confirm(doHost?"Close this Drunk-Opoly room?":"Leave this room?")))return;await doOnLeave();return}
+      if(doScreen==="local-play"){if(doLocal&&doLocal.phase!=="finished"&&!(await CHIF.ui.confirm("Exit this Drunk-Opoly game?")))return;doClearTimers();doLocal=null;doScreen="start";doRender();return}
       if(doScreen==="local-setup"||doScreen==="on-create"||doScreen==="on-join"){doScreen="start";doRender();return}
       doReturnBgHub();return;
     }
@@ -46287,7 +46254,7 @@ function casMount(body,title="🎰 Casino Royale"){
     +(casErr?'<div class="idg-error" style="margin:0">'+bgEsc(casErr)+'</div>':'')
     +body
     +'</div>'
-    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF CASINO <b style="color:#facc15">v226</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF CASINO <b style="color:#facc15">v227</b> · '+BUILD+'</p>'
   );
 }
 
@@ -46556,14 +46523,14 @@ document.addEventListener("click",async e=>{
   casErr="";
   try{
     if(a==="home"){
-      if(casRoom&&!confirm(casHost?"Close this Casino table?":"Leave this table?"))return;
+      if(casRoom&&!(await CHIF.ui.confirm(casHost?"Close this Casino table?":"Leave this table?")))return;
       if(casRoom){await casOnLeave();return}
       casStopAll();
       if(window.CHIF_OPEN_HOME)window.CHIF_OPEN_HOME();else location.reload();
       return;
     }
     if(a==="back"){
-      if(casRoom){if(!confirm(casHost?"Close this Casino table?":"Leave this table?"))return;await casOnLeave();return}
+      if(casRoom){if(!(await CHIF.ui.confirm(casHost?"Close this Casino table?":"Leave this table?")))return;await casOnLeave();return}
       if(casScreen==="offline"){casClearAnims();casBj=null;casBus=null;casCrash=null;casRlBets={};casMsg="";casSlotWon=false;casScreen="mode";casRender();return}
       if(casScreen==="mode"||casScreen==="on-create"||casScreen==="on-join"){casScreen="hub";casMsg="";casRender();return}
       casStopAll();
@@ -47612,7 +47579,7 @@ function trMount(inner,subTitle="Tournaments",icon="🏆"){
     +'</div>'
     +(trErr?'<div class="idg-error">'+bgEsc(trErr)+'</div>':'')
     +inner
-    +'<p class="idg-small" style="text-align:center;margin:10px 0 0;opacity:.75">CHIFCHAF <b style="color:#fde047">v226</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin:10px 0 0;opacity:.75">CHIFCHAF <b style="color:#fde047">v227</b> · '+BUILD+'</p>'
     +'</div>'
   );
 }
@@ -49540,7 +49507,7 @@ function pcRenderViewScreen(){
       +'</div>'
     +'</div>'
     +modalHtml
-    +'<p class="idg-small" style="text-align:center;margin:4px 0 0;opacity:.7">CHIFCHAF <b style="color:#fde047">v226</b> · Point Counters</p>'
+    +'<p class="idg-small" style="text-align:center;margin:4px 0 0;opacity:.7">CHIFCHAF <b style="color:#fde047">v227</b> · Point Counters</p>'
     +'</div>';
   pcLastPopCardId="";
 }
@@ -51010,7 +50977,7 @@ document.addEventListener("click",async e=>{
   if(a==="rem-member"){await pcRemoveMemberId(pb.dataset.v,pb.dataset.role);return}
   if(a==="reset-all"){
     const ct=pcGetActiveCounter();if(!ct||!pcCanEditCounter(ct))return;
-    if(!confirm("Reset every score in \""+ct.name+"\" to 0?"))return;
+    if(!(await CHIF.ui.confirm("Reset every score in \""+ct.name+"\" to 0?")))return;
     ct.cards.forEach(c=>c.score=0);
     pcUndoStack=[];pcModal="";
     window.CHIF_SFX?.play("click");
@@ -51102,7 +51069,7 @@ document.addEventListener("click",async e=>{
     if(a==="open-gg"){ggOpenHub();return}
     if(a==="open-qg"){qgOpenHub();return}
     if(a==="qg-sb-tab"){qgSbFilter=tb.dataset.v||"all";trRender();return}
-    if(a==="qg-sb-reset"){if(confirm("Reset the Quick Games Scoreboard?")){qgWriteSb({});trRender()}return}
+    if(a==="qg-sb-reset"){if((await CHIF.ui.confirm("Reset the Quick Games Scoreboard?"))){qgWriteSb({});trRender()}return}
     if(a==="view-mode"){trViewMode=tb.dataset.v==="graphic"?"graphic":"list";trRender();return}
     if(a==="tog-edit"){trEditMode=!trEditMode;trSwapSrc=null;if(trEditMode)trViewMode="list";trRender();return}
     if(a==="save-now"){trSaveCurrent(false);return}
@@ -51807,7 +51774,7 @@ function hsMount(body){
     +'</div>'
     +(hsHowOpen?hsRulesModalHtml():'')
     +(hsCustomOpen?hsCustomModalHtml():'')
-    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#ef4444">v226</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#ef4444">v227</b> · '+BUILD+'</p>'
   );
 }
 function hsRulesModalHtml(){
@@ -52960,7 +52927,7 @@ document.addEventListener("click",async e=>{
   try{
     if(a==="home"){
       if(hsRoom){
-        if(!confirm(hsHost?"Leave and close this Hot Seat room for everyone?":"Leave this Hot Seat room?"))return;
+        if(!(await CHIF.ui.confirm(hsHost?"Leave and close this Hot Seat room for everyone?":"Leave this Hot Seat room?")))return;
         if(hsHost)await update(hsR("scState"),{phase:"closed"}).catch(()=>{});
         await remove(ref(db,"rooms/"+hsRoom+"/players/"+uid)).catch(()=>{});
       }
@@ -52968,12 +52935,12 @@ document.addEventListener("click",async e=>{
     }
     if(a==="back"){
       if(hsRoom){
-        if(!confirm(hsHost?"Leave and close this Hot Seat room for everyone?":"Leave this Hot Seat room?"))return;
+        if(!(await CHIF.ui.confirm(hsHost?"Leave and close this Hot Seat room for everyone?":"Leave this Hot Seat room?")))return;
         if(hsHost)await update(hsR("scState"),{phase:"closed"}).catch(()=>{});
         await remove(ref(db,"rooms/"+hsRoom+"/players/"+uid)).catch(()=>{});
         hsStopAll();clearSession();stopPresence();hsScreen="hub";hsRender();return;
       }
-      if(hsScreen==="off-play"){if(!confirm("End this offline Hot Seat game?"))return;hsStopTimers();hsOff=null;hsScreen="off-setup";hsRender();return}
+      if(hsScreen==="off-play"){if(!(await CHIF.ui.confirm("End this offline Hot Seat game?")))return;hsStopTimers();hsOff=null;hsScreen="off-setup";hsRender();return}
       if(hsScreen==="hub"){hsClose();return}
       hsScreen="hub";hsRender();return;
     }
@@ -54466,7 +54433,7 @@ document.addEventListener("click",async e=>{
   if(act==="remove"){
     const fid=chifNormId(fb.dataset.fid);
     const nm=chifFriendsCache[fid]?.lastName||fid;
-    if(!confirm("Remove "+nm+" ("+fid+") from your Friends List?"))return;
+    if(!(await CHIF.ui.confirm("Remove "+nm+" ("+fid+") from your Friends List?")))return;
     await chifRemoveFriend(fid,false);
     return;
   }
@@ -54840,7 +54807,7 @@ function sfMount(body,extraModal=""){
     +(sfTacOpen?sfTacModalHtml():"")
     +extraModal
     +(sfErr?'<div class="idg-error">'+bgEsc(sfErr)+'</div>':'')
-    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#4ade80">v226</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#4ade80">v227</b> · '+BUILD+'</p>'
   );
 }
 
@@ -56324,7 +56291,7 @@ document.addEventListener("click",async e=>{
   try{
     if(a==="home"){
       if(sfRoom){
-        if(!confirm(sfHost?"Leave and close this Spyfall room for everyone?":"Leave this Spyfall room?"))return;
+        if(!(await CHIF.ui.confirm(sfHost?"Leave and close this Spyfall room for everyone?":"Leave this Spyfall room?")))return;
         if(sfHost)await update(sfR("scState"),{phase:"closed"}).catch(()=>{});
         await remove(ref(db,"rooms/"+sfRoom+"/players/"+uid)).catch(()=>{});
       }
@@ -56332,12 +56299,12 @@ document.addEventListener("click",async e=>{
     }
     if(a==="back"){
       if(sfRoom){
-        if(!confirm(sfHost?"Leave and close this Spyfall room for everyone?":"Leave this Spyfall room?"))return;
+        if(!(await CHIF.ui.confirm(sfHost?"Leave and close this Spyfall room for everyone?":"Leave this Spyfall room?")))return;
         if(sfHost)await update(sfR("scState"),{phase:"closed"}).catch(()=>{});
         await remove(ref(db,"rooms/"+sfRoom+"/players/"+uid)).catch(()=>{});
         sfStopOnline();clearSession();stopPresence();sfScreen="hub";sfRender();return;
       }
-      if(sfScreen==="off-play"){if(!confirm("End this offline Spyfall match?"))return;sfStopClocks();sfOff=null;sfScreen="off-setup";sfRender();return}
+      if(sfScreen==="off-play"){if(!(await CHIF.ui.confirm("End this offline Spyfall match?")))return;sfStopClocks();sfOff=null;sfScreen="off-setup";sfRender();return}
       if(sfScreen==="hub"){sfClose();return}
       sfScreen="hub";sfRender();return;
     }
@@ -56457,7 +56424,7 @@ document.addEventListener("click",async e=>{
     if(a==="on-force-start"&&sfHost){await sfHostBeginClock();return}
     if(a==="on-accuse"&&sfRoom){
       const tid=b.dataset.v;
-      if(!confirm("Stop the clock and accuse "+sfOnName(tid)+" of being a Spy?\n\nYou only get 1 accusation per round!"))return;
+      if(!(await CHIF.ui.confirm("Stop the clock and accuse "+sfOnName(tid)+" of being a Spy?\n\nYou only get 1 accusation per round!")))return;
       await sfSendAction({type:"accuse",targetUid:tid});return;
     }
     if(a==="on-acc-vote"&&sfRoom&&sfOnState.accuse?.voteKey){
@@ -56466,7 +56433,7 @@ document.addEventListener("click",async e=>{
       window.CHIF_SFX?.play("lockIn");sfRender();return;
     }
     if(a==="on-spy-reveal"&&sfRoom){
-      if(!confirm("Reveal yourself as a Spy and stop the clock to guess the location?"))return;
+      if(!(await CHIF.ui.confirm("Reveal yourself as a Spy and stop the clock to guess the location?")))return;
       sfTacOpen=false;
       await sfSendAction({type:"spy-reveal"});return;
     }
@@ -56834,7 +56801,7 @@ function dcMount(body){
     +(dcHowOpen?dcHowModalHtml():"")
     +(dcZoomId?('<div class="dx-zoom-modal" data-dc="zoom-close"><div class="dx-zoom-card">'+dcCardSvg(dcZoomId)+'</div><button type="button" class="chip on" data-dc="zoom-close">Close Evidence</button></div>'):"")
     +(dcErr?'<div class="idg-error">'+bgEsc(dcErr)+'</div>':'')
-    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#4ade80">v226</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#4ade80">v227</b> · '+BUILD+'</p>'
   );
 }
 
@@ -58026,7 +57993,7 @@ document.addEventListener("click",async e=>{
   try{
     if(a==="home"){
       if(dcRoom){
-        if(!confirm(dcHost?"Leave and close this Detective Club room for everyone?":"Leave this Detective Club room?"))return;
+        if(!(await CHIF.ui.confirm(dcHost?"Leave and close this Detective Club room for everyone?":"Leave this Detective Club room?")))return;
         if(dcHost)await update(dcR("scState"),{phase:"closed"}).catch(()=>{});
         await remove(ref(db,"rooms/"+dcRoom+"/players/"+uid)).catch(()=>{});
       }
@@ -58034,12 +58001,12 @@ document.addEventListener("click",async e=>{
     }
     if(a==="back"){
       if(dcRoom){
-        if(!confirm(dcHost?"Leave and close this Detective Club room for everyone?":"Leave this Detective Club room?"))return;
+        if(!(await CHIF.ui.confirm(dcHost?"Leave and close this Detective Club room for everyone?":"Leave this Detective Club room?")))return;
         if(dcHost)await update(dcR("scState"),{phase:"closed"}).catch(()=>{});
         await remove(ref(db,"rooms/"+dcRoom+"/players/"+uid)).catch(()=>{});
         dcStopOnline();clearSession();stopPresence();dcScreen="hub";dcRender();return;
       }
-      if(dcScreen==="off-play"){if(!confirm("End this offline Detective Club match?"))return;dcOff=null;dcScreen="off-setup";dcRender();return}
+      if(dcScreen==="off-play"){if(!(await CHIF.ui.confirm("End this offline Detective Club match?")))return;dcOff=null;dcScreen="off-setup";dcRender();return}
       if(dcScreen==="hub"){dcScreen="";cgScreen="hub";cgRender();return}
       dcScreen="hub";dcRender();return;
     }
@@ -59774,7 +59741,7 @@ document.addEventListener("click",async e=>{
 
     if(a==="back"){
       if(gwRoom){
-        if(!confirm(gwHost?"Leave and close this Guess Who? room for both players?":"Leave this Guess Who? room?"))return;
+        if(!(await CHIF.ui.confirm(gwHost?"Leave and close this Guess Who? room for both players?":"Leave this Guess Who? room?")))return;
         const c=gwRoom,h=gwHost;
         clearSession();stopPresence();gwStopAll();
         if(h)await update(ref(db,"rooms/"+c+"/bgState"),{phase:"closed"}).catch(()=>{});
@@ -60236,7 +60203,7 @@ async function rkResetPlayerChess(pKey){
 async function rkWipeGameFromAllPlayers(gameKey){
   const nk=rkNormKey(gameKey);
   const gm=rkGameMeta(nk);
-  if(!confirm("Remove all recorded wins for "+gm.name+" from EVERY player?"))return;
+  if(!(await CHIF.ui.confirm("Remove all recorded wins for "+gm.name+" from EVERY player?")))return;
   const updates={};
   const nextRanks={};
   Object.entries(bgRanks||{}).forEach(([pk,v])=>{
@@ -60672,7 +60639,7 @@ document.addEventListener("click",async e=>{
   if(a==="edit-p"){rkEditPlayerKey=b.dataset.p||"";window.CHIF_SFX?.play("soft");rkRenderModal();return}
   if(a==="adj-win"){await rkAdjustPlayerGameWin(b.dataset.p,b.dataset.g,+b.dataset.d||0);window.CHIF_SFX?.play("soft");return}
   if(a==="del-pgame"){
-    if(!confirm("Take off all "+rkGameMeta(b.dataset.g).name+" wins from this player?"))return;
+    if(!(await CHIF.ui.confirm("Take off all "+rkGameMeta(b.dataset.g).name+" wins from this player?")))return;
     await rkRemoveGameFromPlayer(b.dataset.p,b.dataset.g);window.CHIF_SFX?.play("soft");return;
   }
   if(a==="add-pwin"){
@@ -60681,15 +60648,15 @@ document.addEventListener("click",async e=>{
     await rkAdjustPlayerGameWin(b.dataset.p,gid,1);window.CHIF_SFX?.play("coin");return;
   }
   if(a==="reset-pwins"){
-    if(!confirm("Reset ALL game wins for this player to 0?"))return;
+    if(!(await CHIF.ui.confirm("Reset ALL game wins for this player to 0?")))return;
     await rkResetPlayerWins(b.dataset.p);window.CHIF_SFX?.play("soft");return;
   }
   if(a==="reset-chess"){
-    if(!confirm("Reset this player's Chess ELO back to 1000?"))return;
+    if(!(await CHIF.ui.confirm("Reset this player's Chess ELO back to 1000?")))return;
     await rkResetPlayerChess(b.dataset.p);window.CHIF_SFX?.play("soft");return;
   }
   if(a==="del-player"){
-    if(!confirm("Remove this player completely from all scoreboards?"))return;
+    if(!(await CHIF.ui.confirm("Remove this player completely from all scoreboards?")))return;
     rkEditPlayerKey="";
     await rkSavePlayerEntry(b.dataset.p,null);window.CHIF_SFX?.play("soft");return;
   }
@@ -60704,7 +60671,7 @@ document.addEventListener("click",async e=>{
     return;
   }
   if(a==="wipe-all"){
-    if(!confirm("Permanently reset ALL scoreboards & Chess ELO for everyone?"))return;
+    if(!(await CHIF.ui.confirm("Permanently reset ALL scoreboards & Chess ELO for everyone?")))return;
     bgRanks={};bgSaveLocalRanks({});
     if(uid)await remove(ref(db,"boardGameRanks")).catch(()=>{});
     rkRefreshAllViews();window.CHIF_SFX?.play("alarm");return;
@@ -63823,7 +63790,7 @@ document.addEventListener("click",async e=>{
     return;
   }
   if(a==="on-giveup"){
-    if(!confirm(waiIsFa()?"مطمئنی می‌خوای تسلیم بشی و اسم روی پیشانیت رو ببینی؟":"Reveal your own forehead identity and give up?"))return;
+    if(!(await CHIF.ui.confirm(waiIsFa()?"مطمئنی می‌خوای تسلیم بشی و اسم روی پیشانیت رو ببینی؟":"Reveal your own forehead identity and give up?")))return;
     await waiSendAction("give-up",{});
     return;
   }
@@ -65126,7 +65093,7 @@ document.addEventListener("click",async e=>{
     if(a==="close-inspect"){hcInspectCell=null;hcRender();return}
     if(a==="zoom"){hcZoom=Math.max(1,Math.min(3,+b.dataset.v||1));window.CHIF_SFX?.play("soft");hcRender();return}
     if(a==="home"){
-      if(hcRoom&&!confirm(hcHost?"Close this Hues & Cues room for everyone?":"Leave this room?"))return;
+      if(hcRoom&&!(await CHIF.ui.confirm(hcHost?"Close this Hues & Cues room for everyone?":"Leave this room?")))return;
       if(hcRoom){
         if(hcHost)await update(hcR("bgState"),{phase:"closed"}).catch(()=>{});
         await remove(ref(db,"rooms/"+hcRoom+"/players/"+uid)).catch(()=>{});
@@ -65135,7 +65102,7 @@ document.addEventListener("click",async e=>{
     }
     if(a==="back"){
       if(hcRoom){
-        if(!confirm(hcHost?"Close this Hues & Cues room for everyone?":"Leave this room?"))return;
+        if(!(await CHIF.ui.confirm(hcHost?"Close this Hues & Cues room for everyone?":"Leave this room?")))return;
         if(hcHost)await update(hcR("bgState"),{phase:"closed"}).catch(()=>{});
         await remove(ref(db,"rooms/"+hcRoom+"/players/"+uid)).catch(()=>{});
         if(fsActive)fsExit(true);
@@ -65143,7 +65110,7 @@ document.addEventListener("click",async e=>{
         clearSession();stopPresence();hcStopOnline();hcScreen="hub";hcRender();return;
       }
       if(hcScreen==="off-play"){
-        if(hcOff&&hcOff.phase!=="finished"&&!confirm("End this offline Hues & Cues match?"))return;
+        if(hcOff&&hcOff.phase!=="finished"&&!(await CHIF.ui.confirm("End this offline Hues & Cues match?")))return;
         if(fsActive)fsExit(true);
         document.body.classList.remove("hc-fs-studio");
         hcOff=null;hcScreen="off-setup";hcRender();return;
@@ -70760,7 +70727,7 @@ document.addEventListener("click",async e=>{
       admMsg="✓ Website stats refreshed!";admMsgType="ok";admRenderModal();return;
     }
     if(act==="reset"){
-      if(!confirm("Reset all Website Stats counters (visits, plays, daily history, top games)? Live sessions & accounts will NOT be deleted."))return;
+      if(!(await CHIF.ui.confirm("Reset all Website Stats counters (visits, plays, daily history, top games)? Live sessions & accounts will NOT be deleted.")))return;
       try{
         await update(ref(db,"siteStats"),{summary:null,daily:null,games:null,devices:null});
         admMsg="✓ Website stats reset to 0!";admMsgType="ok";
@@ -73574,7 +73541,7 @@ function f7Mount(body,extraModal=""){
         +'<button type="button" class="chip" data-f7="rules-open" style="padding:7px 10px;font-size:12.5px;white-space:nowrap;flex:none">? Rules</button>'
         +'<button type="button" class="chip" data-f7="home" style="white-space:nowrap;flex:none">Home</button></div>'
         +'<div class="b-flow">'+(f7Err?'<div class="idg-error">'+bgEsc(f7Err)+'</div>':'')+body+'</div>'
-        +'<p class="idg-small" style="text-align:center;margin-top:14px">Card Table · Flip 7 <b style="color:#fde047">v226</b> · '+BUILD+'</p>'
+        +'<p class="idg-small" style="text-align:center;margin-top:14px">Card Table · Flip 7 <b style="color:#fde047">v227</b> · '+BUILD+'</p>'
       :body+chifGmFabHtml(chifGmCtx)+chifGmRenderMenuModal()
     )
     +(f7RulesOpen?f7RulesModalHtml():"")
@@ -74095,7 +74062,7 @@ document.addEventListener("click",async e=>{
       return;
     }
     if(a==="home"){
-      if(f7Room&&!confirm(f7Host?"Close this Flip 7 room for everyone?":"Leave this room?"))return;
+      if(f7Room&&!(await CHIF.ui.confirm(f7Host?"Close this Flip 7 room for everyone?":"Leave this room?")))return;
       if(f7Room){await f7OnLeave();return}
       f7StopAll();
       if(window.CHIF_OPEN_HOME)window.CHIF_OPEN_HOME();else location.reload();
@@ -74106,7 +74073,7 @@ document.addEventListener("click",async e=>{
       if(f7Screen==="off-setup"||f7Screen==="on-start"){f7Screen="start";f7Render();return}
       if(f7Screen==="on-create"||f7Screen==="on-join"){f7Screen="on-start";f7Render();return}
       if(f7Screen==="on-lobby"){
-        if(confirm(f7Host?"Close this Flip 7 room for everyone?":"Leave this room?"))await f7OnLeave();
+        if((await CHIF.ui.confirm(f7Host?"Close this Flip 7 room for everyone?":"Leave this room?")))await f7OnLeave();
         return;
       }
       f7ReturnCardsHub();return;
@@ -74131,7 +74098,7 @@ document.addEventListener("click",async e=>{
     if(a==="on-make"){await f7OnCreate();return}
     if(a==="on-dojoin"){await f7OnJoin();return}
     if(a==="on-leave"){
-      if(confirm(f7Host?"Close this Flip 7 room for everyone?":"Leave this room?"))await f7OnLeave();
+      if((await CHIF.ui.confirm(f7Host?"Close this Flip 7 room for everyone?":"Leave this room?")))await f7OnLeave();
       return;
     }
     if(a==="on-target"&&f7Host&&f7Room){await update(f7R("meta"),{targetScore:+btn.dataset.v||200});return}
@@ -75445,13 +75412,13 @@ document.addEventListener("click",async e=>{
     if(a==="rules-close"){bbRulesOpen=false;bbRender();return}
     if(a==="modal-close"){bbModal=null;bbRender();return}
     if(a==="home"){
-      if(bbRoom&&!confirm(bbHost?"Close this Bomb Busters room?":"Leave this room?"))return;
+      if(bbRoom&&!(await CHIF.ui.confirm(bbHost?"Close this Bomb Busters room?":"Leave this room?")))return;
       if(bbRoom){await bbOnLeave();return}
       bbStopAll();if(window.CHIF_OPEN_HOME)window.CHIF_OPEN_HOME();return;
     }
     if(a==="back"){
       if(bbScreen==="off-setup"||bbScreen==="on-start"){bbScreen="hub";bbRender();return}
-      if(bbScreen==="on-lobby"){if(confirm(bbHost?"Close this room?":"Leave this room?"))await bbOnLeave();return}
+      if(bbScreen==="on-lobby"){if((await CHIF.ui.confirm(bbHost?"Close this room?":"Leave this room?")))await bbOnLeave();return}
       bbReturnBoardHub();return;
     }
     if(a==="go-ai"){bbSetup.mode="ai";bbScreen="off-setup";bbRender();return}
@@ -75469,7 +75436,7 @@ document.addEventListener("click",async e=>{
 
     if(a==="on-create"){bbBusy=true;bbRender();try{await bbOnCreate()}finally{bbBusy=false;bbRender()}return}
     if(a==="on-join"){bbBusy=true;bbRender();try{await bbOnJoin()}finally{bbBusy=false;bbRender()}return}
-    if(a==="on-leave"){if(confirm(bbHost?"Close this room?":"Leave this room?"))await bbOnLeave();return}
+    if(a==="on-leave"){if((await CHIF.ui.confirm(bbHost?"Close this room?":"Leave this room?")))await bbOnLeave();return}
     if(a==="on-set-mission"&&bbHost&&bbRoom){
       const mId=+btn.dataset.v||1;bbSetup.missionId=mId;
       await update(bbR("meta"),{missionId:mId});return;
@@ -75558,7 +75525,7 @@ document.addEventListener("click",async e=>{
 
 
 // ============================================================================
-// v226: TRAP QUEST — 3D ISOMETRIC TACTICAL ARENA x ULTIMATE CHICKEN HORSE TRAPS
+// v227: TRAP QUEST — 3D ISOMETRIC TACTICAL ARENA x ULTIMATE CHICKEN HORSE TRAPS
 // ============================================================================
 const TRQ_GRID=9;
 const TRQ_DIRS=[
@@ -77823,7 +77790,7 @@ document.addEventListener("click",async e=>{
     if(a==="off-start"){trqStartOffline();return}
     if(a==="on-create"){trqBusy=true;trqRender();try{await trqOnCreate()}finally{trqBusy=false;trqRender()}return}
     if(a==="on-join"){trqBusy=true;trqRender();try{await trqOnJoin()}finally{trqBusy=false;trqRender()}return}
-    if(a==="on-leave"){if(!confirm(trqHost?"Close this Trap Quest room for everyone?":"Leave this room?"))return;await trqOnLeave();return}
+    if(a==="on-leave"){if(!(await CHIF.ui.confirm(trqHost?"Close this Trap Quest room for everyone?":"Leave this room?")))return;await trqOnLeave();return}
     if(a==="on-cls"&&trqRoom&&uid){await update(trqR("meta/classes"),{[uid]:btn.dataset.v||"archer"});return}
     if(a==="on-map"&&trqRoom&&trqHost){await update(trqR("meta"),{mapId:btn.dataset.v||"meadow"});return}
     if(a==="on-gmode"&&trqRoom&&trqHost){await update(trqR("meta"),{gameMode:btn.dataset.v||"lms"});return}
@@ -77855,7 +77822,7 @@ document.addEventListener("click",async e=>{
 
 
 // ============================================================================
-// v226: CHIF TRAPS RUNS (PART 3) — 8 STAGES · 8 MASCOTS + HATS · CREATIVE MODE
+// v227: CHIF TRAPS RUNS (PART 3) — 8 STAGES · 8 MASCOTS + HATS · CREATIVE MODE
 // ============================================================================
 const CTR_W=1200,CTR_H=675,CTR_CELL=50;
 
@@ -78089,7 +78056,7 @@ let ctrRaf=0,ctrLastTs=0,ctrAcc=0;
 let ctrCanvasBound=null,ctrPadBound=null;
 let ctrKeys={};
 
-// --- DROP 1 (v226): FUNKY GROOVE SOUNDTRACK & CRISP CARTOON SFX ---
+// --- DROP 1 (v227): FUNKY GROOVE SOUNDTRACK & CRISP CARTOON SFX ---
 const CTR_AUDIO=(()=>{
   const KEY="chif_ctr_bgm_v1";
   let musicOff=false;
@@ -78352,7 +78319,7 @@ function ctrCreateMatch(players,opts){
 
 
 // ============================================================================
-// DROP 3 (v226): INTERACTIVE TREEHOUSE HUB LOBBY (SOLO · ONLINE · TV MODE)
+// DROP 3 (v227): INTERACTIVE TREEHOUSE HUB LOBBY (SOLO · ONLINE · TV MODE)
 // ============================================================================
 const CTR_TH_BLOCKS=[
   {x:20,y:585,w:1160,h:90,kind:"th_ground"},
@@ -81819,7 +81786,7 @@ function ctrRender(){
       +'<button type="button" class="chip" data-ctr="rules-open" style="padding:7px 10px;font-size:12.5px;white-space:nowrap;flex:none">? Rules</button>'
       +'<button type="button" class="chip" data-ctr="home" style="white-space:nowrap;flex:none">Home</button></div>'
       +'<div class="b-flow">'+(ctrErr?'<div class="idg-error">'+bgEsc(ctrErr)+'</div>':'')+body+'</div>'
-      +'<p class="idg-small" style="text-align:center;margin-top:14px">Board &amp; Arcade · Chif Traps Runs v226 · '+BUILD+'</p>'
+      +'<p class="idg-small" style="text-align:center;margin-top:14px">Board &amp; Arcade · Chif Traps Runs v227 · '+BUILD+'</p>'
       +(ctrRulesOpen?ctrRulesModalHtml():"")
   );
 }
@@ -81912,7 +81879,7 @@ document.addEventListener("click",async e=>{
     if(a==="off-start"){ctrStartOffline();return}
     if(a==="on-create"){ctrBusy=true;ctrRender();try{await ctrOnCreate()}finally{ctrBusy=false;ctrRender()}return}
     if(a==="on-join"){ctrBusy=true;ctrRender();try{await ctrOnJoin()}finally{ctrBusy=false;ctrRender()}return}
-    if(a==="on-leave"){if(!confirm(ctrHost?"Close this Chif Traps Runs room for everyone?":"Leave this room?"))return;await ctrOnLeave();return}
+    if(a==="on-leave"){if(!(await CHIF.ui.confirm(ctrHost?"Close this Chif Traps Runs room for everyone?":"Leave this room?")))return;await ctrOnLeave();return}
     if(a==="tv-set"&&ctrRoom&&ctrHost){await update(ctrR("meta"),{tvUid:btn.dataset.v||""});return}
     if(a==="tv-focus"&&ctrRoom&&(ctrHost||ctrIsMeTv())){chifGmMenuOpen=false;await update(ctrR("meta"),{tvFocus:btn.dataset.v==="both"?"both":"tv-only"});return;}
     if(a==="on-mas"&&ctrRoom&&uid){await update(ctrR("meta/mascots"),{[uid]:btn.dataset.v||"fox"});return}
@@ -81980,7 +81947,7 @@ document.addEventListener("click",async e=>{
 
 
 // ============================================================================
-// v226: CHIFOPOLY (PART 1) — LUXURY TV BOARD + CINEMATIC PHONE CONTROLLERS
+// v227: CHIFOPOLY (PART 1) — LUXURY TV BOARD + CINEMATIC PHONE CONTROLLERS
 // ============================================================================
 const MN_TOKENS=[
   {id:"hat",name:"Top Hat",ico:"🎩",col:"#38bdf8"},
@@ -84830,7 +84797,7 @@ document.addEventListener("click",async e=>{
     if(a==="off-start"){mnStartOffline();return}
     if(a==="on-create"){mnBusy=true;mnRender();try{await mnOnCreate()}finally{mnBusy=false;mnRender()}return}
     if(a==="on-join"){mnBusy=true;mnRender();try{await mnOnJoin()}finally{mnBusy=false;mnRender()}return}
-    if(a==="on-leave"){if(!confirm(mnHost?"Close this Chifopoly table for everyone?":"Leave this table?"))return;await mnOnLeave();return}
+    if(a==="on-leave"){if(!(await CHIF.ui.confirm(mnHost?"Close this Chifopoly table for everyone?":"Leave this table?")))return;await mnOnLeave();return}
     if(a==="tv-set"&&mnRoom&&mnHost){await update(mnR("meta"),{tvUid:btn.dataset.v||""});return}
     if(a==="on-tok"&&mnRoom&&uid){await update(mnR("meta/tokens"),{[uid]:btn.dataset.v||"hat"});return}
     if(a==="on-theme"&&mnRoom&&mnHost){await update(mnR("meta"),{theme:btn.dataset.v||"london"});return}
@@ -84860,7 +84827,7 @@ document.addEventListener("click",async e=>{
     if(a==="act-trade-decline"){await mnDispatchAction({type:"trade-decline"});return}
     if(a==="act-trade-cancel"){await mnDispatchAction({type:"trade-cancel"});return}
     if(a==="act-debt-pay"){await mnDispatchAction({type:"debt-pay"});return}
-    if(a==="act-debt-bankrupt"){if(confirm("Declare Bankruptcy and transfer your remaining assets?"))await mnDispatchAction({type:"debt-bankrupt"});return}
+    if(a==="act-debt-bankrupt"){if((await CHIF.ui.confirm("Declare Bankruptcy and transfer your remaining assets?")))await mnDispatchAction({type:"debt-bankrupt"});return}
   }catch(err){
     mnErr=err?.message||String(err);
     mnRender();
@@ -84870,7 +84837,7 @@ document.addEventListener("click",async e=>{
 
 
 // ============================================================================
-// v226: ADMIN GAME NOTICES & STATUS RIBBONS ENGINE
+// v227: ADMIN GAME NOTICES & STATUS RIBBONS ENGINE
 // Synced live via existing Firebase appConfig/ui (admCfg.gameNotices)
 // ============================================================================
 const CHIF_NOTICE_STATUSES=[
@@ -85097,7 +85064,7 @@ document.addEventListener("input",e=>{
   }
 });
 
-document.addEventListener("click",e=>{
+document.addEventListener("click",async e=>{
   const b=e.target.closest("[data-adm-nt]");
   if(!b||!admUnlocked)return;
   e.preventDefault();e.stopImmediatePropagation();
@@ -85121,7 +85088,7 @@ document.addEventListener("click",e=>{
     admDirty=true;admApplyHomeUi();admRefreshActiveHubs();admRenderModal();return;
   }
   if(act==="clear-all"){
-    if(!confirm("Clear all game ribbons & notices?"))return;
+    if(!(await CHIF.ui.confirm("Clear all game ribbons & notices?")))return;
     admCfg.gameNotices={};admNoticeEdit="";
     admDirty=true;admApplyHomeUi();admRefreshActiveHubs();admRenderModal();return;
   }
@@ -85130,7 +85097,7 @@ document.addEventListener("click",e=>{
 
 
 // ============================================================================
-// v226 Phase 4: Master Unmount Sweep, Home Router & Full 66-Game Registry
+// v227 Phase 4: Master Unmount Sweep, Home Router & Full 66-Game Registry
 // ============================================================================
 function chifMasterUnmountAll(opts){
   const cfg=opts||{};
