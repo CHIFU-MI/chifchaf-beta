@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#1e1338"/>
+  <rect x="32" y="92" width="76" height="114" rx="12" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+  <text x="70" y="160" text-anchor="middle" font-size="42" fill="#dc2626">♥</text>
+  <rect x="118" y="92" width="76" height="114" rx="12" fill="#fff" stroke="#111" stroke-width="4"/>
+  <text x="156" y="160" text-anchor="middle" font-size="42" fill="#111">♠</text>
+  <rect x="204" y="92" width="76" height="114" rx="12" fill="#fff" stroke="#ef4444" stroke-width="4"/>
+  <text x="242" y="160" text-anchor="middle" font-size="42" fill="#dc2626">♦</text>
+  <rect x="290" y="92" width="76" height="114" rx="12" fill="#fde047" stroke="#f59e0b" stroke-width="4"/>
+  <text x="328" y="160" text-anchor="middle" font-size="38" fill="#111">?</text>
+  <text x="200" y="294" text-anchor="middle" font-family="Arial Black" font-size="38" fill="#fde047">RIDE THE BUS</text>
+  <text x="200" y="334" text-anchor="middle" font-family="Arial Black" font-size="16" fill="#93c5fd">4-STAGE 15× GAUNTLET</text>
+</svg>

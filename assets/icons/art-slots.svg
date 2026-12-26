@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#1a0b2e"/>
+  <rect x="34" y="62" width="332" height="206" rx="26" fill="#2e1065" stroke="#facc15" stroke-width="6"/>
+  <rect x="56" y="96" width="84" height="136" rx="14" fill="#fffbeb" stroke="#f59e0b" stroke-width="4"/>
+  <rect x="158" y="96" width="84" height="136" rx="14" fill="#fffbeb" stroke="#f59e0b" stroke-width="4"/>
+  <rect x="260" y="96" width="84" height="136" rx="14" fill="#fffbeb" stroke="#f59e0b" stroke-width="4"/>
+  <text x="98" y="185" text-anchor="middle" font-family="Arial Black" font-size="68" fill="#dc2626">7</text>
+  <text x="200" y="185" text-anchor="middle" font-family="Arial Black" font-size="68" fill="#dc2626">7</text>
+  <text x="302" y="185" text-anchor="middle" font-family="Arial Black" font-size="68" fill="#dc2626">7</text>
+  <text x="200" y="338" text-anchor="middle" font-family="Arial Black" font-size="42" fill="#fde047">NEON SLOTS</text>
+</svg>

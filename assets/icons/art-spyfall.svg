@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <radialGradient id="sfg" cx="50%" cy="38%" r="68%">
+      <stop offset="0%" stop-color="#193342"/>
+      <stop offset="52%" stop-color="#11162b"/>
+      <stop offset="100%" stop-color="#050811"/>
+    </radialGradient>
+    <radialGradient id="sfrad" cx="50%" cy="44%" r="44%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#a855f7" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sfgold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="55%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="sfred" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff4d6d"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#sfg)"/>
+  <circle cx="200" cy="172" r="158" fill="url(#sfrad)"/>
+  <g fill="none" stroke="#22c55e" stroke-opacity="0.22" stroke-width="1.6">
+    <circle cx="200" cy="172" r="56"/>
+    <circle cx="200" cy="172" r="102"/>
+    <circle cx="200" cy="172" r="148"/>
+    <line x1="200" y1="18" x2="200" y2="326"/>
+    <line x1="46" y1="172" x2="354" y2="172"/>
+  </g>
+  <path d="M200 172 L310 70 A150 150 0 0 1 348 172 Z" fill="#22c55e" fill-opacity="0.14"/>
+  <g transform="rotate(-10 78 86)">
+    <rect x="26" y="64" width="104" height="28" rx="6" fill="#0f2933" stroke="#4ade80" stroke-width="2"/>
+    <text x="78" y="83" text-anchor="middle" font-family="Arial Black,sans-serif" font-size="11" fill="#86efac">CLASSIC · SF2</text>
+  </g>
+  <g transform="rotate(8 320 74)">
+    <rect x="262" y="54" width="116" height="28" rx="6" fill="#3b1d5e" stroke="#e879f9" stroke-width="2"/>
+    <text x="320" y="73" text-anchor="middle" font-family="Arial Black,sans-serif" font-size="10.5" fill="#f5d0fe">TIME · DC · MIX</text>
+  </g>
+  <g transform="rotate(-8 112 212)">
+    <rect x="40" y="136" width="128" height="158" rx="12" fill="#e6cfa0" stroke="#78350f" stroke-width="3"/>
+    <rect x="40" y="122" width="54" height="18" rx="6" fill="#d9bc82" stroke="#78350f" stroke-width="2.5"/>
+    <line x1="56" y1="166" x2="148" y2="166" stroke="#78350f" stroke-opacity="0.45" stroke-width="4" stroke-linecap="round"/>
+    <line x1="56" y1="182" x2="132" y2="182" stroke="#78350f" stroke-opacity="0.45" stroke-width="4" stroke-linecap="round"/>
+    <rect x="54" y="210" width="96" height="28" rx="5" fill="none" stroke="#dc2626" stroke-width="3"/>
+    <text x="102" y="229" text-anchor="middle" font-family="Arial Black,Impact,sans-serif" font-size="13" fill="#dc2626" letter-spacing="1.2">TOP SECRET</text>
+  </g>
+  <g transform="translate(212,162)">
+    <path d="M-86 122 C-82 62 -46 38 0 38 C46 38 82 62 86 122 Z" fill="#090d16" stroke="#f5c542" stroke-width="3"/>
+    <path d="M-42 42 L0 94 L42 42 L26 24 L0 58 L-26 24 Z" fill="#182235" stroke="#f5c542" stroke-width="2.4"/>
+    <path d="M-11 66 L0 116 L11 66 L0 54 Z" fill="url(#sfred)"/>
+    <ellipse cx="0" cy="-6" rx="40" ry="44" fill="#070a12" stroke="#334155" stroke-width="2"/>
+    <path d="M-24 -6 Q-14 -14 -5 -6 Q-14 0 -24 -6 Z" fill="#fde047"/>
+    <path d="M5 -6 Q14 -14 24 -6 Q14 0 5 -6 Z" fill="#fde047"/>
+    <ellipse cx="0" cy="-34" rx="74" ry="16" fill="#0c1220" stroke="#f5c542" stroke-width="3"/>
+    <path d="M-46 -36 C-42 -78 -24 -94 0 -86 C24 -94 42 -78 46 -36 Z" fill="#111827" stroke="#f5c542" stroke-width="3"/>
+    <path d="M-44 -43 Q0 -34 44 -43 L46 -34 Q0 -25 -46 -34 Z" fill="url(#sfred)"/>
+  </g>
+  <rect x="0" y="284" width="400" height="116" fill="#050811" fill-opacity="0.92"/>
+  <line x1="24" y1="286" x2="376" y2="286" stroke="url(#sfgold)" stroke-width="3"/>
+  <text x="200" y="344" text-anchor="middle" font-family="Arial Black,Impact,sans-serif" font-size="56" font-weight="900" fill="url(#sfgold)" letter-spacing="4">SPYFALL</text>
+  <text x="200" y="376" text-anchor="middle" font-family="Arial,sans-serif" font-size="13.5" font-weight="800" fill="#86efac" letter-spacing="2.4">4 EDITIONS · 90 PLACES · MIX MODE</text>
+</svg>

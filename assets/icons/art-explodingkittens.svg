@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <radialGradient id="ekbg" cx="50%" cy="44%" r="62%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="32%" stop-color="#f97316"/>
+      <stop offset="72%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#450a0a"/>
+    </radialGradient>
+    <radialGradient id="ekbomb" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#52525b"/>
+      <stop offset="45%" stop-color="#18181b"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </radialGradient>
+    <pattern id="ekdots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r="2.2" fill="#000" fill-opacity="0.13"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="400" fill="url(#ekbg)"/>
+  <g fill="#fff7ed" fill-opacity="0.16" transform="translate(200,175)">
+    <polygon points="0,0 -26,-230 26,-230"/>
+    <polygon points="0,0 -26,-230 26,-230" transform="rotate(30)"/>
+    <polygon points="0,0 -26,-230 26,-230" transform="rotate(60)"/>
+    <polygon points="0,0 -26,-230 26,-230" transform="rotate(90)"/>
+    <polygon points="0,0 -26,-230 26,-230" transform="rotate(120)"/>
+    <polygon points="0,0 -26,-230 26,-230" transform="rotate(150)"/>
+    <polygon points="0,0 -26,-230 26,-230" transform="rotate(180)"/>
+    <polygon points="0,0 -26,-230 26,-230" transform="rotate(210)"/>
+    <polygon points="0,0 -26,-230 26,-230" transform="rotate(240)"/>
+    <polygon points="0,0 -26,-230 26,-230" transform="rotate(270)"/>
+    <polygon points="0,0 -26,-230 26,-230" transform="rotate(300)"/>
+    <polygon points="0,0 -26,-230 26,-230" transform="rotate(330)"/>
+  </g>
+  <rect width="400" height="400" fill="url(#ekdots)"/>
+  <!-- Comic explosion jagged burst -->
+  <polygon points="200,32 225,84 282,56 268,116 334,116 290,164 344,205 280,224 306,280 242,262 214,310 184,264 118,284 142,226 76,204 128,162 84,112 150,114 134,54 188,82" fill="#fef08a" stroke="#140c10" stroke-width="7" stroke-linejoin="round"/>
+  <!-- Cute chaotic comic cat behind bomb -->
+  <g transform="translate(152,148)">
+    <!-- Ears -->
+    <polygon points="-58,-44 -68,-102 -12,-70" fill="#fffdf5" stroke="#140c10" stroke-width="7" stroke-linejoin="round"/>
+    <polygon points="-52,-54 -57,-86 -24,-66" fill="#fda4af"/>
+    <polygon points="58,-44 68,-102 12,-70" fill="#fffdf5" stroke="#140c10" stroke-width="7" stroke-linejoin="round"/>
+    <polygon points="52,-54 57,-86 24,-66" fill="#fda4af"/>
+    <!-- Head & chubby body -->
+    <ellipse cx="0" cy="4" rx="76" ry="66" fill="#fffdf5" stroke="#140c10" stroke-width="7"/>
+    <!-- Cheek stripes -->
+    <path d="M-70,0 L-50,-4 M-72,14 L-50,12 M70,0 L50,-4 M72,14 L50,12" stroke="#140c10" stroke-width="5" stroke-linecap="round"/>
+    <!-- Big chaotic cartoon eyes -->
+    <circle cx="-26" cy="-10" r="17" fill="#ffffff" stroke="#140c10" stroke-width="5"/>
+    <circle cx="-22" cy="-10" r="7.5" fill="#140c10"/>
+    <circle cx="-25" cy="-13" r="2.6" fill="#fff"/>
+    <circle cx="26" cy="-10" r="17" fill="#ffffff" stroke="#140c10" stroke-width="5"/>
+    <circle cx="30" cy="-10" r="7.5" fill="#140c10"/>
+    <circle cx="27" cy="-13" r="2.6" fill="#fff"/>
+    <!-- Grumpy eyebrows -->
+    <path d="M-44,-28 L-10,-20 M44,-28 L10,-20" stroke="#140c10" stroke-width="6" stroke-linecap="round"/>
+    <!-- Nose & manic grin -->
+    <polygon points="0,3 -8,12 8,12" fill="#fb7185" stroke="#140c10" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M-16,18 Q-6,28 0,18 Q6,28 16,18" fill="none" stroke="#140c10" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+  <!-- Round cartoon bomb held on right -->
+  <g transform="translate(262,216)">
+    <!-- Fuse -->
+    <path d="M6,-56 C14,-90 54,-92 60,-118" fill="none" stroke="#d97706" stroke-width="8" stroke-linecap="round"/>
+    <path d="M6,-56 C14,-90 54,-92 60,-118" fill="none" stroke="#140c10" stroke-width="2.5" stroke-dasharray="5 5" stroke-linecap="round"/>
+    <!-- Spark starburst -->
+    <polygon points="60,-148 67,-126 90,-130 73,-114 88,-96 65,-104 56,-84 52,-106 30,-102 47,-118 35,-136 55,-126" fill="#fef08a" stroke="#dc2626" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="60" cy="-116" r="8" fill="#ffffff"/>
+    <!-- Fuse cap -->
+    <rect x="-15" y="-64" width="32" height="18" rx="4" fill="#3f3f46" stroke="#140c10" stroke-width="6"/>
+    <!-- Bomb body -->
+    <circle cx="0" cy="0" r="54" fill="url(#ekbomb)" stroke="#140c10" stroke-width="7"/>
+    <ellipse cx="-19" cy="-18" rx="14" ry="8" transform="rotate(-32 -19 -18)" fill="#ffffff" fill-opacity="0.34"/>
+    <!-- Hazard paw/skull icon on bomb -->
+    <circle cx="0" cy="6" r="14" fill="#ef4444"/>
+    <circle cx="-13" cy="-10" r="5.5" fill="#ef4444"/>
+    <circle cx="0" cy="-15" r="5.5" fill="#ef4444"/>
+    <circle cx="13" cy="-10" r="5.5" fill="#ef4444"/>
+  </g>
+  <!-- Bottom Comic Ribbon Title -->
+  <g transform="rotate(-2.5 200 330)">
+    <rect x="20" y="286" width="360" height="86" rx="16" fill="#140c10" stroke="#fef08a" stroke-width="5"/>
+    <text x="200" y="324" text-anchor="middle" font-family="Impact,Arial Black,sans-serif" font-size="36" font-weight="900" letter-spacing="2.5" fill="#fde047">EXPLODING</text>
+    <text x="200" y="361" text-anchor="middle" font-family="Impact,Arial Black,sans-serif" font-size="38" font-weight="900" letter-spacing="4" fill="#ffffff">KITTENS</text>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <radialGradient id="hsbg" cx="50%" cy="22%" r="78%">
+      <stop offset="0%" stop-color="#2a2a33"/>
+      <stop offset="55%" stop-color="#111116"/>
+      <stop offset="100%" stop-color="#050507"/>
+    </radialGradient>
+    <linearGradient id="hsbeam" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity=".34"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity=".11"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="hsglow" cx="50%" cy="68%" r="42%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity=".28"/>
+      <stop offset="100%" stop-color="#ef4444" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#hsbg)"/>
+  <polygon points="155,0 245,0 358,340 42,340" fill="url(#hsbeam)"/>
+  <ellipse cx="200" cy="245" rx="140" ry="95" fill="url(#hsglow)"/>
+  <ellipse cx="200" cy="242" rx="92" ry="18" fill="#000" fill-opacity=".65"/>
+  <g fill="#0c0c10" stroke="#3a3a45" stroke-width="2">
+    <rect x="148" y="64" width="104" height="16" rx="4"/>
+    <rect x="154" y="80" width="10" height="90" rx="3"/>
+    <rect x="176" y="80" width="10" height="90" rx="3"/>
+    <rect x="195" y="80" width="10" height="90" rx="3"/>
+    <rect x="214" y="80" width="10" height="90" rx="3"/>
+    <rect x="236" y="80" width="10" height="90" rx="3"/>
+    <path d="M138 168 L262 168 L272 186 L128 186 Z"/>
+    <rect x="144" y="186" width="12" height="58" rx="3"/>
+    <rect x="244" y="186" width="12" height="58" rx="3"/>
+    <rect x="160" y="186" width="10" height="44" rx="3" opacity=".75"/>
+    <rect x="230" y="186" width="10" height="44" rx="3" opacity=".75"/>
+    <rect x="148" y="214" width="104" height="7" rx="2"/>
+  </g>
+  <g transform="translate(274 28) rotate(11)">
+    <rect x="0" y="0" width="84" height="108" rx="10" fill="#fafafa" stroke="#d4d4d8" stroke-width="2"/>
+    <text x="10" y="26" font-family="Helvetica Neue,Arial,sans-serif" font-size="10.5" font-weight="800" fill="#18181b">WHAT WOULD</text>
+    <text x="10" y="40" font-family="Helvetica Neue,Arial,sans-serif" font-size="10.5" font-weight="800" fill="#18181b">I TRADE A</text>
+    <text x="10" y="54" font-family="Helvetica Neue,Arial,sans-serif" font-size="10.5" font-weight="800" fill="#18181b">KIDNEY FOR?</text>
+    <text x="42" y="96" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="8.5" font-weight="900" letter-spacing="1.2" fill="#71717a">HOT SEAT</text>
+  </g>
+  <text x="200" y="294" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="68" font-weight="900" letter-spacing="4"><tspan fill="#ef4444">H</tspan><tspan fill="#ffffff">OT</tspan></text>
+  <text x="200" y="346" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="56" font-weight="900" letter-spacing="7" fill="#ffffff">SEAT</text>
+  <text x="200" y="376" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.8" fill="#d4d4d8">THE GAME THAT&#39;S ALL ABOUT YOU</text>
+</svg>

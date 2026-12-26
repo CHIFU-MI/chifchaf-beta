@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <radialGradient id="gwbg" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#312e81"/>
+      <stop offset="55%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#09071a"/>
+    </radialGradient>
+    <linearGradient id="gwred" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </linearGradient>
+    <linearGradient id="gwblu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="gwgold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="55%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#gwbg)"/>
+  <g stroke="#ffffff" stroke-opacity=".08" stroke-width="2">
+    <line x1="200" y1="0" x2="200" y2="400"/>
+    <circle cx="200" cy="175" r="145" fill="none"/>
+  </g>
+  <g transform="translate(26 62) skewY(6)">
+    <rect x="0" y="14" width="166" height="196" rx="18" fill="#7f1d1d"/>
+    <rect x="0" y="0" width="166" height="196" rx="18" fill="url(#gwred)" stroke="#fca5a5" stroke-width="3"/>
+    <g transform="translate(14 16)">
+      <rect x="0" y="0" width="42" height="54" rx="7" fill="#fef3c7" stroke="#7f1d1d" stroke-width="2.5"/>
+      <circle cx="21" cy="24" r="12" fill="#f5c6a5"/><path d="M9 20 Q21 6 33 20 Z" fill="#1f2937"/>
+      <rect x="13" y="21" width="7" height="5" rx="2" fill="none" stroke="#111" stroke-width="1.8"/>
+      <rect x="22" y="21" width="7" height="5" rx="2" fill="none" stroke="#111" stroke-width="1.8"/>
+      <rect x="48" y="0" width="42" height="54" rx="7" fill="#dbeafe" stroke="#7f1d1d" stroke-width="2.5"/>
+      <circle cx="69" cy="26" r="12" fill="#fbd3b6"/><path d="M55 20 Q69 4 83 20 Z" fill="#f59e0b"/>
+      <rect x="96" y="0" width="42" height="54" rx="7" fill="#450a0a" opacity=".7"/>
+      <text x="117" y="34" text-anchor="middle" font-family="Arial Black" font-size="18" fill="#fca5a5">?</text>
+      <rect x="0" y="64" width="42" height="54" rx="7" fill="#450a0a" opacity=".7"/>
+      <rect x="48" y="64" width="42" height="54" rx="7" fill="#fce7f3" stroke="#7f1d1d" stroke-width="2.5"/>
+      <circle cx="69" cy="88" r="12" fill="#8d5524"/><path d="M55 86 Q69 68 83 86 Z" fill="#111827"/>
+      <rect x="96" y="64" width="42" height="54" rx="7" fill="#dcfce7" stroke="#7f1d1d" stroke-width="2.5"/>
+      <circle cx="117" cy="90" r="12" fill="#f7c8a0"/><path d="M106 78 L128 78 L124 68 L110 68 Z" fill="#15803d"/>
+    </g>
+    <rect x="52" y="148" width="62" height="40" rx="9" fill="#facc15" stroke="#1e1b4b" stroke-width="3"/>
+    <text x="83" y="176" text-anchor="middle" font-family="Arial Black" font-size="22" fill="#1e1b4b">?</text>
+  </g>
+  <g transform="translate(208 72) skewY(-6)">
+    <rect x="0" y="14" width="166" height="196" rx="18" fill="#1e3a8a"/>
+    <rect x="0" y="0" width="166" height="196" rx="18" fill="url(#gwblu)" stroke="#93c5fd" stroke-width="3"/>
+    <g transform="translate(14 16)">
+      <rect x="0" y="0" width="42" height="54" rx="7" fill="#172554" opacity=".82"/>
+      <text x="21" y="34" text-anchor="middle" font-family="Arial Black" font-size="18" fill="#93c5fd">?</text>
+      <rect x="48" y="0" width="42" height="54" rx="7" fill="#172554" opacity=".82"/>
+      <text x="69" y="34" text-anchor="middle" font-family="Arial Black" font-size="18" fill="#93c5fd">?</text>
+      <rect x="96" y="0" width="42" height="54" rx="7" fill="#172554" opacity=".82"/>
+      <text x="117" y="34" text-anchor="middle" font-family="Arial Black" font-size="18" fill="#93c5fd">?</text>
+      <rect x="0" y="64" width="42" height="54" rx="7" fill="#172554" opacity=".82"/>
+      <text x="21" y="98" text-anchor="middle" font-family="Arial Black" font-size="18" fill="#93c5fd">?</text>
+      <rect x="48" y="64" width="42" height="54" rx="7" fill="#0f172a" opacity=".45"/>
+      <rect x="96" y="64" width="42" height="54" rx="7" fill="#172554" opacity=".82"/>
+      <text x="117" y="98" text-anchor="middle" font-family="Arial Black" font-size="18" fill="#93c5fd">?</text>
+    </g>
+    <rect x="52" y="148" width="62" height="40" rx="9" fill="#fde047" stroke="#1e1b4b" stroke-width="3"/>
+    <text x="83" y="176" text-anchor="middle" font-family="Arial Black" font-size="22" fill="#1e1b4b">?</text>
+  </g>
+  <circle cx="200" cy="158" r="34" fill="#0f172a" stroke="#facc15" stroke-width="5"/>
+  <text x="200" y="173" text-anchor="middle" font-family="Impact,Arial Black,sans-serif" font-size="42" fill="#fde047">?</text>
+  <rect x="24" y="286" width="352" height="88" rx="20" fill="#0b091c" stroke="#facc15" stroke-width="4.5"/>
+  <text x="200" y="336" text-anchor="middle" font-family="Impact,Arial Black,sans-serif" font-size="46" letter-spacing="2" fill="url(#gwgold)">GUESS WHO?</text>
+  <text x="200" y="360" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="13" letter-spacing="2.4" fill="#93c5fd">3D BOARD · THEMES · ONLINE &amp; AI</text>
+</svg>

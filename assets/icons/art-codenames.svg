@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <radialGradient id="cnbg" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </radialGradient>
+    <linearGradient id="cngold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#cnbg)"/>
+  <rect x="14" y="14" width="372" height="372" rx="22" fill="none" stroke="#94a3b8" stroke-opacity="0.28" stroke-width="2"/>
+  <!-- 5x4 Dossier Grid Preview -->
+  <g transform="translate(36,42)">
+    <!-- Row 1 -->
+    <rect x="0" y="0" width="76" height="48" rx="8" fill="#dc2626" stroke="#fca5a5" stroke-width="2.2"/>
+    <text x="38" y="29" text-anchor="middle" font-family="Arial Black,sans-serif" font-size="10.5" fill="#fff">PHOENIX</text>
+    <rect x="84" y="0" width="76" height="48" rx="8" fill="#f5ecd7" stroke="#cbb894" stroke-width="2"/>
+    <text x="122" y="29" text-anchor="middle" font-family="Arial Black,sans-serif" font-size="10.5" fill="#1e293b">BRIDGE</text>
+    <rect x="168" y="0" width="76" height="48" rx="8" fill="#2563eb" stroke="#93c5fd" stroke-width="2.2"/>
+    <text x="206" y="29" text-anchor="middle" font-family="Arial Black,sans-serif" font-size="10.5" fill="#fff">GLACIER</text>
+    <rect x="252" y="0" width="76" height="48" rx="8" fill="#f5ecd7" stroke="#cbb894" stroke-width="2"/>
+    <text x="290" y="29" text-anchor="middle" font-family="Arial Black,sans-serif" font-size="10.5" fill="#1e293b">CROWN</text>
+    <!-- Row 2 -->
+    <rect x="0" y="58" width="76" height="48" rx="8" fill="#f5ecd7" stroke="#cbb894" stroke-width="2"/>
+    <text x="38" y="87" text-anchor="middle" font-family="Arial Black,sans-serif" font-size="10.5" fill="#1e293b">SHADOW</text>
+    <rect x="84" y="58" width="76" height="48" rx="8" fill="#09090b" stroke="#f59e0b" stroke-width="2.8"/>
+    <text x="122" y="80" text-anchor="middle" font-size="16">💀</text>
+    <text x="122" y="96" text-anchor="middle" font-family="Arial Black,sans-serif" font-size="8.5" fill="#fde047">ASSASSIN</text>
+    <rect x="168" y="58" width="76" height="48" rx="8" fill="#dc2626" stroke="#fca5a5" stroke-width="2.2"/>
+    <text x="206" y="87" text-anchor="middle" font-family="Arial Black,sans-serif" font-size="10.5" fill="#fff">MERCURY</text>
+    <rect x="252" y="58" width="76" height="48" rx="8" fill="#2563eb" stroke="#93c5fd" stroke-width="2.2"/>
+    <text x="290" y="87" text-anchor="middle" font-family="Arial Black,sans-serif" font-size="10.5" fill="#fff">COMPASS</text>
+    <!-- Row 3 -->
+    <rect x="0" y="116" width="76" height="48" rx="8" fill="#2563eb" stroke="#93c5fd" stroke-width="2.2"/>
+    <text x="38" y="145" text-anchor="middle" font-family="Arial Black,sans-serif" font-size="10.5" fill="#fff">OCTOPUS</text>
+    <rect x="84" y="116" width="76" height="48" rx="8" fill="#d6c5a3" stroke="#a6906a" stroke-width="2"/>
+    <text x="122" y="145" text-anchor="middle" font-family="Arial Black,sans-serif" font-size="10.5" fill="#473b26">PIANO</text>
+    <rect x="168" y="116" width="76" height="48" rx="8" fill="#f5ecd7" stroke="#cbb894" stroke-width="2"/>
+    <text x="206" y="145" text-anchor="middle" font-family="Arial Black,sans-serif" font-size="10.5" fill="#1e293b">SATURN</text>
+    <rect x="252" y="116" width="76" height="48" rx="8" fill="#dc2626" stroke="#fca5a5" stroke-width="2.2"/>
+    <text x="290" y="145" text-anchor="middle" font-family="Arial Black,sans-serif" font-size="10.5" fill="#fff">DRAGON</text>
+    <!-- Clue Pill -->
+    <rect x="52" y="180" width="224" height="36" rx="18" fill="#0f172a" stroke="url(#cngold)" stroke-width="2.5"/>
+    <text x="164" y="203" text-anchor="middle" font-family="Arial Black,sans-serif" font-size="13.5" fill="#fde047" letter-spacing="2">CLUE: SPACE · 3</text>
+  </g>
+  <!-- Banner -->
+  <rect x="0" y="284" width="400" height="116" fill="#020617" fill-opacity="0.95"/>
+  <line x1="24" y1="286" x2="376" y2="286" stroke="url(#cngold)" stroke-width="3"/>
+  <text x="200" y="342" text-anchor="middle" font-family="Arial Black,Impact,sans-serif" font-size="44" fill="#ffffff" letter-spacing="3.5">CODE<tspan fill="#ef4444">NA</tspan><tspan fill="#3b82f6">MES</tspan></text>
+  <text x="200" y="373" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="800" fill="#cbd5e1" letter-spacing="2.4">5×5 SPYMASTER &amp; AGENT GRID</text>
+</svg>

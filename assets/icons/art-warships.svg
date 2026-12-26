@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="wbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#143b5e"/>
+      <stop offset="100%" stop-color="#0b1d36"/>
+    </linearGradient>
+    <linearGradient id="gp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4f9ff"/>
+      <stop offset="100%" stop-color="#e3effc"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#6aa5dc" stroke-opacity="0.38" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="400" fill="url(#wbg)"/>
+  <rect x="24" y="24" width="352" height="352" rx="18" fill="url(#gp)" stroke="#6aa5dc" stroke-width="4"/>
+  <rect x="28" y="28" width="344" height="344" rx="14" fill="url(#grid)"/>
+  <!-- Radar rings -->
+  <g fill="none" stroke="#1e5a96" stroke-opacity="0.22" stroke-width="2.5">
+    <circle cx="200" cy="176" r="118"/><circle cx="200" cy="176" r="76"/><circle cx="200" cy="176" r="34"/>
+    <line x1="200" y1="48" x2="200" y2="304"/><line x1="72" y1="176" x2="328" y2="176"/>
+  </g>
+  <!-- Sketched Battleship Hull -->
+  <g transform="translate(64,132)">
+    <path d="M12 34 L42 12 L228 12 L264 34 L228 56 L42 56 Z" fill="#1e4976" stroke="#0d243d" stroke-width="4.5" stroke-linejoin="round"/>
+    <rect x="66" y="21" width="112" height="26" rx="8" fill="#32699e" stroke="#0d243d" stroke-width="3"/>
+    <circle cx="102" cy="34" r="9" fill="#9bc7f0" stroke="#0d243d" stroke-width="2.5"/>
+    <circle cx="146" cy="34" r="9" fill="#9bc7f0" stroke="#0d243d" stroke-width="2.5"/>
+    <line x1="155" y1="34" x2="188" y2="34" stroke="#0d243d" stroke-width="4" stroke-linecap="round"/>
+    <line x1="93" y1="34" x2="62" y2="34" stroke="#0d243d" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- Second vertical destroyer -->
+  <g transform="translate(274,62)">
+    <path d="M22 4 L40 24 L40 110 L22 126 L4 110 L4 24 Z" fill="#2c5c8c" stroke="#0d243d" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="22" cy="48" r="7" fill="#9bc7f0" stroke="#0d243d" stroke-width="2.5"/>
+    <circle cx="22" cy="84" r="7" fill="#9bc7f0" stroke="#0d243d" stroke-width="2.5"/>
+  </g>
+  <!-- Explosion Starburst on Hit -->
+  <g transform="translate(208,164)">
+    <polygon points="0,-42 12,-16 40,-24 20,-2 44,18 14,16 12,44 -8,20 -36,30 -20,4 -42,-16 -14,-14" fill="#ff5436" stroke="#8f1111" stroke-width="4" stroke-linejoin="round"/>
+    <polygon points="0,-24 7,-9 24,-13 11,-1 24,11 8,9 6,25 -5,11 -21,17 -11,2 -23,-10 -8,-8" fill="#ffd94a"/>
+  </g>
+  <!-- Splash markers -->
+  <g fill="none" stroke="#1d65a6" stroke-width="3.5" opacity="0.72">
+    <circle cx="104" cy="94" r="12"/><circle cx="104" cy="94" r="3" fill="#1d65a6"/>
+    <circle cx="144" cy="244" r="12"/><circle cx="144" cy="244" r="3" fill="#1d65a6"/>
+    <circle cx="316" cy="242" r="12"/><circle cx="316" cy="242" r="3" fill="#1d65a6"/>
+  </g>
+  <!-- Bold Stamped Banner -->
+  <g>
+    <rect x="64" y="286" width="272" height="62" rx="13" fill="#0f2947" stroke="#ffd54a" stroke-width="4.5" transform="rotate(-1.5 200 317)"/>
+    <text x="200" y="330" text-anchor="middle" font-family="Georgia,serif" font-weight="900" font-size="38" letter-spacing="3" fill="#ffe15c" transform="rotate(-1.5 200 317)">WARSHIPS</text>
+  </g>
+</svg>

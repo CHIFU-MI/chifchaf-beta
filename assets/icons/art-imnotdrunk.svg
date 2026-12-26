@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <pattern id="haz" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="14" height="28" fill="#ffe600"/>
+      <rect x="14" width="14" height="28" fill="#09090b"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="400" fill="#09090b"/>
+  <!-- Top & Bottom Caution Tape Strips -->
+  <rect x="0" y="0" width="400" height="22" fill="url(#haz)"/>
+  <rect x="0" y="378" width="400" height="22" fill="url(#haz)"/>
+  <!-- Iconic Sculpted Yellow Label Silhouette matching the Box -->
+  <path d="M36 44 Q36 32 48 32 L344 32 Q364 32 364 52 L364 148 Q350 156 350 172 Q350 188 364 196 L364 252 Q350 262 350 278 Q350 294 364 304 L364 344 Q364 364 344 364 L132 364 Q112 364 112 344 L112 332 L48 332 Q36 332 36 320 Z" fill="#ffe600"/>
+  <!-- Stacked Bold Title: I'M (black) / NOT (giant white) / DRUNK (black) -->
+  <text x="56" y="114" font-family="Arial Black,Helvetica Neue,Arial,sans-serif" font-weight="900" font-size="76" letter-spacing="-2" fill="#09090b">I'M</text>
+  <text x="52" y="190" font-family="Arial Black,Helvetica Neue,Arial,sans-serif" font-weight="900" font-size="96" letter-spacing="-3" fill="#ffffff">NOT</text>
+  <text x="56" y="250" font-family="Arial Black,Helvetica Neue,Arial,sans-serif" font-weight="900" font-size="68" letter-spacing="-1.5" fill="#09090b">DRUNK</text>
+  <!-- Signature 3 Black Dots -->
+  <circle cx="66" cy="276" r="8.5" fill="#09090b"/>
+  <circle cx="96" cy="276" r="8.5" fill="#09090b"/>
+  <circle cx="126" cy="276" r="8.5" fill="#09090b"/>
+  <!-- White Strip Tagline matching Box -->
+  <rect x="54" y="294" width="234" height="24" rx="4" fill="#ffffff"/>
+  <text x="64" y="311" font-family="Helvetica Neue,Arial,sans-serif" font-weight="900" font-size="13.5" letter-spacing="0.4" fill="#09090b">ARE YOU READY TO PROVE IT?</text>
+  <!-- Corner 21+ Badge -->
+  <rect x="294" y="48" width="52" height="30" rx="7" fill="#09090b"/>
+  <text x="320" y="69" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="15" fill="#ffe600">21+</text>
+  <!-- Bottom Right Copy -->
+  <text x="342" y="348" text-anchor="end" font-family="Helvetica Neue,Arial,sans-serif" font-weight="900" font-size="12" letter-spacing="0.6" fill="#09090b">OFFLINE &amp; ONLINE</text>
+</svg>

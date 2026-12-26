@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <pattern id="dbxg" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#93c5fd" stroke-opacity="0.38" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="400" fill="#fbf5e6"/>
+  <rect width="400" height="400" fill="url(#dbxg)"/>
+  <!-- Red notebook margin -->
+  <line x1="42" y1="0" x2="42" y2="400" stroke="#ef4444" stroke-opacity="0.45" stroke-width="2.5"/>
+  <!-- Claimed Boxes -->
+  <rect x="86" y="72" width="84" height="84" rx="10" fill="#2563eb" fill-opacity="0.22"/>
+  <text x="128" y="128" text-anchor="middle" font-family="Georgia,serif" font-weight="900" font-size="44" fill="#1d4ed8">A</text>
+  <rect x="170" y="72" width="84" height="84" rx="10" fill="#dc2626" fill-opacity="0.22"/>
+  <text x="212" y="128" text-anchor="middle" font-family="Georgia,serif" font-weight="900" font-size="44" fill="#b91c1c">B</text>
+  <rect x="170" y="156" width="84" height="84" rx="10" fill="#2563eb" fill-opacity="0.22"/>
+  <text x="212" y="212" text-anchor="middle" font-family="Georgia,serif" font-weight="900" font-size="44" fill="#1d4ed8">A</text>
+  <rect x="254" y="156" width="84" height="84" rx="10" fill="#16a34a" fill-opacity="0.2"/>
+  <text x="296" y="212" text-anchor="middle" font-family="Georgia,serif" font-weight="900" font-size="44" fill="#15803d">C</text>
+  <!-- Drawn Ink Edges -->
+  <g stroke-linecap="round" stroke-width="9">
+    <!-- Blue strokes -->
+    <line x1="86" y1="72" x2="170" y2="72" stroke="#2563eb"/>
+    <line x1="86" y1="72" x2="86" y2="156" stroke="#2563eb"/>
+    <line x1="86" y1="156" x2="170" y2="156" stroke="#2563eb"/>
+    <line x1="170" y1="72" x2="170" y2="156" stroke="#2563eb"/>
+    <line x1="170" y1="156" x2="170" y2="240" stroke="#2563eb"/>
+    <line x1="170" y1="240" x2="254" y2="240" stroke="#2563eb"/>
+    <!-- Red strokes -->
+    <line x1="170" y1="72" x2="254" y2="72" stroke="#dc2626"/>
+    <line x1="254" y1="72" x2="254" y2="156" stroke="#dc2626"/>
+    <line x1="170" y1="156" x2="254" y2="156" stroke="#dc2626"/>
+    <line x1="254" y1="156" x2="254" y2="240" stroke="#dc2626"/>
+    <!-- Green strokes -->
+    <line x1="254" y1="156" x2="338" y2="156" stroke="#16a34a"/>
+    <line x1="338" y1="156" x2="338" y2="240" stroke="#16a34a"/>
+    <line x1="254" y1="240" x2="338" y2="240" stroke="#16a34a"/>
+  </g>
+  <!-- Dashed pending edge -->
+  <line x1="254" y1="72" x2="338" y2="72" stroke="#94a3b8" stroke-width="5" stroke-dasharray="8 8" stroke-linecap="round"/>
+  <line x1="338" y1="72" x2="338" y2="156" stroke="#94a3b8" stroke-width="5" stroke-dasharray="8 8" stroke-linecap="round"/>
+  <!-- Crisp Ink Dots (4x3 grid) -->
+  <g fill="#0f172a" stroke="#fbf5e6" stroke-width="3">
+    <circle cx="86" cy="72" r="10"/><circle cx="170" cy="72" r="10"/><circle cx="254" cy="72" r="10"/><circle cx="338" cy="72" r="10"/>
+    <circle cx="86" cy="156" r="10"/><circle cx="170" cy="156" r="10"/><circle cx="254" cy="156" r="10"/><circle cx="338" cy="156" r="10"/>
+    <circle cx="86" cy="240" r="10"/><circle cx="170" cy="240" r="10"/><circle cx="254" cy="240" r="10"/><circle cx="338" cy="240" r="10"/>
+  </g>
+  <!-- Title Banner -->
+  <rect x="48" y="290" width="308" height="74" rx="16" fill="#1e293b" stroke="#f59e0b" stroke-width="3.5"/>
+  <text x="202" y="335" text-anchor="middle" font-family="Georgia,serif" font-weight="900" font-size="33" letter-spacing="1.5" fill="#fffbeb">DOTS &amp; BOXES</text>
+  <text x="202" y="355" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-weight="900" font-size="11.5" letter-spacing="2.2" fill="#fcd34d">OFFLINE · ONLINE · 2–4P</text>
+</svg>

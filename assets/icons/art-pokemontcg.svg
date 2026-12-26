@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <radialGradient id="pkbg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="38%" stop-color="#2563eb"/>
+      <stop offset="76%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#09071a"/>
+    </radialGradient>
+    <linearGradient id="pkholo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="28%" stop-color="#f472b6"/>
+      <stop offset="56%" stop-color="#38bdf8"/>
+      <stop offset="82%" stop-color="#4ade80"/>
+      <stop offset="100%" stop-color="#fde047"/>
+    </linearGradient>
+    <linearGradient id="pkgold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="35%" stop-color="#fde047"/>
+      <stop offset="70%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#pkbg)"/>
+  <g fill="#fde047" fill-opacity="0.16" transform="translate(200,175)">
+    <polygon points="0,0 -22,-240 22,-240"/>
+    <polygon points="0,0 -22,-240 22,-240" transform="rotate(30)"/>
+    <polygon points="0,0 -22,-240 22,-240" transform="rotate(60)"/>
+    <polygon points="0,0 -22,-240 22,-240" transform="rotate(90)"/>
+    <polygon points="0,0 -22,-240 22,-240" transform="rotate(120)"/>
+    <polygon points="0,0 -22,-240 22,-240" transform="rotate(150)"/>
+    <polygon points="0,0 -22,-240 22,-240" transform="rotate(180)"/>
+    <polygon points="0,0 -22,-240 22,-240" transform="rotate(210)"/>
+    <polygon points="0,0 -22,-240 22,-240" transform="rotate(240)"/>
+    <polygon points="0,0 -22,-240 22,-240" transform="rotate(270)"/>
+    <polygon points="0,0 -22,-240 22,-240" transform="rotate(300)"/>
+    <polygon points="0,0 -22,-240 22,-240" transform="rotate(330)"/>
+  </g>
+  <g transform="translate(115,170) rotate(-17)">
+    <rect x="-66" y="-92" width="132" height="184" rx="14" fill="#dc2626" stroke="#fde047" stroke-width="5"/>
+    <rect x="-54" y="-74" width="108" height="90" rx="8" fill="#7f1d1d"/>
+    <circle cx="0" cy="-29" r="30" fill="#f97316" fill-opacity="0.7"/>
+    <text x="0" y="-17" text-anchor="middle" font-size="38">🔥</text>
+  </g>
+  <g transform="translate(285,170) rotate(17)">
+    <rect x="-66" y="-92" width="132" height="184" rx="14" fill="#eab308" stroke="#fef08a" stroke-width="5"/>
+    <rect x="-54" y="-74" width="108" height="90" rx="8" fill="#713f12"/>
+    <circle cx="0" cy="-29" r="30" fill="#fde047" fill-opacity="0.75"/>
+    <text x="0" y="-17" text-anchor="middle" font-size="38">⚡</text>
+  </g>
+  <g transform="translate(200,162)">
+    <rect x="-74" y="-104" width="148" height="208" rx="16" fill="url(#pkholo)" stroke="#ffffff" stroke-width="5"/>
+    <rect x="-64" y="-94" width="128" height="188" rx="11" fill="#0f172a"/>
+    <rect x="-56" y="-84" width="112" height="106" rx="8" fill="url(#pkholo)" fill-opacity="0.28" stroke="#fde047" stroke-width="2.5"/>
+    <g transform="translate(0,-31)">
+      <circle cx="0" cy="0" r="40" fill="#ffffff" stroke="#0f172a" stroke-width="5"/>
+      <path d="M-40,0 A40,40 0 0,1 40,0 Z" fill="#ef4444" stroke="#0f172a" stroke-width="5"/>
+      <line x1="-40" y1="0" x2="40" y2="0" stroke="#0f172a" stroke-width="7"/>
+      <circle cx="0" cy="0" r="14" fill="#ffffff" stroke="#0f172a" stroke-width="5"/>
+      <circle cx="0" cy="0" r="6" fill="#38bdf8"/>
+    </g>
+    <text x="-44" y="-62" font-size="18" fill="#fef08a">✦</text>
+    <text x="34" y="10" font-size="16" fill="#38bdf8">✦</text>
+    <text x="0" y="54" text-anchor="middle" font-family="Impact,Arial Black,sans-serif" font-size="20" fill="#fde047" letter-spacing="1.5">HOLO EX</text>
+    <text x="0" y="76" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="900" fill="#bae6fd" letter-spacing="1">PACKS · BINDER · BATTLE</text>
+  </g>
+  <g transform="rotate(-2 200 326)">
+    <rect x="24" y="284" width="352" height="84" rx="16" fill="#0b1026" stroke="url(#pkgold)" stroke-width="5"/>
+    <text x="200" y="322" text-anchor="middle" font-family="Impact,Arial Black,sans-serif" font-size="37" font-weight="900" letter-spacing="2.5" fill="url(#pkgold)">POKÉMON</text>
+    <text x="200" y="356" text-anchor="middle" font-family="Impact,Arial Black,sans-serif" font-size="30" font-weight="900" letter-spacing="5" fill="#ffffff">TCG POCKET</text>
+  </g>
+</svg>

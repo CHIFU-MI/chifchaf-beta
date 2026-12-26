@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8b522c"/>
+      <stop offset="100%" stop-color="#452512"/>
+    </linearGradient>
+    <linearGradient id="pap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdf8ea"/>
+      <stop offset="100%" stop-color="#f1e4c4"/>
+    </linearGradient>
+    <linearGradient id="clip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fae299"/>
+      <stop offset="100%" stop-color="#b88121"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <rect x="28" y="34" width="344" height="342" rx="16" fill="url(#pap)" stroke="#cdb991" stroke-width="4"/>
+  <!-- Ruled notebook lines -->
+  <g stroke="#90b8db" stroke-opacity="0.45" stroke-width="2">
+    <line x1="30" y1="88" x2="370" y2="88"/><line x1="30" y1="122" x2="370" y2="122"/>
+    <line x1="30" y1="156" x2="370" y2="156"/><line x1="30" y1="190" x2="370" y2="190"/>
+    <line x1="30" y1="224" x2="370" y2="224"/><line x1="30" y1="258" x2="370" y2="258"/>
+    <line x1="30" y1="292" x2="370" y2="292"/><line x1="30" y1="326" x2="370" y2="326"/>
+  </g>
+  <line x1="74" y1="36" x2="74" y2="374" stroke="#df5a5a" stroke-opacity="0.6" stroke-width="3"/>
+  <circle cx="50" cy="112" r="9" fill="#5e361b"/><circle cx="50" cy="205" r="9" fill="#5e361b"/><circle cx="50" cy="298" r="9" fill="#5e361b"/>
+  <!-- Brass clip -->
+  <rect x="136" y="14" width="128" height="34" rx="10" fill="url(#clip)" stroke="#6d4810" stroke-width="3"/>
+  <rect x="166" y="25" width="68" height="7" rx="3.5" fill="#fff7d6" opacity="0.7"/>
+  <!-- Hand-drawn Ink Gallows & Stickman -->
+  <g fill="none" stroke="#182a45" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M98 272 L205 270" stroke-width="10"/>
+    <path d="M132 270 L132 82" stroke-width="10"/>
+    <path d="M128 84 L244 82" stroke-width="10"/>
+    <path d="M133 128 L176 84" stroke-width="8"/>
+    <path d="M238 84 L238 122" stroke="#b94225" stroke-width="6"/>
+    <circle cx="238" cy="146" r="23" stroke-width="7" fill="#fffaf0"/>
+    <path d="M230 140 L236 146 M236 140 L230 146 M243 140 L249 146 M249 140 L243 146" stroke="#c82828" stroke-width="3.2"/>
+    <path d="M231 157 Q238 152 246 157" stroke="#c82828" stroke-width="3"/>
+    <path d="M238 170 L238 220" stroke-width="7"/>
+    <path d="M238 184 L208 206" stroke-width="6.5"/>
+    <path d="M238 184 L268 204" stroke-width="6.5"/>
+    <path d="M238 220 L214 256" stroke-width="6.5"/>
+    <path d="M238 220 L262 256" stroke-width="6.5"/>
+  </g>
+  <!-- Crossed out wrong letters in red ink -->
+  <g font-family="Georgia,serif" font-weight="900" font-size="24" fill="#c82828" opacity="0.88">
+    <text x="292" y="122">Q</text><line x1="288" y1="115" x2="318" y2="110" stroke="#c82828" stroke-width="3.5"/>
+    <text x="326" y="148">X</text><line x1="322" y1="142" x2="350" y2="136" stroke="#c82828" stroke-width="3.5"/>
+    <text x="296" y="176">Z</text><line x1="292" y1="170" x2="320" y2="164" stroke="#c82828" stroke-width="3.5"/>
+  </g>
+  <!-- Word blanks & Bold Stamp -->
+  <g transform="translate(0,8)">
+    <rect x="88" y="286" width="264" height="60" rx="12" fill="#c82828" stroke="#182a45" stroke-width="4" transform="rotate(-2 220 316)"/>
+    <text x="220" y="328" text-anchor="middle" font-family="Georgia,serif" font-weight="900" font-size="38" letter-spacing="3" fill="#fff7db" transform="rotate(-2 220 316)">HANGMAN</text>
+  </g>
+</svg>
