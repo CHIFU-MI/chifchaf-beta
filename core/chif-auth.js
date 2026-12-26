@@ -305,7 +305,7 @@
       try {
         await secureIdWithPassword(info.id, p1);
         _secOk = "✓ Your Special ID @" + info.id + " is now password-protected!";
-        if(typeof global.__chifRefreshAfterAuth === "function") global.__chifRefreshAfterAuth(info.id);
+        if(typeof global.__chifRefreshAfterAuth === "function") global.__chifRefreshAfterAuth(info.id, "password");
       } catch(err){
         _secErr = friendlyErr(err);
       } finally {
@@ -320,7 +320,7 @@
       try {
         await linkGoogleToId(info.id);
         _secOk = "✓ Linked Google account to @" + info.id + "!";
-        if(typeof global.__chifRefreshAfterAuth === "function") global.__chifRefreshAfterAuth(info.id);
+        if(typeof global.__chifRefreshAfterAuth === "function") global.__chifRefreshAfterAuth(info.id, "google");
       } catch(err){
         _secErr = friendlyErr(err);
       } finally {
