@@ -1,4 +1,4 @@
-const C="chifchaf-beta-v223",PREFIX="chifchaf-beta-",F=["./","index.html","css/app.css?v=223","manifest.json","manifest.json?v=223","icon-180.png","icon-180.png?v=223","icon-192.png","icon-192.png?v=223","icon-512.png","icon-512.png?v=223"];
+const C="chifchaf-beta-v224",PREFIX="chifchaf-beta-",F=["./","index.html","css/app.css?v=224","core/chif-core.js?v=224","manifest.json","manifest.json?v=224","icon-180.png","icon-180.png?v=224","icon-192.png","icon-192.png?v=224","icon-512.png","icon-512.png?v=224"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(F)));self.skipWaiting()});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith(PREFIX)&&x!==C).map(x=>caches.delete(x)))));self.clients.claim()});
 self.addEventListener("fetch",e=>{
