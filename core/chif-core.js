@@ -1,12 +1,12 @@
 /* ============================================================================
-   CHIFCHAF Base OS — Core Kernel (Phase 2 · v231)
+   CHIFCHAF Base OS — Core Kernel (Phase 2 · v232)
    Central Event Bus, Live App State, Safe Storage Registry & Shared Utilities
    ============================================================================ */
 (function(global){
   "use strict";
 
-  const VERSION = "v231";
-  const BUILD = "2026-12-26-chif-core-v231";
+  const VERSION = "v232";
+  const BUILD = "2026-12-26-chif-core-v232";
   const IS_BETA = typeof location !== "undefined" && (location.pathname || "").toLowerCase().includes("beta");
 
   // --- 1. Pub/Sub Event Bus (CHIF.events) ---

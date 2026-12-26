@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Base OS — Central Delegated Event Dispatcher (Phase 5 · v231)
+   CHIFCHAF Base OS — Central Delegated Event Dispatcher (Phase 5 · v232)
    Replaces 148 scattered document click/input/change listeners with 6 fast
    delegated listeners using O(1) attribute/ID lookup & single-pass ancestor walk.
    Exposes:
