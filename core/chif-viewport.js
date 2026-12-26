@@ -49,15 +49,21 @@
     const isShortLand = Boolean(w > h && h > 0 && h < 520);
     const isTouch = Boolean(("ontouchstart" in global) || (navigator.maxTouchPoints > 0));
     const vhPx = (global.visualViewport && global.visualViewport.height) ? global.visualViewport.height : h;
-    document.documentElement.style.setProperty("--chif-vh", Math.round(vhPx) + "px");
-    document.body.classList.toggle("chif-short-land", isShortLand);
-    document.documentElement.classList.toggle("chif-short-land-html", isShortLand);
+    if(document.documentElement){
+      document.documentElement.style.setProperty("--chif-vh", Math.round(vhPx) + "px");
+      document.documentElement.classList.toggle("chif-short-land-html", isShortLand);
+    }
+    const b = document.body;
+    if(!b) return;
+    b.classList.toggle("chif-short-land", isShortLand);
 
     // If physically flipped into short landscape, prevent CSS-rotated landscape double-rotation
     if(isShortLand && isTouch){
-      document.body.classList.remove("gm-land", "app-fs-land", "tv-ctrl-land", "ek2-land");
-      document.documentElement.classList.remove("tv-ctrl-land-html", "ek2-land-html");
-      if(!_shortLandTipShown && global.CHIF?.fx?.toast && (document.body.classList.contains("gm-on") || document.body.classList.contains("app-fs"))){
+      b.classList.remove("gm-land", "app-fs-land", "tv-ctrl-land", "ek2-land");
+      if(document.documentElement){
+        document.documentElement.classList.remove("tv-ctrl-land-html", "ek2-land-html");
+      }
+      if(!_shortLandTipShown && global.CHIF?.fx?.toast && (b.classList.contains("gm-on") || b.classList.contains("app-fs"))){
         _shortLandTipShown = true;
         try { sessionStorage.setItem("chif_short_land_tip_v1", "1"); } catch(_){}
         global.CHIF.fx.toast("Tip: Tap aA / ≡ → Hide Toolbar for more room", 2600);
@@ -412,7 +418,11 @@
     _installed = true;
     installDesktopSwipe();
     installIosZoomGuard();
-    syncViewportMetrics();
+    if(document.body){
+      syncViewportMetrics();
+    } else {
+      document.addEventListener("DOMContentLoaded", syncViewportMetrics, { once: true });
+    }
     global.addEventListener("resize", scheduleViewportMetrics, { passive: true });
     global.addEventListener("orientationchange", () => {
       syncViewportMetrics();
@@ -423,8 +433,6 @@
     }
     global.CHIF_CLEAR_FULLSCREEN = clearAll;
   }
-
-  install();
 
   const viewportApi = {
     applyFs,
@@ -447,7 +455,7 @@
         desktopDragCount: _dragStats.railsDragged,
         desktopWheelCount: _dragStats.wheelScrolled,
         orient: global.CHIF?.state?.get?.("orient") || "portrait",
-        shortLandscape: document.body.classList.contains("chif-short-land")
+        shortLandscape: Boolean(document.body && document.body.classList.contains("chif-short-land"))
       };
     }
   };
@@ -457,4 +465,5 @@
   } else {
     global.CHIF = { viewport: viewportApi };
   }
+  try { install(); } catch(err){ console.error("[CHIF.viewport] install error:", err); }
 })(typeof window !== "undefined" ? window : globalThis);
