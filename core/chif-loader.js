@@ -276,7 +276,7 @@
   register("monopoly",      { path: "./games/monopoly.js?v=237",      kind: "mn",  title: "Chifopoly" });
   register("dixit",         { path: "./games/dixit.js?v=237",         kind: "dx",  title: "Dixit" });
   register("pokemontcg",    { path: "./games/pokemontcg.js?v=237",    kind: "pk",  title: "Pokémon TCG" });
-  register("casino",        { path: "./games/casino.js?v=237",        kind: "cas", title: "Casino Royale" });
+  register("casino",        { path: "./games/casino.js?v=237b",        kind: "cas", title: "Casino Royale" });
   register("spyfall",       { path: "./games/spyfall.js?v=237",       kind: "sf",  title: "Spyfall" });
   register("guesswho",      { path: "./games/guesswho.js?v=237",      kind: "gw",  title: "Guess Who?" });
 

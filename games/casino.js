@@ -1048,7 +1048,7 @@ async function casOnSync(code,isHost){
 async function casOnSend(payload){
   if(!casRoom)return;
   const seq=Date.now()+"_"+Math.random().toString(36).slice(2,6);
-  const act={...payload,H.uid,seq,ts:Date.now()};
+  const act={...payload,uid:H.uid,seq,ts:Date.now()};
   if(casHost){await casHostProcess(act);return}
   await set(casR("bgAction"),act);
 }
