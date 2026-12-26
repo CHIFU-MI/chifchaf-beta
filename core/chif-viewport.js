@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Base OS — Unified Viewport, TV, Zoom Lock & PC Swipe (Phase 6 · v233)
+   CHIFCHAF Base OS — Unified Viewport, TV, Zoom Lock & PC Swipe (Phase 6 · v233a)
    Merges all 4 fullscreen/TV/orientation layers + iOS pinch-zoom lockout +
    universal desktop mouse drag-to-scroll & wheel horizontal scrolling.
    Exposes:
@@ -33,6 +33,47 @@
   const _touchPredicates = [];
   let _installed = false;
   let _dragStats = { railsDragged: 0, wheelScrolled: 0 };
+
+  // ==========================================================================
+  // SHORT-LANDSCAPE AUTO-FIT (Safari Horizontal Phone Browser Fix)
+  // Detects physical landscape on short screens (innerWidth > innerHeight &&
+  // innerHeight < 520), sets --chif-vh, toggles .chif-short-land, and guards
+  // CSS-rotated landscape so it never double-rotates or overlaps on flip.
+  // ==========================================================================
+  let _shortLandTipShown = false;
+  try { _shortLandTipShown = sessionStorage.getItem("chif_short_land_tip_v1") === "1"; } catch(_){}
+
+  function syncViewportMetrics(){
+    const w = global.innerWidth || 0;
+    const h = global.innerHeight || 0;
+    const isShortLand = Boolean(w > h && h > 0 && h < 520);
+    const isTouch = Boolean(("ontouchstart" in global) || (navigator.maxTouchPoints > 0));
+    const vhPx = (global.visualViewport && global.visualViewport.height) ? global.visualViewport.height : h;
+    document.documentElement.style.setProperty("--chif-vh", Math.round(vhPx) + "px");
+    document.body.classList.toggle("chif-short-land", isShortLand);
+    document.documentElement.classList.toggle("chif-short-land-html", isShortLand);
+
+    // If physically flipped into short landscape, prevent CSS-rotated landscape double-rotation
+    if(isShortLand && isTouch){
+      document.body.classList.remove("gm-land", "app-fs-land", "tv-ctrl-land", "ek2-land");
+      document.documentElement.classList.remove("tv-ctrl-land-html", "ek2-land-html");
+      if(!_shortLandTipShown && global.CHIF?.fx?.toast && (document.body.classList.contains("gm-on") || document.body.classList.contains("app-fs"))){
+        _shortLandTipShown = true;
+        try { sessionStorage.setItem("chif_short_land_tip_v1", "1"); } catch(_){}
+        global.CHIF.fx.toast("Tip: Tap aA / ≡ → Hide Toolbar for more room", 2600);
+      }
+    }
+  }
+
+  let _vpSyncTimer = 0;
+  function scheduleViewportMetrics(){
+    if(_vpSyncTimer) return;
+    _vpSyncTimer = global.setTimeout(() => {
+      _vpSyncTimer = 0;
+      syncViewportMetrics();
+    }, 50);
+  }
+
 
   function emitViewportChange(patch){
     try {
@@ -91,6 +132,7 @@
     document.body.classList.toggle("app-fs-port", on && o === "portrait");
     if(!on || o !== "landscape") document.body.classList.remove("hc-fs-studio");
     emitViewportChange({ orient: o });
+    syncViewportMetrics();
   }
 
   function applyGameMode(active, isTv, orient, fsActive){
@@ -103,6 +145,7 @@
     document.body.classList.toggle("gm-land", wantLand);
     document.body.classList.toggle("gm-port", wantPort);
     emitViewportChange({ isTv: Boolean(isTv), orient: o });
+    syncViewportMetrics();
   }
 
   function applyTvParty(isTv, isCtrl){
@@ -369,6 +412,15 @@
     _installed = true;
     installDesktopSwipe();
     installIosZoomGuard();
+    syncViewportMetrics();
+    global.addEventListener("resize", scheduleViewportMetrics, { passive: true });
+    global.addEventListener("orientationchange", () => {
+      syncViewportMetrics();
+      global.setTimeout(syncViewportMetrics, 180);
+    }, { passive: true });
+    if(global.visualViewport){
+      global.visualViewport.addEventListener("resize", scheduleViewportMetrics, { passive: true });
+    }
     global.CHIF_CLEAR_FULLSCREEN = clearAll;
   }
 
@@ -394,7 +446,8 @@
         touchLockActive: isTouchLockActive(),
         desktopDragCount: _dragStats.railsDragged,
         desktopWheelCount: _dragStats.wheelScrolled,
-        orient: global.CHIF?.state?.get?.("orient") || "portrait"
+        orient: global.CHIF?.state?.get?.("orient") || "portrait",
+        shortLandscape: document.body.classList.contains("chif-short-land")
       };
     }
   };
