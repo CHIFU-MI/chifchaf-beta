@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — drunkopoly (Phase 13 · v242)
+   CHIFCHAF Lazy Game Module — drunkopoly (Phase 13 · v243)
    Loaded on demand via CHIF.loader.load('drunkopoly')
    ============================================================================ */
 export function initGame(H){
@@ -1063,7 +1063,7 @@ function doMount(body,title="🍻 Drunk-Opoly 3D",allowFs=false){
     +(doRulesOpen?doRulesGuideHtml():"")
     +(doActiveRulesOpen?doActiveRulesModalHtml(rules):"")
     +doInspectTileModalHtml()
-    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#facc15">v242</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#facc15">v243</b> · '+BUILD+'</p>'
   );
 }
 

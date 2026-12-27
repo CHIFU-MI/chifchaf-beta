@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — casino (Phase 11 · v242)
+   CHIFCHAF Lazy Game Module — casino (Phase 11 · v243)
    Loaded on demand via CHIF.loader.load('casino')
    ============================================================================ */
 export function initGame(H){
@@ -1722,7 +1722,7 @@ function casMount(body,title="🎰 Casino Royale"){
     +(casErr?'<div class="idg-error" style="margin:0">'+bgEsc(casErr)+'</div>':'')
     +body
     +'</div>'
-    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF CASINO <b style="color:#facc15">v242</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF CASINO <b style="color:#facc15">v243</b> · '+BUILD+'</p>'
   );
 }
 

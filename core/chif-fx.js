@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Base OS — Unified FX & Auto-Pausing RAF Hub (Phase 7 · v242)
+   CHIFCHAF Base OS — Unified FX & Auto-Pausing RAF Hub (Phase 7 · v243)
    Consolidates continuous game/visual requestAnimationFrame loops into ONE
    auto-pausing master tick (zero CPU burn when tab is hidden), plus shared
    cinema pop-out banners, toasts, and GPU-accelerated particle bursts.

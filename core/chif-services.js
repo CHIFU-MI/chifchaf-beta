@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Base OS — Unified Platform Services Kernel (Phase 9 · v242)
+   CHIFCHAF Base OS — Unified Platform Services Kernel (Phase 9 · v243)
    Rewires ChifChat, Tournaments (CHIF.match.finish), Ranks, Economy/Coins,
    Friends/Social Presence, and Admin Studio onto CHIF Core & CHIF.events.
    Exposes:

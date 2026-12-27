@@ -1,6 +1,6 @@
-const C="chifchaf-beta-v242",PREFIX="chifchaf-beta-",F=["./","index.html","css/app.css?v=242","core/chif-core.js?v=242","core/chif-input.js?v=242","core/chif-auth.js?v=242","core/chif-nav.js?v=242","core/chif-ui.js?v=242","core/chif-viewport.js?v=242","core/chif-audio.js?v=242","core/chif-fx.js?v=242","core/chif-net.js?v=242","core/chif-services.js?v=242","core/chif-loader.js?v=242","core/chif-devtracker.js?v=242","manifest.json","manifest.json?v=242","icon-180.png","icon-180.png?v=242","icon-192.png","icon-192.png?v=242","icon-512.png","icon-512.png?v=242"];
+const C="chifchaf-v243",PREFIX="chifchaf-",F=["./","index.html","css/app.css?v=243","core/chif-core.js?v=243","core/chif-input.js?v=243","core/chif-auth.js?v=243","core/chif-nav.js?v=243","core/chif-ui.js?v=243","core/chif-viewport.js?v=243","core/chif-audio.js?v=243","core/chif-fx.js?v=243","core/chif-net.js?v=243","core/chif-services.js?v=243","core/chif-loader.js?v=243","core/chif-devtracker.js?v=243","manifest.json","manifest.json?v=243","icon-180.png","icon-180.png?v=243","icon-192.png","icon-192.png?v=243","icon-512.png","icon-512.png?v=243"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(F)));self.skipWaiting()});
-self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith(PREFIX)&&x!==C).map(x=>caches.delete(x)))));self.clients.claim()});
+self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith(PREFIX)&&!x.startsWith("chifchaf-beta-")&&x!==C).map(x=>caches.delete(x)))));self.clients.claim()});
 self.addEventListener("fetch",e=>{
   if(e.request.method!=="GET")return;
   const u=new URL(e.request.url);

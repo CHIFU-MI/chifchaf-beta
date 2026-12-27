@@ -60,6 +60,11 @@
           "$cid": {
             ".write": "auth != null"
           }
+        },
+        "friends": {
+          "$friendId": {
+            ".write": "auth != null"
+          }
         }
       }
     },
@@ -97,6 +102,11 @@
         ".read": "auth != null",
         ".write": "auth != null && (!data.exists() || data.child('meta/hostUid').val() === auth.uid || data.child('players').child(auth.uid).exists() || auth.uid === 'wjF2QhAgneWqiV2bBT0X2Ydtg3p1')",
         "players": {
+          "$puid": {
+            ".write": "auth != null && ($puid === auth.uid || data.parent().parent().child('meta/hostUid').val() === auth.uid || auth.uid === 'wjF2QhAgneWqiV2bBT0X2Ydtg3p1')"
+          }
+        },
+        "classicConfig": {
           "$puid": {
             ".write": "auth != null && ($puid === auth.uid || data.parent().parent().child('meta/hostUid').val() === auth.uid || auth.uid === 'wjF2QhAgneWqiV2bBT0X2Ydtg3p1')"
           }

@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — explodingkittens (Phase 12 · v242)
+   CHIFCHAF Lazy Game Module — explodingkittens (Phase 12 · v243)
    Loaded on demand via CHIF.loader.load('explodingkittens')
    ============================================================================ */
 export function initGame(H){
