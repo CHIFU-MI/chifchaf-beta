@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — huescues (Phase 13 · v240)
+   CHIFCHAF Lazy Game Module — huescues (Phase 13 · v241)
    Loaded on demand via CHIF.loader.load('huescues')
    ============================================================================ */
 export function initGame(H){

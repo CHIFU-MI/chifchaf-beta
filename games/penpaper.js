@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — penpaper (Phase 14 · v240)
+   CHIFCHAF Lazy Game Module — penpaper (Phase 14 · v241)
    Loaded on demand via CHIF.loader.load('penpaper')
    ============================================================================ */
 export function initGame(H){

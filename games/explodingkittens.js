@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — explodingkittens (Phase 12 · v240)
+   CHIFCHAF Lazy Game Module — explodingkittens (Phase 12 · v241)
    Loaded on demand via CHIF.loader.load('explodingkittens')
    ============================================================================ */
 export function initGame(H){
@@ -2148,6 +2148,9 @@ CHIF.input.onClick(["data-ek"],async e=>{
       ekRender();
     },
     onTvCtrlOrient: () => { if(ekScreen === "on-game"){ ekRender(); return true; } return false; },
+    getActiveTableEl: () => (ekScreen === "on-game" || ekScreen === "off-game") ? (app.querySelector(".ek3-arena") || app.querySelector(".ek2-stage") || app.querySelector(".ek-arena")) : null,
+    getActiveOnlineRoom: () => (ekRoom && ekScreen === "on-game") ? ekRoom : "",
+    setDragError: (msg) => { ekErr = msg; ekRender(); },
     getRemoteDragInfo: (byUid) => {
       if(!ekRoom || ekScreen !== "on-game") return null;
       return { name: ekOnName(byUid), photo: ekOnPlayers[byUid]?.photo || "" };

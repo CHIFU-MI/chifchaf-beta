@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — boardgames (Phase 14 · v240)
+   CHIFCHAF Lazy Game Module — boardgames (Phase 14 · v241)
    Loaded on demand via CHIF.loader.load('boardgames')
    ============================================================================ */
 export function initGame(H){

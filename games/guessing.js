@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — guessing (Phase 13 · v240)
+   CHIFCHAF Lazy Game Module — guessing (Phase 13 · v241)
    Loaded on demand via CHIF.loader.load('guessing')
    ============================================================================ */
 export function initGame(H){

@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Base OS — Game Registry, Router, Lifecycle & Crash Boundary (Phase 4 · v240)
+   CHIFCHAF Base OS — Game Registry, Router, Lifecycle & Crash Boundary (Phase 4 · v241)
    Exposes:
      - CHIF.games  (register, registerMany, get, has, list, resolveId)
      - CHIF.nav    (go, goHome, unmountCurrent, setHomeHandler, setGlobalCleanup, current, history)

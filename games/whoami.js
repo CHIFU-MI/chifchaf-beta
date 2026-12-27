@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — whoami (Phase 13 · v240)
+   CHIFCHAF Lazy Game Module — whoami (Phase 13 · v241)
    Loaded on demand via CHIF.loader.load('whoami')
    ============================================================================ */
 export function initGame(H){

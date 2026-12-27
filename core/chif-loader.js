@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Base OS — Lazy Game Module Loader (Phase 10 · v240)
+   CHIFCHAF Base OS — Lazy Game Module Loader (Phase 10 · v241)
    Dynamically imports /games/<id>.js on first launch, Quick Join, or Session
    Restore so heavy flagship engines cost zero parse/memory overhead at boot.
    Head-safe (never touches document.body on load).
@@ -281,37 +281,41 @@
     return false;
   }
 
-  register("flip7",         { path: "./games/flip7.js?v=240",         kind: "f7",  title: "Flip 7" });
-  register("bombbusters",   { path: "./games/bombbusters.js?v=240",   kind: "bb",  title: "Bomb Busters" });
-  register("trapquest",     { path: "./games/trapquest.js?v=240",     kind: "trq", title: "Trap Quest" });
-  register("chiftrapsruns", { path: "./games/chiftrapsruns.js?v=240", kind: "ctr", title: "Chif Traps Runs" });
-  register("monopoly",      { path: "./games/monopoly.js?v=240",      kind: "mn",  title: "Chifopoly" });
-  register("dixit",         { path: "./games/dixit.js?v=240",         kind: "dx",  title: "Dixit" });
-  register("pokemontcg",    { path: "./games/pokemontcg.js?v=240",    kind: "pk",  title: "Pokémon TCG" });
-  register("casino",        { path: "./games/casino.js?v=240",        kind: "cas", title: "Casino Royale" });
-  register("spyfall",       { path: "./games/spyfall.js?v=240",       kind: "sf",  title: "Spyfall" });
-  register("guesswho",      { path: "./games/guesswho.js?v=240",      kind: "gw",  title: "Guess Who?" });
-  register("cah",           { path: "./games/cah.js?v=240",           kind: "cah", title: "Cards Against Humanity" });
-  register("imnotdrunk",    { path: "./games/imnotdrunk.js?v=240",    kind: "ind", title: "I’m NOT Drunk" });
-  register("mafia",         { path: "./games/mafia.js?v=240",         kind: "maf", title: "Mafia" });
-  register("explodingkittens",{ path: "./games/explodingkittens.js?v=240", kind: "ek", title: "Exploding Kittens" });
-  register("jokinghazard",  { path: "./games/jokinghazard.js?v=240",  kind: "jh",  title: "Joking Hazard" });
-  register("hotseat",       { path: "./games/hotseat.js?v=240",       kind: "hs",  title: "Hot Seat" });
-  register("detectiveclub", { path: "./games/detectiveclub.js?v=240", kind: "dc",  title: "Detective Club" });
-  register("truthOrDare",   { path: "./games/truthordare.js?v=240",   kind: "tod", title: "Truth or Dare", aliases: ["truthordare", "todOnline"] });
-  register("wouldYouRather",{ path: "./games/wouldyourather.js?v=240",kind: "wyr", title: "Would You Rather", aliases: ["wouldyourather", "wyrOnline"] });
-  register("drunkopoly",    { path: "./games/drunkopoly.js?v=240",    kind: "do",  title: "Drunk-Opoly" });
-  register("guessing",      { path: "./games/guessing.js?v=240",      kind: "gg",  title: "World Guessing" });
-  register("whoami",        { path: "./games/whoami.js?v=240",        kind: "wai", title: "Who Am I?" });
-  register("huescues",      { path: "./games/huescues.js?v=240",      kind: "hc",  title: "Hues & Cues" });
-  register("liarsdice",     { path: "./games/liarsdice.js?v=240",     kind: "ld",  title: "Liar’s Dice" });
-  register("taboo",         { path: "./games/taboo.js?v=240",         kind: "tb",  title: "Taboo" });
-  register("codenames",     { path: "./games/codenames.js?v=240",     kind: "cn",  title: "Codenames" });
-  register("ringoffire",    { path: "./games/ringoffire.js?v=240",    kind: "rof", title: "Ring of Fire", aliases: ["rof", "rofOnline", "rofOffline"] });
-  register("boardgames",    { path: "./games/boardgames.js?v=240",    kind: "bg",  title: "Board Games", aliases: ["boardGames"] });
-  register("blind20",       { path: "./games/blind20.js?v=240",       kind: "b20", title: "Blind 20" });
-  register("spoon",         { path: "./games/spoon.js?v=240",         kind: "sr",  title: "Spoon Roulette" });
-  register("penpaper",      { path: "./games/penpaper.js?v=240",      kind: "pp",  title: "Pen & Paper", aliases: ["penPaper"] });
+  register("flip7",         { path: "./games/flip7.js?v=241",         kind: "f7",  title: "Flip 7" });
+  register("bombbusters",   { path: "./games/bombbusters.js?v=241",   kind: "bb",  title: "Bomb Busters" });
+  register("trapquest",     { path: "./games/trapquest.js?v=241",     kind: "trq", title: "Trap Quest" });
+  register("chiftrapsruns", { path: "./games/chiftrapsruns.js?v=241", kind: "ctr", title: "Chif Traps Runs" });
+  register("monopoly",      { path: "./games/monopoly.js?v=241",      kind: "mn",  title: "Chifopoly" });
+  register("dixit",         { path: "./games/dixit.js?v=241",         kind: "dx",  title: "Dixit" });
+  register("pokemontcg",    { path: "./games/pokemontcg.js?v=241",    kind: "pk",  title: "Pokémon TCG" });
+  register("casino",        { path: "./games/casino.js?v=241",        kind: "cas", title: "Casino Royale" });
+  register("spyfall",       { path: "./games/spyfall.js?v=241",       kind: "sf",  title: "Spyfall" });
+  register("guesswho",      { path: "./games/guesswho.js?v=241",      kind: "gw",  title: "Guess Who?" });
+  register("cah",           { path: "./games/cah.js?v=241",           kind: "cah", title: "Cards Against Humanity" });
+  register("imnotdrunk",    { path: "./games/imnotdrunk.js?v=241",    kind: "ind", title: "I’m NOT Drunk" });
+  register("mafia",         { path: "./games/mafia.js?v=241",         kind: "maf", title: "Mafia" });
+  register("explodingkittens",{ path: "./games/explodingkittens.js?v=241", kind: "ek", title: "Exploding Kittens" });
+  register("jokinghazard",  { path: "./games/jokinghazard.js?v=241",  kind: "jh",  title: "Joking Hazard" });
+  register("hotseat",       { path: "./games/hotseat.js?v=241",       kind: "hs",  title: "Hot Seat" });
+  register("detectiveclub", { path: "./games/detectiveclub.js?v=241", kind: "dc",  title: "Detective Club" });
+  register("truthOrDare",   { path: "./games/truthordare.js?v=241",   kind: "tod", title: "Truth or Dare", aliases: ["truthordare", "todOnline"] });
+  register("wouldYouRather",{ path: "./games/wouldyourather.js?v=241",kind: "wyr", title: "Would You Rather", aliases: ["wouldyourather", "wyrOnline"] });
+  register("drunkopoly",    { path: "./games/drunkopoly.js?v=241",    kind: "do",  title: "Drunk-Opoly" });
+  register("guessing",      { path: "./games/guessing.js?v=241",      kind: "gg",  title: "World Guessing" });
+  register("whoami",        { path: "./games/whoami.js?v=241",        kind: "wai", title: "Who Am I?" });
+  register("huescues",      { path: "./games/huescues.js?v=241",      kind: "hc",  title: "Hues & Cues" });
+  register("liarsdice",     { path: "./games/liarsdice.js?v=241",     kind: "ld",  title: "Liar’s Dice" });
+  register("taboo",         { path: "./games/taboo.js?v=241",         kind: "tb",  title: "Taboo" });
+  register("codenames",     { path: "./games/codenames.js?v=241",     kind: "cn",  title: "Codenames" });
+  register("ringoffire",    { path: "./games/ringoffire.js?v=241",    kind: "rof", title: "Ring of Fire", aliases: ["rof", "rofOnline", "rofOffline"] });
+  register("boardgames",    { path: "./games/boardgames.js?v=241",    kind: "bg",  title: "Board Games", aliases: ["boardGames"] });
+  register("blind20",       { path: "./games/blind20.js?v=241",       kind: "b20", title: "Blind 20" });
+  register("spoon",         { path: "./games/spoon.js?v=241",         kind: "sr",  title: "Spoon Roulette" });
+  register("penpaper",      { path: "./games/penpaper.js?v=241",      kind: "pp",  title: "Pen & Paper", aliases: ["penPaper"] });
+  register("cardtable",     { path: "./games/cardtable.js?v=241",     kind: "cg",  title: "Card Table", aliases: ["cards", "uno", "unoflip", "gofish", "crazy8", "cheat"] });
+  register("bingo",         { path: "./games/bingo.js?v=241",         kind: "bingo", title: "Bingo", aliases: ["classicBingo", "classic"] });
+  register("nhie",          { path: "./games/nhie.js?v=241",          kind: "nhie", title: "Never Have I Ever" });
+  register("impostor",      { path: "./games/impostor.js?v=241",      kind: "imp", title: "Impostor Online", aliases: ["impOnline"] });
 
   const loaderApi = {
     register,
