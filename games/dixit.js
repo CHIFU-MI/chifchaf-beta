@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — dixit (Phase 11 · v241)
+   CHIFCHAF Lazy Game Module — dixit (Phase 11 · v242)
    Loaded on demand via CHIF.loader.load('dixit')
    ============================================================================ */
 export function initGame(H){

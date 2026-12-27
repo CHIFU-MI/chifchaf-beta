@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — blind20 (Phase 14 · v241)
+   CHIFCHAF Lazy Game Module — blind20 (Phase 14 · v242)
    Loaded on demand via CHIF.loader.load('blind20')
    ============================================================================ */
 export function initGame(H){

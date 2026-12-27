@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Base OS — Unified Audio Engine (Phase 7 · v241)
+   CHIFCHAF Base OS — Unified Audio Engine (Phase 7 · v242)
    Replaces all 4 competing AudioContexts with ONE single master AudioContext,
    shared SFX/BGM gain buses, iOS ambient audio session, automatic background
    suspend/resume, per-game sound packs, and unified BGM lifecycle.

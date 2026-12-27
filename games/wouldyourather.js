@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — wouldyourather (Phase 13 · v241)
+   CHIFCHAF Lazy Game Module — wouldyourather (Phase 13 · v242)
    Loaded on demand via CHIF.loader.load('wouldyourather')
    ============================================================================ */
 export function initGame(H){

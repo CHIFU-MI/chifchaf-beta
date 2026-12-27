@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — bingo (Phase 14B · v241)
+   CHIFCHAF Lazy Game Module — bingo (Phase 14B · v242)
    Loaded on demand via CHIF.loader.load('bingo')
    ============================================================================ */
 export function initGame(H){

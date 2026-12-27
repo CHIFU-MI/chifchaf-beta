@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — spoon (Phase 14 · v241)
+   CHIFCHAF Lazy Game Module — spoon (Phase 14 · v242)
    Loaded on demand via CHIF.loader.load('spoon')
    ============================================================================ */
 export function initGame(H){

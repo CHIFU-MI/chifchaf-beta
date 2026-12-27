@@ -22315,7 +22315,7 @@ body.gm-on.gm-land .bb-btn{padding:8px 12px;font-size:12.5px;width:100%;min-widt
 
 
 /* ============================================================================
-   v241: TRAP QUEST — 3D ISOMETRIC TACTICAL ARENA x PARTY BOX TRAPS
+   v242: TRAP QUEST — 3D ISOMETRIC TACTICAL ARENA x PARTY BOX TRAPS
    ============================================================================ */
 .m-trq{background:linear-gradient(135deg,#2e6b34 0%,#15803d 48%,#713f12 100%)!important;border-color:#fde04788!important;color:#fff!important}
 .trq-hero{display:flex;align-items:center;gap:14px;padding:14px;border-radius:20px;background:linear-gradient(135deg,#183a24 0%,#1e293b 62%,#451a03 100%);border:1.5px solid rgba(250,204,21,.45);box-shadow:0 12px 30px rgba(0,0,0,.35);margin-bottom:12px}
@@ -22411,7 +22411,7 @@ body.gm-on.gm-land .bb-btn{padding:8px 12px;font-size:12.5px;width:100%;min-widt
 
 
 /* ============================================================================
-   v241: CHIF TRAPS RUNS (PART 3) — 8 STAGES · 8 MASCOTS + HATS · CREATIVE MODE
+   v242: CHIF TRAPS RUNS (PART 3) — 8 STAGES · 8 MASCOTS + HATS · CREATIVE MODE
    ============================================================================ */
 .m-ctr{background:linear-gradient(135deg,#0284c7 0%,#15803d 52%,#ea580c 100%)!important;border-color:#fde04799!important;color:#fff!important}
 .ctr-hero{display:flex;align-items:center;gap:14px;padding:14px;border-radius:20px;background:linear-gradient(135deg,#0c4a6e 0%,#14532d 55%,#7c2d12 100%);border:2px solid rgba(253,224,71,.58);box-shadow:0 12px 30px rgba(0,0,0,.38);margin-bottom:12px}
@@ -22600,7 +22600,7 @@ body.gm-on.gm-port .ctr-gamepad-shell .ctr-diamond{width:min(45vw,182px);height:
 .ctr-rank-bar small{display:block;font-size:11.5px;color:#cbd5e1}
 
 
-/* v241 Drop 1: Strict iOS Touch Selection Lockout + UCH Parchment Grading Sheet */
+/* v242 Drop 1: Strict iOS Touch Selection Lockout + UCH Parchment Grading Sheet */
 .ctr-stage,.ctr-stage *,.ctr-gamepad-shell,.ctr-gamepad-shell *{
   -webkit-touch-callout:none!important;
   -webkit-user-select:none!important;
@@ -22660,7 +22660,7 @@ body.gm-on.gm-port .ctr-gamepad-shell .ctr-diamond{width:min(45vw,182px);height:
 .ctr-grade-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px;flex-wrap:wrap}
 
 
-/* v241 Drop 2: Creative Category Tabs + Jetpack/Slow-Mo Badges */
+/* v242 Drop 2: Creative Category Tabs + Jetpack/Slow-Mo Badges */
 .ctr-wcat-row{position:absolute;left:50%;transform:translateX(-50%);top:max(50px,calc(env(safe-area-inset-top) + 46px));display:flex;gap:4px;z-index:27;pointer-events:auto;max-width:calc(100vw - 24px);overflow-x:auto;scrollbar-width:none}
 .ctr-wcat-row::-webkit-scrollbar{display:none}
 .ctr-wcat{padding:3px 9px;border-radius:999px;background:rgba(15,23,42,.88);border:1.5px solid rgba(148,163,184,.4);color:#cbd5e1;font-size:10.5px;font-weight:900;cursor:pointer;white-space:nowrap}
@@ -22668,7 +22668,7 @@ body.gm-on.gm-port .ctr-gamepad-shell .ctr-diamond{width:min(45vw,182px);height:
 .ctr-wheel.with-cats{top:max(80px,calc(env(safe-area-inset-top) + 76px))}
 
 
-/* v241 Drop 3: Interactive Treehouse Hub Lobby HUD & Quick Rules Drawer */
+/* v242 Drop 3: Interactive Treehouse Hub Lobby HUD & Quick Rules Drawer */
 .ctr-th-bar{display:inline-flex;align-items:center;gap:6px;pointer-events:auto;flex-wrap:nowrap}
 .ctr-th-btn{padding:6px 12px;border-radius:999px;border:2px solid #fef08a;background:linear-gradient(180deg,#22c55e,#15803d);color:#fff;font-size:12px;font-weight:950;cursor:pointer;white-space:nowrap;box-shadow:0 4px 12px rgba(0,0,0,.45)}
 .ctr-th-btn.wood{background:linear-gradient(180deg,#b45309,#78350f);border-color:#fde047;color:#fef3c7}
@@ -22688,7 +22688,7 @@ body.gm-on.gm-port .ctr-gamepad-shell .ctr-diamond{width:min(45vw,182px);height:
 .ctr-drawer-box{width:min(540px,100%);max-height:88dvh;overflow-y:auto;padding:16px;border-radius:22px;background:linear-gradient(180deg,#1e293b 0%,#0f172a 100%);border:2.5px solid #facc15;box-shadow:0 20px 52px rgba(0,0,0,.72);color:#f8fafc}
 
 
-/* v241: Landscape Grading Fit + Anti-Zoom Touch Lock */
+/* v242: Landscape Grading Fit + Anti-Zoom Touch Lock */
 html,body{touch-action:manipulation}
 .ctr-grade-box.parchment{padding:12px 15px!important;max-height:92dvh!important}
 .ctr-grade-box.parchment .ctr-grade-head{margin-bottom:6px!important}
@@ -22702,7 +22702,7 @@ html,body{touch-action:manipulation}
 .ctr-grade-foot{margin-top:6px!important}
 
 
-/* v241: Hard iOS Zero-Zoom Lock + Console Pro-Controller Party Box Deck */
+/* v242: Hard iOS Zero-Zoom Lock + Console Pro-Controller Party Box Deck */
 html.ctr-live-html,body.ctr-live,body.ctr-live #app{
   touch-action:none!important;
   overscroll-behavior:none!important;
@@ -22748,7 +22748,7 @@ body.gm-on.gm-port .ctr-gp-wing{border-radius:22px}
 #ctr-hud-slot,#ctr-wheel-slot,#ctr-ov-slot{display:contents}
 
 
-/* v241: Fix Top Buttons in Landscape + Compact UCH Mobile Controls + Modal Stacking */
+/* v242: Fix Top Buttons in Landscape + Compact UCH Mobile Controls + Modal Stacking */
 .ctr-hud-top{z-index:45!important}
 .ctr-hud-top button,.ctr-bgm-btn,.ctr-skip-btn,.ctr-th-btn,.ctr-sb-btn,.gm-fab-btn{
   touch-action:manipulation!important;
@@ -22802,7 +22802,7 @@ body.gm-on.gm-port .ctr-gp-wing{border-radius:22px}
 
 
 /* ============================================================================
-   v241: CHIFOPOLY (PART 1) — LUXURY TV BOARD + CINEMATIC PHONE CONTROLLERS
+   v242: CHIFOPOLY (PART 1) — LUXURY TV BOARD + CINEMATIC PHONE CONTROLLERS
    ============================================================================ */
 .m-mn{background:linear-gradient(135deg,#15803d 0%,#dc2626 58%,#7c2d12 100%)!important;border-color:#fde04799!important;color:#fff!important}
 .mn-hero{display:flex;align-items:center;gap:14px;padding:14px;border-radius:20px;background:linear-gradient(135deg,#14532d 0%,#1e293b 52%,#7f1d1d 100%);border:2px solid rgba(253,224,71,.62);box-shadow:0 12px 30px rgba(0,0,0,.42);margin-bottom:12px}
@@ -22962,7 +22962,7 @@ body.gm-on.gm-port .mn-action-drawer{top:auto;right:8px;bottom:8px;width:50vw;ma
 
 
 /* ============================================================================
-   v241: CHIFOPOLY PART 2 — EVEN-BUILD, MORTGAGES, LIVE AUCTIONS & TRADE DESK
+   v242: CHIFOPOLY PART 2 — EVEN-BUILD, MORTGAGES, LIVE AUCTIONS & TRADE DESK
    ============================================================================ */
 .mn-deed{position:relative}
 .mn-deed.mortgaged{opacity:.88;filter:saturate(.55)}
@@ -23013,7 +23013,7 @@ body.gm-on.gm-port .mn-action-drawer{top:auto;right:8px;bottom:8px;width:50vw;ma
 
 
 /* ============================================================================
-   v241: CHIFOPOLY PART 3 — MOCKUP-GRADE LUXURY CONTROLLER + FOLEY + HOUSE RULES
+   v242: CHIFOPOLY PART 3 — MOCKUP-GRADE LUXURY CONTROLLER + FOLEY + HOUSE RULES
    ============================================================================ */
 .mn-wallet{
   width:clamp(132px,20.5vw,176px)!important;
@@ -23118,7 +23118,7 @@ body.gm-on.gm-port .mn-action-drawer{top:auto;right:8px;bottom:8px;width:50vw;ma
 
 
 /* ============================================================================
-   v241: CHIFOPOLY PART 4 — WEALTH GRAPH, TURN TIMER, INSPECTOR & RANK BOARD
+   v242: CHIFOPOLY PART 4 — WEALTH GRAPH, TURN TIMER, INSPECTOR & RANK BOARD
    ============================================================================ */
 .mn-rank-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 14px;border-radius:16px;margin-bottom:10px;background:linear-gradient(135deg,rgba(20,83,45,.55),rgba(15,23,42,.95));border:1.5px solid rgba(250,204,21,.55);color:#f8fafc}
 .mn-rank-bar b{display:block;font-size:13.5px;color:#fef08a}
@@ -23148,7 +23148,7 @@ body.gm-on.gm-port .mn-action-drawer{top:auto;right:8px;bottom:8px;width:50vw;ma
 .mn-peek-hint{position:absolute;bottom:max(12px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);padding:4px 12px;border-radius:999px;background:rgba(15,23,42,.88);border:1.5px solid rgba(125,211,252,.55);color:#bae6fd;font-size:11px;font-weight:900;pointer-events:none;z-index:28;white-space:nowrap}
 
 
-/* v241: Flip 7 Restart/Bust/Shield-Break Cinema & TV Controller Polish */
+/* v242: Flip 7 Restart/Bust/Shield-Break Cinema & TV Controller Polish */
 body.gm-on #app .f7-cinema-layer{position:absolute!important}
 .f7-cinema-layer.t-shield-break .f7-cinema-vignette{
   background:radial-gradient(circle at 50% 50%,transparent 34%,rgba(245,158,11,.52) 74%,rgba(220,38,38,.74) 100%);
@@ -23186,7 +23186,7 @@ body.gm-on #app .f7-cinema-layer{position:absolute!important}
 
 
 /* ============================================================================
-   v241: CHIFOPOLY LUXURY OVERHAUL — AUTHENTIC BANKNOTES, PEWTER PIECES,
+   v242: CHIFOPOLY LUXURY OVERHAUL — AUTHENTIC BANKNOTES, PEWTER PIECES,
          WALNUT TV TABLETOP, BALANCED CAMERA, LIVE STYLE TOGGLES & TRADE DESK
    ============================================================================ */
 .mn-stage{background:radial-gradient(ellipse at 50% 45%,#4b2e1e 0%,#2d190f 58%,#190d07 100%)!important}
@@ -23354,7 +23354,7 @@ body.gm-on #app .f7-cinema-layer{position:absolute!important}
 
 
 /* ============================================================================
-   v241: ADMIN GAME NOTICES & STATUS RIBBONS (Beta / Alpha / Works Good / Best)
+   v242: ADMIN GAME NOTICES & STATUS RIBBONS (Beta / Alpha / Works Good / Best)
    ============================================================================ */
 .chif-ribbon{
   position:absolute;top:6px;left:6px;z-index:8;pointer-events:none;
@@ -23446,7 +23446,7 @@ body.gm-on #app .f7-cinema-layer{position:absolute!important}
 .adm-nt-pre{padding:3px 7px;border-radius:8px;border:1px solid rgba(250,204,21,.35);background:rgba(30,41,59,.88);color:#fde68a;font-size:10px;font-weight:850;cursor:pointer}
 
 
-/* v241 Phase 1: Tournament Backup Safety Bar in Admin Studio */
+/* v242 Phase 1: Tournament Backup Safety Bar in Admin Studio */
 .adm-bk-bar{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:8px 10px;border-radius:12px;margin:8px 0 6px;background:rgba(15,23,42,.72);border:1.5px solid rgba(56,189,248,.38)}
 .adm-bk-bar span{font-size:11.5px;font-weight:850;color:#bae6fd;flex:1;min-width:130px}
 .adm-bk-btn{padding:6px 10px;border-radius:9px;border:1.5px solid rgba(125,211,252,.55);background:rgba(30,41,59,.92);color:#e0f2fe;font-size:11.5px;font-weight:900;cursor:pointer;white-space:nowrap}
@@ -23454,7 +23454,7 @@ body.gm-on #app .f7-cinema-layer{position:absolute!important}
 
 
 /* ============================================================================
-   v241 Phase 3: 3-Tier Auth Badges, Security Modals & Admin Auth Control Bar
+   v242 Phase 3: 3-Tier Auth Badges, Security Modals & Admin Auth Control Bar
    ============================================================================ */
 .chif-sec-badge{
   display:inline-flex;align-items:center;gap:3px;padding:3px 8px;border-radius:999px;
@@ -23485,7 +23485,7 @@ body.gm-on #app .f7-cinema-layer{position:absolute!important}
 .adm-auth-row{display:flex;align-items:center;gap:10px}
 
 
-/* v241: Nova Studio Pass Tab Security Button & Nudge Strip */
+/* v242: Nova Studio Pass Tab Security Button & Nudge Strip */
 .nv-hbtn.nv-sec-warn{border-color:rgba(251,191,36,.65)!important;background:linear-gradient(180deg,rgba(180,83,9,.36),rgba(120,53,15,.48))!important;color:#fef08a!important}
 .nv-hbtn.nv-sec-ok{border-color:rgba(74,222,128,.6)!important;background:linear-gradient(180deg,rgba(21,128,61,.32),rgba(20,83,45,.45))!important;color:#bbf7d0!important}
 .nv-sec-nudge{
@@ -23496,7 +23496,7 @@ body.gm-on #app .f7-cinema-layer{position:absolute!important}
 }
 
 
-/* v241: Auth Modal Layering + Seamless Inline Sign-In Password Reveal */
+/* v242: Auth Modal Layering + Seamless Inline Sign-In Password Reveal */
 #chif-auth-sec-root .idg-modal,#chif-auth-pw-root .idg-modal{z-index:1550!important}
 .ob-pw-reveal{
   display:flex;flex-direction:column;gap:8px;margin-top:4px;padding-top:10px;
@@ -23515,7 +23515,7 @@ body.gm-on #app .f7-cinema-layer{position:absolute!important}
 
 
 /* ============================================================================
-   v241 Phase 4: Global Runtime Crash Boundary Recovery Overlay
+   v242 Phase 4: Global Runtime Crash Boundary Recovery Overlay
    ============================================================================ */
 .chif-crash-ov{
   position:fixed;inset:0;z-index:2200;display:grid;place-items:center;padding:18px;
@@ -23540,7 +23540,7 @@ body.gm-on #app .f7-cinema-layer{position:absolute!important}
 
 
 /* ============================================================================
-   v241 Phase 4.5A: Glassy Centered Confirm / Alert Dialog (CHIF.ui)
+   v242 Phase 4.5A: Glassy Centered Confirm / Alert Dialog (CHIF.ui)
    ============================================================================ */
 .chif-dlg-ov{
   position:fixed;inset:0;z-index:2150;display:grid;place-items:center;padding:20px;
@@ -23613,7 +23613,7 @@ body.gm-on #app .f7-cinema-layer{position:absolute!important}
 
 
 /* ============================================================================
-   v241 Phase 4.5B: Unified Nova Studio Sub-Hubs & Harmonized Sub-Page Shell
+   v242 Phase 4.5B: Unified Nova Studio Sub-Hubs & Harmonized Sub-Page Shell
    One cohesive dark-glass visual system across Home, Category Hubs & Game Pages
    ============================================================================ */
 
@@ -23882,7 +23882,7 @@ body.gm-on #app .f7-cinema-layer{position:absolute!important}
 
 
 /* ============================================================================
-   v241 Phase 4.5C: Redesigned Compete Showcase, Casino VIP Strip & Child-Safe Polish
+   v242 Phase 4.5C: Redesigned Compete Showcase, Casino VIP Strip & Child-Safe Polish
    ============================================================================ */
 
 /* 1. Casino VIP Lounge Strip inside Games Library (distinct from game tiles!) */
@@ -24057,7 +24057,7 @@ body.gm-on #app .f7-cinema-layer{position:absolute!important}
 
 
 /* ============================================================================
-   v241 Phase 6: Unified PC Mouse Swipe, Zero Ghost-Drag & Swipeable Admin Tabs
+   v242 Phase 6: Unified PC Mouse Swipe, Zero Ghost-Drag & Swipeable Admin Tabs
    ============================================================================ */
 /* Make Admin Studio's 11 tabs one crisp horizontal swipe/wheel rail instead of a cramped pile */
 .adm-tabs{
@@ -24111,7 +24111,7 @@ body.chif-dragging-x-body{
 
 
 /* ============================================================================
-   v241 Phase 7: Shared GPU-Accelerated Confetti / Sparkle Burst (CHIF.fx)
+   v242 Phase 7: Shared GPU-Accelerated Confetti / Sparkle Burst (CHIF.fx)
    ============================================================================ */
 .chif-fx-burst{
   position:fixed;z-index:2140;pointer-events:none;width:0;height:0;
@@ -24132,73 +24132,188 @@ body.chif-dragging-x-body{
 
 
 /* ============================================================================
-   v241: Short-Landscape Auto-Fit (iPhone Safari Horizontal Browser)
+   Phase 15 (v242): Browser-Only Short-Landscape Polish (Safari / Chrome Tabs)
+   Strictly inactive in installed Home Screen PWAs (display-mode: standalone).
+   Uses --chif-vh so mobile browser address/tab bars never clip hand rails,
+   gives the Pause button clean clearance, keeps opponent pods unclipped,
+   and scales Card Table / Exploding Kittens / Flip 7 cleanly into 280-430px.
    ============================================================================ */
+html.chif-short-land-html.gm-on-html,
+body.chif-short-land.gm-on,
+body.chif-short-land.gm-on #app,
+body.chif-short-land.app-fs #app{
+  height:var(--chif-vh,100dvh)!important;
+  max-height:var(--chif-vh,100dvh)!important;
+}
 body.chif-short-land .nv-dock{
-  padding:4px 8px!important;min-height:48px!important;
+  padding:3px 8px!important;min-height:44px!important;
 }
 body.chif-short-land .gm-fab-btn{
-  width:34px!important;height:34px!important;
+  top:6px!important;left:6px!important;
+  width:34px!important;height:34px!important;font-size:15px!important;
 }
-/* Ensure Pause FAB never overlaps the turn chip when physical landscape disables gm-land */
-body.chif-short-land.gm-on .uno-top-bar,
-body.chif-short-land.gm-on .cg-top-bar{
-  padding-left:48px!important;padding-top:2px!important;padding-bottom:2px!important;gap:5px!important;
+body.chif-short-land .gm-fab-btn.info{
+  left:auto!important;right:6px!important;
 }
-body.chif-short-land .uno-turn-chip{
-  padding:4px 10px!important;font-size:11.5px!important;
+
+/* UNO & Card Table: Clean top bar with guaranteed Pause-button clearance */
+body.chif-short-land.gm-on .uno-fs-wrap,
+body.chif-short-land.gm-on .cg-arena-wrap,
+body.chif-short-land.gm-on .cg-fs-wrap{
+  gap:4px!important;
+}
+body.chif-short-land.gm-on.gm-land .uno-fs-wrap,
+body.chif-short-land.gm-on.gm-land .cg-arena-wrap,
+body.chif-short-land.gm-on.gm-land .cg-fs-wrap{
+  grid-template-columns:minmax(0,1fr) clamp(150px,22%,205px)!important;
 }
 body.chif-short-land.gm-on .uno-table,
 body.chif-short-land.gm-on .cg-arena,
 body.chif-short-land.gm-on .cg-table{
-  padding:6px 10px 4px!important;gap:3px!important;
+  padding:4px 8px 0!important;gap:2px!important;border-radius:14px!important;border-width:3px!important;
 }
-/* Keep opponent seats slim & out of the way of the deck/discard piles */
+body.chif-short-land.gm-on .uno-top-bar,
+body.chif-short-land.gm-on .cg-top-bar{
+  padding:1px 2px 1px 44px!important;gap:4px!important;flex-wrap:nowrap!important;min-height:28px!important;
+}
+body.chif-short-land .uno-turn-chip{
+  padding:3px 9px!important;font-size:11px!important;white-space:nowrap!important;
+  max-width:46vw!important;overflow:hidden!important;text-overflow:ellipsis!important;
+}
+body.chif-short-land .uno-color-pill,
+body.chif-short-land .uno-dir-badge,
+body.chif-short-land .uf-side-pill,
+body.chif-short-land .uf-hud-btn{
+  padding:3px 7px!important;font-size:10px!important;white-space:nowrap!important;
+}
+
+/* Opponent Pods: Unclipped single-line compact pills (never sliced off at top!) */
 body.chif-short-land .uno-top-seats,
 body.chif-short-land .cg-opponents{
-  gap:5px!important;padding:0!important;max-height:44px!important;overflow-x:auto!important;
+  gap:5px!important;padding:2px 2px!important;
+  max-height:none!important;overflow-x:auto!important;overflow-y:visible!important;
+  flex-shrink:0!important;
 }
-body.chif-short-land .uno-top-seats .uno-seat,
-body.chif-short-land .uno-top-seats .uno-opp{
-  padding:3px 8px!important;min-height:0!important;transform:scale(.88);transform-origin:top center;
+body.chif-short-land .uno-top-pod{
+  padding:3px 8px 3px 5px!important;border-radius:11px!important;gap:5px!important;
+  min-width:78px!important;flex:0 1 auto!important;transform:none!important;
 }
-/* Compact center arena, deck & discard piles, and status pill */
+body.chif-short-land .uno-top-pod .uno-pod-av,
+body.chif-short-land .uno-top-pod img{
+  width:22px!important;height:22px!important;font-size:11px!important;
+}
+body.chif-short-land .uno-top-pod .uno-pod-name{
+  font-size:11px!important;line-height:1.1!important;
+}
+body.chif-short-land .uno-top-pod .uno-cnt-pill{
+  font-size:10px!important;padding:1px 5px!important;
+}
+body.chif-short-land .uno-side-col{
+  width:clamp(54px,11vw,74px)!important;gap:4px!important;
+}
+body.chif-short-land .uno-side-pod{
+  padding:4px 3px!important;border-radius:11px!important;gap:2px!important;
+}
+
+/* Center Arena: Deck & Discard Piles + Slim Non-Overlapping Event Strip */
 body.chif-short-land .uno-mid-arena{
-  gap:4px!important;align-items:center!important;
+  gap:3px!important;min-height:0!important;align-items:center!important;
 }
 body.chif-short-land .uno-center{
-  gap:3px!important;padding:0!important;
+  gap:2px!important;padding:0!important;min-height:0!important;
 }
 body.chif-short-land .uno-piles{
-  gap:clamp(12px,3.5vw,28px)!important;
+  gap:clamp(12px,3vw,26px)!important;align-items:center!important;
 }
-body.chif-short-land .uno-piles .uno-card{
-  width:clamp(46px,11vh,62px)!important;height:clamp(66px,18vh,90px)!important;
+body.chif-short-land .uno-deck-btn,
+body.chif-short-land .cg-std-deck-btn{
+  height:clamp(62px,23dvh,84px)!important;width:auto!important;aspect-ratio:5 / 7.2!important;
+}
+body.chif-short-land .uno-discard-stage,
+body.chif-short-land .cg-pile-stage{
+  height:clamp(66px,25dvh,90px)!important;width:auto!important;aspect-ratio:5 / 7.2!important;
+}
+body.chif-short-land .uno-card.lg,
+body.chif-short-land .cg-pcard.lg{
+  height:clamp(62px,23dvh,84px)!important;width:auto!important;aspect-ratio:5 / 7.2!important;
+  padding:3px!important;border-radius:10px!important;
+}
+body.chif-short-land .uno-card.lg .uno-card-mid{
+  font-size:clamp(20px,7dvh,28px)!important;
 }
 body.chif-short-land .uno-deck-meta{
-  font-size:10.5px!important;margin-top:2px!important;
+  font-size:9.5px!important;margin-top:1px!important;line-height:1.1!important;
 }
 body.chif-short-land .uno-event-strip{
-  padding:3px 10px!important;font-size:11px!important;max-width:420px!important;border-radius:10px!important;
+  padding:2px 10px!important;margin:0 auto!important;
+  font-size:10.5px!important;line-height:1.25!important;border-radius:999px!important;
+  max-width:min(440px,94%)!important;white-space:nowrap!important;
+  overflow:hidden!important;text-overflow:ellipsis!important;flex-shrink:0!important;
 }
-/* Compact hand tray so cards stay clear of center piles */
+
+/* Hand Rail: Fits cleanly above Safari bottom bar without crowding center piles */
 body.chif-short-land .uno-hand-zone{
-  padding:3px 8px 4px!important;margin:0 -8px!important;
+  padding:3px 8px 4px!important;margin:0 -8px!important;flex-shrink:0!important;
 }
 body.chif-short-land .uno-hand-head{
-  font-size:11px!important;margin-bottom:2px!important;
-}
-body.chif-short-land .uno-card.hand{
-  width:clamp(48px,11.5vw,66px)!important;height:clamp(70px,22dvh,96px)!important;margin-top:4px!important;
+  font-size:10.5px!important;margin:0 2px 1px!important;
 }
 body.chif-short-land .uno-hand-rail,
 body.chif-short-land .cg-hand-fan{
-  padding:2px 6px 4px!important;
+  min-height:clamp(68px,25dvh,90px)!important;padding:6px 8px 2px!important;
+}
+body.chif-short-land .uno-card.hand,
+body.chif-short-land .cg-pcard.hand{
+  height:clamp(60px,22.5dvh,82px)!important;width:auto!important;aspect-ratio:5 / 7.2!important;
+  margin-top:2px!important;margin-left:-12px!important;padding:3px!important;border-radius:9px!important;
+}
+body.chif-short-land .uno-card.hand .uno-card-mid{
+  font-size:clamp(18px,6dvh,24px)!important;
+}
+body.chif-short-land .uno-action-bar .btn,
+body.chif-short-land .uno-shout-btn{
+  min-height:36px!important;padding:6px 10px!important;font-size:12.5px!important;
+}
+
+/* Exploding Kittens (EK3): Short-Landscape Browser Fit */
+body.chif-short-land.gm-on .ek3-arena{
+  padding:4px 8px 2px!important;gap:2px!important;
+}
+body.chif-short-land .ek3-center{
+  gap:clamp(10px,3vw,26px)!important;padding:0 6px!important;
+}
+body.chif-short-land .ek3-deck-btn,
+body.chif-short-land .ek3-discard-wrap{
+  height:clamp(68px,25dvh,98px)!important;width:auto!important;aspect-ratio:5 / 7.2!important;
+}
+body.chif-short-land .ek3-gauge{
+  padding:4px 7px!important;gap:3px!important;
+}
+body.chif-short-land .ek3-hand-rail{
+  min-height:clamp(74px,26dvh,98px)!important;padding:10px 10px 2px!important;
+}
+body.chif-short-land .ek3-hand-rail .ek-card.hand{
+  height:clamp(64px,23.5dvh,86px)!important;width:auto!important;aspect-ratio:5 / 7.2!important;
+  margin-top:2px!important;margin-left:-11px!important;
+}
+
+/* Flip 7: Short-Landscape Browser Fit */
+body.chif-short-land .f7-arena{
+  padding:4px 8px!important;gap:4px!important;
+}
+body.chif-short-land .f7-top-hud{
+  padding:0 44px!important;min-height:26px!important;gap:4px!important;
+}
+body.chif-short-land .f7-console-bar{
+  padding:4px 12px 5px!important;gap:6px!important;
+}
+body.chif-short-land .f7-board-panel{
+  padding:6px 8px!important;gap:4px!important;
 }
 
 
 /* ============================================================================
-   v241 Phase 10: Lazy Module Loading Pill (CHIF.loader)
+   v242 Phase 10: Lazy Module Loading Pill (CHIF.loader)
    ============================================================================ */
 .chif-loader-pill{
   position:fixed;left:50%;bottom:84px;z-index:2160;
@@ -24215,7 +24330,7 @@ body.chif-short-land .cg-hand-fan{
 
 
 /* ============================================================================
-   v241 Phase 10.5: Hidden Admin-Only Dev Studio Roadmap & Notes App
+   v242 Phase 10.5: Hidden Admin-Only Dev Studio Roadmap & Notes App
    ============================================================================ */
 .devt-shell{
   position:fixed;inset:0;z-index:2100;display:flex;flex-direction:column;

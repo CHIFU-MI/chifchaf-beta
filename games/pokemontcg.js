@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — pokemontcg (Phase 11 · v241)
+   CHIFCHAF Lazy Game Module — pokemontcg (Phase 11 · v242)
    Loaded on demand via CHIF.loader.load('pokemontcg')
    ============================================================================ */
 export function initGame(H){
@@ -1750,7 +1750,7 @@ function pkMount(body){
     +(pkRulesOpen?pkRulesModalHtml():"")
     +(pkRewardsOpen?pkRewardsModalHtml():"")
     +pkInspectModalHtml()
-    +'<p class="idg-small" style="text-align:center;margin-top:14px;opacity:.6">CHIFCHAF TCG <b style="color:#38bdf8">v241</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin-top:14px;opacity:.6">CHIFCHAF TCG <b style="color:#38bdf8">v242</b> · '+BUILD+'</p>'
   );
 }
 

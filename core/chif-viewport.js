@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Base OS — Unified Viewport, TV, Zoom Lock & PC Swipe (Phase 6 · v241)
+   CHIFCHAF Base OS — Unified Viewport, TV, Zoom Lock & PC Swipe (Phase 6 · v242)
    Merges all 4 fullscreen/TV/orientation layers + iOS pinch-zoom lockout +
    universal desktop mouse drag-to-scroll & wheel horizontal scrolling.
    Exposes:
@@ -35,39 +35,50 @@
   let _dragStats = { railsDragged: 0, wheelScrolled: 0 };
 
   // ==========================================================================
-  // SHORT-LANDSCAPE AUTO-FIT (Safari Horizontal Phone Browser Fix)
-  // Detects physical landscape on short screens (innerWidth > innerHeight &&
-  // innerHeight < 520), sets --chif-vh, toggles .chif-short-land, and guards
-  // CSS-rotated landscape so it never double-rotates or overlaps on flip.
+  // PHASE 15: BROWSER-ONLY SHORT-LANDSCAPE AUTO-FIT (Safari / Chrome Mobile Tab)
+  // Strictly locked OFF for installed Home Screen PWAs (display-mode: standalone /
+  // fullscreen / minimal-ui or navigator.standalone === true).
+  // Preserves gm-land / app-fs-land 2-column horizontal layouts (CSS already gates
+  // all rotate(90deg) transforms inside @media(orientation:portrait)).
   // ==========================================================================
   let _shortLandTipShown = false;
   try { _shortLandTipShown = sessionStorage.getItem("chif_short_land_tip_v1") === "1"; } catch(_){}
 
+  function isStandalonePwa(){
+    try {
+      if(global.navigator && global.navigator.standalone === true) return true;
+      if(global.matchMedia && (
+        global.matchMedia("(display-mode: standalone)").matches ||
+        global.matchMedia("(display-mode: fullscreen)").matches ||
+        global.matchMedia("(display-mode: minimal-ui)").matches
+      )) return true;
+    } catch(_){}
+    return false;
+  }
+
   function syncViewportMetrics(){
     const w = global.innerWidth || 0;
     const h = global.innerHeight || 0;
-    const isShortLand = Boolean(w > h && h > 0 && h < 520);
-    const isTouch = Boolean(("ontouchstart" in global) || (navigator.maxTouchPoints > 0));
+    const vwPx = (global.visualViewport && global.visualViewport.width) ? global.visualViewport.width : w;
     const vhPx = (global.visualViewport && global.visualViewport.height) ? global.visualViewport.height : h;
+    const isStandalone = isStandalonePwa();
+    const isTouch = Boolean(("ontouchstart" in global) || (navigator.maxTouchPoints > 0));
+    // Strictly browser-tab mobile landscape with compressed height (<= 430px)
+    const isBrowserShortLand = Boolean(!isStandalone && isTouch && vwPx > vhPx && vhPx > 0 && vhPx <= 430);
+
     if(document.documentElement){
       document.documentElement.style.setProperty("--chif-vh", Math.round(vhPx) + "px");
-      document.documentElement.classList.toggle("chif-short-land-html", isShortLand);
+      document.documentElement.style.setProperty("--chif-vw", Math.round(vwPx) + "px");
+      document.documentElement.classList.toggle("chif-short-land-html", isBrowserShortLand);
     }
     const b = document.body;
     if(!b) return;
-    b.classList.toggle("chif-short-land", isShortLand);
+    b.classList.toggle("chif-short-land", isBrowserShortLand);
 
-    // If physically flipped into short landscape, prevent CSS-rotated landscape double-rotation
-    if(isShortLand && isTouch){
-      b.classList.remove("gm-land", "app-fs-land", "tv-ctrl-land", "ek2-land");
-      if(document.documentElement){
-        document.documentElement.classList.remove("tv-ctrl-land-html", "ek2-land-html");
-      }
-      if(!_shortLandTipShown && global.CHIF?.fx?.toast && (b.classList.contains("gm-on") || b.classList.contains("app-fs"))){
-        _shortLandTipShown = true;
-        try { sessionStorage.setItem("chif_short_land_tip_v1", "1"); } catch(_){}
-        global.CHIF.fx.toast("Tip: Tap aA / ≡ → Hide Toolbar for more room", 2600);
-      }
+    if(isBrowserShortLand && !_shortLandTipShown && global.CHIF?.fx?.toast && (b.classList.contains("gm-on") || b.classList.contains("app-fs"))){
+      _shortLandTipShown = true;
+      try { sessionStorage.setItem("chif_short_land_tip_v1", "1"); } catch(_){}
+      global.CHIF.fx.toast("Tip: Tap aA / ≡ → Hide Toolbar (or Add to Home Screen) for full view", 2800);
     }
   }
 
@@ -448,9 +459,11 @@
     clearEk2,
     clearAll,
     isTouchLockActive,
+    isStandalonePwa,
     registerTouchLockPredicate,
     stats(){
       return {
+        standalonePwa: isStandalonePwa(),
         touchLockActive: isTouchLockActive(),
         desktopDragCount: _dragStats.railsDragged,
         desktopWheelCount: _dragStats.wheelScrolled,

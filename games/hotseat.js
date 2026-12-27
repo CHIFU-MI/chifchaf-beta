@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — hotseat (Phase 12 · v241)
+   CHIFCHAF Lazy Game Module — hotseat (Phase 12 · v242)
    Loaded on demand via CHIF.loader.load('hotseat')
    ============================================================================ */
 export function initGame(H){
@@ -340,7 +340,7 @@ function hsMount(body){
     +'</div>'
     +(hsHowOpen?hsRulesModalHtml():'')
     +(hsCustomOpen?hsCustomModalHtml():'')
-    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#ef4444">v241</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#ef4444">v242</b> · '+BUILD+'</p>'
   );
 }
 function hsRulesModalHtml(){

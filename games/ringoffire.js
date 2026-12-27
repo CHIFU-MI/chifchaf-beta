@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — ringoffire (Phase 14 · v241)
+   CHIFCHAF Lazy Game Module — ringoffire (Phase 14 · v242)
    Loaded on demand via CHIF.loader.load('ringoffire')
    ============================================================================ */
 export function initGame(H){

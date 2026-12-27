@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — nhie (Phase 14B · v241)
+   CHIFCHAF Lazy Game Module — nhie (Phase 14B · v242)
    Loaded on demand via CHIF.loader.load('nhie')
    ============================================================================ */
 export function initGame(H){
