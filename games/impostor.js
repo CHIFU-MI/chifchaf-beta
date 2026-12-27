@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — impostor (Phase 14B · v242)
+   CHIFCHAF Lazy Game Module — impostor (Phase 14B · v243)
    Loaded on demand via CHIF.loader.load('impostor')
    ============================================================================ */
 export function initGame(H){
