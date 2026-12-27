@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — bombbusters (Phase 10 · v239)
+   CHIFCHAF Lazy Game Module — bombbusters (Phase 10 · v240)
    Loaded on demand via CHIF.loader.load('bombbusters')
    ============================================================================ */
 export function initGame(H){

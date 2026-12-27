@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — mafia (Phase 12 · v239)
+   CHIFCHAF Lazy Game Module — mafia (Phase 12 · v240)
    Loaded on demand via CHIF.loader.load('mafia')
    ============================================================================ */
 export function initGame(H){

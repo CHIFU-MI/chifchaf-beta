@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Admin Dev Studio — Hidden Game Roadmap & Notes Tracker (v239)
+   CHIFCHAF Admin Dev Studio — Hidden Game Roadmap & Notes Tracker (v240)
    Accessible ONLY from authenticated Admin Studio (locked to Admin UID).
    - Lists every game with artwork, category & modular status (Lazy vs Inline)
    - Quick status markings right on each row + Priority flags

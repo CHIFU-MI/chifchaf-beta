@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — flip7 (Phase 10 · v239)
+   CHIFCHAF Lazy Game Module — flip7 (Phase 10 · v240)
    Loaded on demand via CHIF.loader.load('flip7')
    ============================================================================ */
 export function initGame(H){
@@ -1163,7 +1163,7 @@ function f7Mount(body,extraModal=""){
         +'<button type="button" class="chip" data-f7="rules-open" style="padding:7px 10px;font-size:12.5px;white-space:nowrap;flex:none">? Rules</button>'
         +'<button type="button" class="chip" data-f7="home" style="white-space:nowrap;flex:none">Home</button></div>'
         +'<div class="b-flow">'+(f7Err?'<div class="idg-error">'+bgEsc(f7Err)+'</div>':'')+body+'</div>'
-        +'<p class="idg-small" style="text-align:center;margin-top:14px">Card Table · Flip 7 <b style="color:#fde047">v239</b> · '+BUILD+'</p>'
+        +'<p class="idg-small" style="text-align:center;margin-top:14px">Card Table · Flip 7 <b style="color:#fde047">v240</b> · '+BUILD+'</p>'
       :body+chifGmFabHtml(H.chifGmCtx)+chifGmRenderMenuModal()
     )
     +(f7RulesOpen?f7RulesModalHtml():"")

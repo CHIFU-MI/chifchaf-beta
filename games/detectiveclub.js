@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — detectiveclub (Phase 12 · v239)
+   CHIFCHAF Lazy Game Module — detectiveclub (Phase 12 · v240)
    Loaded on demand via CHIF.loader.load('detectiveclub')
    ============================================================================ */
 export function initGame(H){
@@ -304,7 +304,7 @@ function dcMount(body){
     +(dcHowOpen?dcHowModalHtml():"")
     +(dcZoomId?('<div class="dx-zoom-modal" data-dc="zoom-close"><div class="dx-zoom-card">'+dcCardSvg(dcZoomId)+'</div><button type="button" class="chip on" data-dc="zoom-close">Close Evidence</button></div>'):"")
     +(dcErr?'<div class="idg-error">'+bgEsc(dcErr)+'</div>':'')
-    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#4ade80">v239</b> · '+BUILD+'</p>'
+    +'<p class="idg-small" style="text-align:center;margin-top:12px">CHIFCHAF <b style="color:#4ade80">v240</b> · '+BUILD+'</p>'
   );
 }
 

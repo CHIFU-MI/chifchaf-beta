@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — liarsdice (Phase 13 · v239)
+   CHIFCHAF Lazy Game Module — liarsdice (Phase 13 · v240)
    Loaded on demand via CHIF.loader.load('liarsdice')
    ============================================================================ */
 export function initGame(H){

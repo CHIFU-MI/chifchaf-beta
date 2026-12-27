@@ -1,5 +1,5 @@
 /* ============================================================================
-   CHIFCHAF Lazy Game Module — codenames (Phase 13 · v239)
+   CHIFCHAF Lazy Game Module — codenames (Phase 13 · v240)
    Loaded on demand via CHIF.loader.load('codenames')
    ============================================================================ */
 export function initGame(H){
